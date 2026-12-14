@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Baukunst</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#14110f">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<pattern id="brick" width="16" height="8" patternUnits="userSpaceOnUse"><rect class="pat-b" width="16" height="8"/><path class="pat-l" d="M0 .4H16M0 4.4H16M4 0V4.4M12 4.4V8"/></pattern>
+</defs></svg>
+
+<div class="app" id="app">
+<main id="view"></main>
+<div class="edge" id="edge" hidden></div>
+<div id="sheetwrap"></div>
+<nav class="tabs" aria-label="Hauptnavigation" id="tabs"></nav>
+<div class="toast" id="toast" role="status"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

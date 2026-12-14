@@ -1,0 +1,86 @@
+[
+ {
+  "id": "p-heinrich",
+  "name": "Heinrich der Löwe",
+  "role": "Herzog von Sachsen und Bayern, Stifter",
+  "epoch": "Hochmittelalter",
+  "years": "um 1130–1195",
+  "bio": "Er war Herzog von Sachsen und Bayern und prägte die frühe Stadtgeschichte Lübecks. 1173 legte er den Grundstein zum Dom.",
+  "works": [
+   "dom"
+  ],
+  "portrait": {
+   "tone": "brick",
+   "skin": "#dcb797",
+   "hair": "#5b4128",
+   "hairStyle": "long",
+   "beard": "full",
+   "hat": "coronet",
+   "garment": "#7d2f2a",
+   "collar": "fur"
+  }
+ },
+ {
+  "id": "p-helmstede",
+  "name": "Hinrich Helmstede",
+  "role": "Städtischer Baumeister",
+  "epoch": "Spätgotik",
+  "years": "",
+  "bio": "Der Ratsbaumeister begann 1464 den Bau des Holstentors, das 1478 fertig wurde.",
+  "works": [
+   "holstentor"
+  ],
+  "portrait": {
+   "tone": "patina",
+   "skin": "#d6b08f",
+   "hair": "#4a3a2e",
+   "hairStyle": "short",
+   "beard": "none",
+   "hat": "cap",
+   "garment": "#2f3b3f",
+   "collar": "plain"
+  }
+ },
+ {
+  "id": "p-croll",
+  "name": "Johann Michael Croll",
+  "role": "Bauherr",
+  "epoch": "Barock",
+  "years": "",
+  "bio": "Für ihn entstand 1758 an der Mengstraße 4 das Haus mit der barocken Fassade, die bis heute steht. Heute ist es das Buddenbrookhaus.",
+  "works": [
+   "buddenbrookhaus"
+  ],
+  "portrait": {
+   "tone": "stone",
+   "skin": "#e2c3a6",
+   "hair": "#f2f0ea",
+   "hairStyle": "wig",
+   "beard": "none",
+   "hat": "none",
+   "garment": "#3d4f66",
+   "collar": "cravat"
+  }
+ },
+ {
+  "id": "p-boy",
+  "name": "Diedrich Jürgen Boy",
+  "role": "Bildhauer",
+  "epoch": "Barock",
+  "years": "",
+  "bio": "Von ihm stammt der Bildschmuck der barocken Fassade des Hauses Mengstraße 4.",
+  "works": [
+   "buddenbrookhaus"
+  ],
+  "portrait": {
+   "tone": "gold",
+   "skin": "#d9b393",
+   "hair": "#6a5a4a",
+   "hairStyle": "short",
+   "beard": "none",
+   "hat": "none",
+   "garment": "#6b5a45",
+   "collar": "plain"
+  }
+ }
+]

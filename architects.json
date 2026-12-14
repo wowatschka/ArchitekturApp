@@ -1,0 +1,676 @@
+[
+ {
+  "id": "q-Q311502",
+  "qid": "Q311502",
+  "name": "Iktinos",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "geboren 500 v. Chr.",
+  "bio": "griechischer Architekt",
+  "works": [
+   "parthenon"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Depiction_of_Ictinus_and_Callicrates_%28%3F%29_at_the_NKUA_on_May_22%2C_2022.jpg/500px-Depiction_of_Ictinus_and_Callicrates_%28%3F%29_at_the_NKUA_on_May_22%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Depiction_of_Ictinus_and_Callicrates_(%3F)_at_the_NKUA_on_May_22,_2022.jpg",
+   "author": "George E. Koronaios",
+   "license": "CC BY-SA 4.0"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q311502"
+ },
+ {
+  "id": "q-Q114112",
+  "qid": "Q114112",
+  "name": "Kallikrates",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "470 v. Chr.–420 v. Chr.",
+  "bio": "antiker griechischer Architekt",
+  "works": [
+   "parthenon"
+  ],
+  "img": null,
+  "wikidata": "https://www.wikidata.org/wiki/Q114112"
+ },
+ {
+  "id": "q-Q177302",
+  "qid": "Q177302",
+  "name": "Phidias",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "500 v. Chr.–430 v. Chr.",
+  "bio": "Bildhauer der griechischen Antike",
+  "works": [
+   "parthenon"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/The_Sculptor_Phidias-Ny_Carlsberg_Glyptotek.jpg/500px-The_Sculptor_Phidias-Ny_Carlsberg_Glyptotek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Sculptor_Phidias-Ny_Carlsberg_Glyptotek.jpg",
+   "author": "Yair-haklai",
+   "license": "CC BY-SA 3.0"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q177302"
+ },
+ {
+  "id": "q-Q189375",
+  "qid": "Q189375",
+  "name": "Apollodor von Damaskus",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "50–120",
+  "bio": "römischer Architekt der Kaiserzeit",
+  "works": [
+   "pantheon-rom"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Apollodorus_of_Damascus%2C_Greek_Architect_and_Engineer._Pic_01.jpg/500px-Apollodorus_of_Damascus%2C_Greek_Architect_and_Engineer._Pic_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Apollodorus_of_Damascus,_Greek_Architect_and_Engineer._Pic_01.jpg",
+   "author": "Gun Powder Ma",
+   "license": "CC BY-SA 3.0"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q189375"
+ },
+ {
+  "id": "q-Q310028",
+  "qid": "Q310028",
+  "name": "Isidor von Milet",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "442–537",
+  "bio": "griechischer Architekt, Physiker und Mathematiker",
+  "works": [
+   "hagia-sophia"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/AT_13763_Roof_figure%2C_Isidor_von_Milet_at_the_Kunsthistorisches_Museum%2C_Vienna-74-Bearbeitet.jpg/500px-AT_13763_Roof_figure%2C_Isidor_von_Milet_at_the_Kunsthistorisches_Museum%2C_Vienna-74-Bearbeitet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:AT_13763_Roof_figure,_Isidor_von_Milet_at_the_Kunsthistorisches_Museum,_Vienna-74-Bearbeitet.jpg",
+   "author": "Hubertl",
+   "license": "CC BY-SA 4.0"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q310028"
+ },
+ {
+  "id": "q-Q298226",
+  "qid": "Q298226",
+  "name": "Anthemios von Tralleis",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "474–534",
+  "bio": "griechischer Mathematiker, Gelehrter und Architekt",
+  "works": [
+   "hagia-sophia"
+  ],
+  "img": null,
+  "wikidata": "https://www.wikidata.org/wiki/Q298226"
+ },
+ {
+  "id": "q-Q29761",
+  "qid": "Q29761",
+  "name": "Trdat",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "950–1020",
+  "bio": "armenischer Architekt",
+  "works": [
+   "hagia-sophia"
+  ],
+  "img": null,
+  "wikidata": "https://www.wikidata.org/wiki/Q29761"
+ },
+ {
+  "id": "q-Q2551253",
+  "qid": "Q2551253",
+  "name": "Ustad Ahmad Lahauri",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1580–1649",
+  "bio": "17th century Mughal chief architect",
+  "works": [
+   "taj-mahal"
+  ],
+  "img": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Miniature_painting_of_Ustad_Ahmad_Mimar_Lahori.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Miniature_painting_of_Ustad_Ahmad_Mimar_Lahori.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q2551253"
+ },
+ {
+  "id": "q-Q374131",
+  "qid": "Q374131",
+  "name": "Jean de Chelles",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1200–1265",
+  "bio": "französischer Architekt",
+  "works": [
+   "notre-dame-paris"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Jehan_de_Chelles.JPG/500px-Jehan_de_Chelles.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Jehan_de_Chelles.JPG",
+   "author": "Amphisbène",
+   "license": "CC BY-SA 2.5"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q374131"
+ },
+ {
+  "id": "q-Q1314747",
+  "qid": "Q1314747",
+  "name": "Pierre de Montreuil",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1200–1267",
+  "bio": "französischer Architekt",
+  "works": [
+   "notre-dame-paris"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Hotel_de_ville_paris028.jpg/500px-Hotel_de_ville_paris028.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Hotel_de_ville_paris028.jpg",
+   "author": "Laurent Marqueste",
+   "license": "CC BY-SA 3.0"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q1314747"
+ },
+ {
+  "id": "q-Q3387499",
+  "qid": "Q3387499",
+  "name": "Pierre de Chelles",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "",
+  "bio": "französischer Architekt",
+  "works": [
+   "notre-dame-paris"
+  ],
+  "img": null,
+  "wikidata": "https://www.wikidata.org/wiki/Q3387499"
+ },
+ {
+  "id": "q-Q315249",
+  "qid": "Q315249",
+  "name": "Arnolfo di Cambio",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1242–1306",
+  "bio": "italienischer Architekt und Bildhauer (1240–1302)",
+  "works": [
+   "dom-florenz"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Arnolfo_di_Lapo.jpg/500px-Arnolfo_di_Lapo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Arnolfo_di_Lapo.jpg",
+   "author": "Nicolas de Larmessin and Esme de Boulonois",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q315249"
+ },
+ {
+  "id": "q-Q174330",
+  "qid": "Q174330",
+  "name": "Filippo Brunelleschi",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1377–1446",
+  "bio": "italienischer Architekt und Bildhauer der Renaissance",
+  "works": [
+   "dom-florenz"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Masaccio%2C_cappella_brancacci%2C_san_pietro_in_cattedra._ritratto_di_filippo_brunelleschi.jpg/500px-Masaccio%2C_cappella_brancacci%2C_san_pietro_in_cattedra._ritratto_di_filippo_brunelleschi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Masaccio,_cappella_brancacci,_san_pietro_in_cattedra._ritratto_di_filippo_brunelleschi.jpg",
+   "author": "see filename or category",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q174330"
+ },
+ {
+  "id": "q-Q2252872",
+  "qid": "Q2252872",
+  "name": "Emilio De Fabris",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1807–1883",
+  "bio": "Aquarellist und Architekt (1807–1883)",
+  "works": [
+   "dom-florenz"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Ritratto_di_emilio_de_fabris%2C_egisto_sarri_1899_circa.JPG/500px-Ritratto_di_emilio_de_fabris%2C_egisto_sarri_1899_circa.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ritratto_di_emilio_de_fabris,_egisto_sarri_1899_circa.JPG",
+   "author": "Egisto Sarri",
+   "license": "CC BY 2.5"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q2252872"
+ },
+ {
+  "id": "q-Q5592",
+  "qid": "Q5592",
+  "name": "Michelangelo",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1475–1564",
+  "bio": "italienischer Bildhauer, Maler, Baumeister und Dichter (1475–1564)",
+  "works": [
+   "petersdom"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Michelangelo_Daniele_da_Volterra_%28dettaglio%29.jpg/500px-Michelangelo_Daniele_da_Volterra_%28dettaglio%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Michelangelo_Daniele_da_Volterra_(dettaglio).jpg",
+   "author": "Attributed to Daniele da Volterra",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q5592"
+ },
+ {
+  "id": "q-Q312365",
+  "qid": "Q312365",
+  "name": "Giuliano da Sangallo",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1445–1516",
+  "bio": "italienischer Architekt und Bildhauer (1445-1516)",
+  "works": [
+   "petersdom"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Piero_di_Cosimo_047.jpg/500px-Piero_di_Cosimo_047.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Piero_di_Cosimo_047.jpg",
+   "author": "Piero di Cosimo",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q312365"
+ },
+ {
+  "id": "q-Q7793",
+  "qid": "Q7793",
+  "name": "Donato Bramante",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1444–1514",
+  "bio": "italienischer Baumeister",
+  "works": [
+   "petersdom"
+  ],
+  "img": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Donato_Bramante.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Donato_Bramante.jpg",
+   "author": "",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q7793"
+ },
+ {
+  "id": "q-Q310530",
+  "qid": "Q310530",
+  "name": "Louis Le Vau",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1613–1670",
+  "bio": "französischer Baumeister in Paris",
+  "works": [
+   "schloss-versailles"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Louis_Le_Vau_-_Dev%C3%AAche_1981_p3.jpg/500px-Louis_Le_Vau_-_Dev%C3%AAche_1981_p3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Louis_Le_Vau_-_Dev%C3%AAche_1981_p3.jpg",
+   "author": "Not identified",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q310530"
+ },
+ {
+  "id": "q-Q1270258",
+  "qid": "Q1270258",
+  "name": "François d'Orbay",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1634–1697",
+  "bio": "französischer Architekt",
+  "works": [
+   "schloss-versailles"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Fran%C3%A7ois_d%27Orbay_-_Mus%C3%A9e_de_Cherbourg_-_Laprade_1960_frontispiece_%28detail%29.png/500px-Fran%C3%A7ois_d%27Orbay_-_Mus%C3%A9e_de_Cherbourg_-_Laprade_1960_frontispiece_%28detail%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_d%27Orbay_-_Mus%C3%A9e_de_Cherbourg_-_Laprade_1960_frontispiece_(detail).png",
+   "author": "François de Troy",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q1270258"
+ },
+ {
+  "id": "q-Q8053",
+  "qid": "Q8053",
+  "name": "Jules Hardouin-Mansart",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1646–1708",
+  "bio": "Architekt des Barock",
+  "works": [
+   "schloss-versailles"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Rigaud_Mansart.jpg/500px-Rigaud_Mansart.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Rigaud_Mansart.jpg",
+   "author": "Hyacinthe Rigaud",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q8053"
+ },
+ {
+  "id": "q-Q778243",
+  "qid": "Q778243",
+  "name": "Charles Léon Stephen Sauvestre",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1847–1919",
+  "bio": "französischer Architekt",
+  "works": [
+   "eiffelturm"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Dessin_Stephen_Sauvestre.JPG/500px-Dessin_Stephen_Sauvestre.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Dessin_Stephen_Sauvestre.JPG",
+   "author": "d'après photographie de M. Gerschel",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q778243"
+ },
+ {
+  "id": "q-Q573740",
+  "qid": "Q573740",
+  "name": "Christian Jank",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1833–1888",
+  "bio": "deutscher Maler",
+  "works": [
+   "neuschwanstein"
+  ],
+  "img": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Christian_Jank_-_Theatermaler.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Christian_Jank_-_Theatermaler.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q573740"
+ },
+ {
+  "id": "q-Q106679",
+  "qid": "Q106679",
+  "name": "Eduard Riedel",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1813–1885",
+  "bio": "deutscher Architekt und bayerischer Baubeamter",
+  "works": [
+   "neuschwanstein"
+  ],
+  "img": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Eduard_Riedel.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Eduard_Riedel.png",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q106679"
+ },
+ {
+  "id": "q-Q77138",
+  "qid": "Q77138",
+  "name": "Georg von Dollmann",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1830–1895",
+  "bio": "deutscher Architekt und Baubeamter",
+  "works": [
+   "neuschwanstein"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/JOHANN-VON-HALBIG_DER-ARCHITEKT-GEORG-VON-DOLLMANN-1830-1895.jpg/500px-JOHANN-VON-HALBIG_DER-ARCHITEKT-GEORG-VON-DOLLMANN-1830-1895.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:JOHANN-VON-HALBIG_DER-ARCHITEKT-GEORG-VON-DOLLMANN-1830-1895.jpg",
+   "author": "Statue by Johann von Halbig (1814-1882), photograph unknown",
+   "license": "CC BY-SA 4.0"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q77138"
+ },
+ {
+  "id": "q-Q25328",
+  "qid": "Q25328",
+  "name": "Antoni Gaudí",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1852–1926",
+  "bio": "spanischer Architekt des katalanischen Modernismus",
+  "works": [
+   "sagrada-familia"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Gaud%C3%AD_%281878%29.jpg/500px-Gaud%C3%AD_%281878%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Gaud%C3%AD_(1878).jpg",
+   "author": "Pau Audouard Deglaire",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q25328"
+ },
+ {
+  "id": "q-Q61071",
+  "qid": "Q61071",
+  "name": "Walter Gropius",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1883–1969",
+  "bio": "deutscher Architekt und der Gründer des Bauhauses (1883–1969)",
+  "works": [
+   "bauhaus-dessau"
+  ],
+  "img": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Walter_Gropius_Foto_1920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Walter_Gropius_Foto_1920.jpg",
+   "author": "",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q61071"
+ },
+ {
+  "id": "q-Q4724",
+  "qid": "Q4724",
+  "name": "Le Corbusier",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1887–1965",
+  "bio": "schweizerisch-französischer Architekt, Stadtplaner, Maler, Zeichner, Bildhauer und Möbeldesigner (1886–1965)",
+  "works": [
+   "villa-savoye"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Le_Corbusier_%281964%29.jpg/500px-Le_Corbusier_%281964%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Le_Corbusier_(1964).jpg",
+   "author": "Joop van Bilsen for Anefo",
+   "license": "CC0"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q4724"
+ },
+ {
+  "id": "q-Q5604",
+  "qid": "Q5604",
+  "name": "Frank Lloyd Wright",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1867–1959",
+  "bio": "amerikanischer Architekt (1867-1959)",
+  "works": [
+   "fallingwater"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Frank_Lloyd_Wright_LC-USZ62-36384.jpg/500px-Frank_Lloyd_Wright_LC-USZ62-36384.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Frank_Lloyd_Wright_LC-USZ62-36384.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q5604"
+ },
+ {
+  "id": "q-Q41508",
+  "qid": "Q41508",
+  "name": "Ludwig Mies van der Rohe",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1886–1969",
+  "bio": "deutscher Architekt",
+  "works": [
+   "farnsworth-house",
+   "seagram-building"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Ludwig_Mies_van_der_Rohe_in_Arts_%26_Architecture%2C_June_1960_issue.jpg/500px-Ludwig_Mies_van_der_Rohe_in_Arts_%26_Architecture%2C_June_1960_issue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ludwig_Mies_van_der_Rohe_in_Arts_%26_Architecture,_June_1960_issue.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q41508"
+ },
+ {
+  "id": "q-Q183528",
+  "qid": "Q183528",
+  "name": "Philip Johnson",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1906–2005",
+  "bio": "amerikanischer Architekt (1906–2005)",
+  "works": [
+   "seagram-building"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Philip_Johnson.2002.FILARDO.jpg/500px-Philip_Johnson.2002.FILARDO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Philip_Johnson.2002.FILARDO.jpg",
+   "author": "B. Pietro Filardo,",
+   "license": "CC BY-SA 3.0"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q183528"
+ },
+ {
+  "id": "q-Q180398",
+  "qid": "Q180398",
+  "name": "Jørn Utzon",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1918–2008",
+  "bio": "dänischer Architekt",
+  "works": [
+   "oper-sydney"
+  ],
+  "img": null,
+  "wikidata": "https://www.wikidata.org/wiki/Q180398"
+ },
+ {
+  "id": "q-Q64797517",
+  "qid": "Q64797517",
+  "name": "Peter Brian Hall",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1931–1995",
+  "bio": "Australian architect",
+  "works": [
+   "oper-sydney"
+  ],
+  "img": null,
+  "wikidata": "https://www.wikidata.org/wiki/Q64797517"
+ },
+ {
+  "id": "q-Q180374",
+  "qid": "Q180374",
+  "name": "Frank Gehry",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1929–2025",
+  "bio": "kanadisch-US-amerikanischer Architekt und Designer",
+  "works": [
+   "guggenheim-bilbao"
+  ],
+  "img": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Frank_Gehry%2C_Viljo_Revell_Centenary_reception%2C_2010_%28S2311_fl2969_it0089%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Frank_Gehry,_Viljo_Revell_Centenary_reception,_2010_(S2311_fl2969_it0089)_(cropped).jpg",
+   "author": "City of Toronto / Jose San Juan",
+   "license": "Attribution"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q180374"
+ },
+ {
+  "id": "q-Q308776",
+  "qid": "Q308776",
+  "name": "Herzog & de Meuron",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "",
+  "bio": "Schweizer Architekturbüro",
+  "works": [
+   "elbphilharmonie"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/AllianzArenaSunset.jpg/500px-AllianzArenaSunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:AllianzArenaSunset.jpg",
+   "author": "The original uploader was Miaers at English Wikipedia. Later versions were uploa",
+   "license": "CC BY 2.0"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q308776"
+ },
+ {
+  "id": "q-Q374276",
+  "qid": "Q374276",
+  "name": "Adrian Smith",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "geboren 1944",
+  "bio": "US-amerikanischer Architekt",
+  "works": [
+   "burj-khalifa"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Adrian_Smith_crop.jpg/500px-Adrian_Smith_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Adrian_Smith_crop.jpg",
+   "author": "Goyaforya",
+   "license": "CC BY-SA 3.0"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q374276"
+ },
+ {
+  "id": "q-Q13647155",
+  "qid": "Q13647155",
+  "name": "Marshall Strabala",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "geboren 1961",
+  "bio": "American architect",
+  "works": [
+   "burj-khalifa"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Marshall_Strabala_April_2010_in_Shanghai.jpg/500px-Marshall_Strabala_April_2010_in_Shanghai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Marshall_Strabala_April_2010_in_Shanghai.jpg",
+   "author": "Marshall Strabala",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q13647155"
+ },
+ {
+  "id": "q-Q5540994",
+  "qid": "Q5540994",
+  "name": "George J. Efstathiou",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "",
+  "bio": "American architect",
+  "works": [
+   "burj-khalifa"
+  ],
+  "img": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/George.efstathiou.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:George.efstathiou.JPG",
+   "author": "Kmsom",
+   "license": "CC BY 3.0"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q5540994"
+ }
+]

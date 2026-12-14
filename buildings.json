@@ -1,0 +1,1679 @@
+[
+ {
+  "id": "parthenon",
+  "qid": "Q10288",
+  "name": "Parthenon",
+  "kind": "Griechischer Tempel",
+  "tone": "brick",
+  "year": "447–432 v. Chr.",
+  "styles": [
+   "Antike"
+  ],
+  "styleLabel": "Dorische Ordnung",
+  "addr": "Athen, Griechenland",
+  "teaser": "griechischer Tempel auf der Akropolis in Athen",
+  "story": [
+   "The Parthenon is a former temple on the Athenian Acropolis, Greece, that was dedicated to the goddess Athena. Its decorative sculptures are considered some of the high points of classical Greek art, and the Parthenon is considered an enduring symbol of ancient Greece, Western civilisation, and democracy."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "447–432 v. Chr."
+   ],
+   [
+    "Architekt",
+    "Iktinos",
+    "q-Q311502"
+   ],
+   [
+    "Architekt",
+    "Kallikrates",
+    "q-Q114112"
+   ],
+   [
+    "Architekt",
+    "Phidias",
+    "q-Q177302"
+   ],
+   [
+    "Stil",
+    "Dorische Ordnung, Peripteros"
+   ],
+   [
+    "Ort",
+    "Athen, Griechenland"
+   ],
+   [
+    "Typ",
+    "Griechischer Tempel"
+   ],
+   [
+    "Welterbe",
+    "UNESCO-Welterbe"
+   ]
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/The_Parthenon_in_Athens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg",
+   "author": "Steve Swayne",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "width": 1144,
+   "height": 804,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Parthenon",
+    "https://en.wikipedia.org/wiki/Parthenon"
+   ],
+   [
+    "Wikidata: Q10288",
+    "https://www.wikidata.org/wiki/Q10288"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "pantheon-rom",
+  "qid": "Q99309",
+  "name": "Pantheon",
+  "kind": "römischer Tempel",
+  "tone": "patina",
+  "year": "um 126–128",
+  "styles": [
+   "Antike"
+  ],
+  "styleLabel": "Römische Architektur",
+  "addr": "Rom, Italien",
+  "teaser": "antikes Bauwerk in Rom",
+  "story": [
+   "The Pantheon is an ancient Polytheist temple in Rome, Italy, originally built under Roman emperor Augustus and reconstructed under Hadrian (117–138)."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "um 126–128"
+   ],
+   [
+    "Architekt",
+    "Apollodor von Damaskus",
+    "q-Q189375"
+   ],
+   [
+    "Stil",
+    "Römische Architektur"
+   ],
+   [
+    "Ort",
+    "Rom, Italien"
+   ],
+   [
+    "Typ",
+    "römischer Tempel"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Pantheon_%28Rome%29_-_Right_side_and_front.jpg/1280px-Pantheon_%28Rome%29_-_Right_side_and_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Pantheon_(Rome)_-_Right_side_and_front.jpg",
+   "author": "NikonZ7II",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 7512,
+   "height": 6048,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Pantheon, Rome",
+    "https://en.wikipedia.org/wiki/Pantheon%2C_Rome"
+   ],
+   [
+    "Wikidata: Q99309",
+    "https://www.wikidata.org/wiki/Q99309"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Pantheon_(Rome)_-_Right_side_and_front.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "hagia-sophia",
+  "qid": "Q12506",
+  "name": "Hagia Sophia",
+  "kind": "Moschee",
+  "tone": "gold",
+  "year": "532–537",
+  "styles": [
+   "Mittelalter"
+  ],
+  "styleLabel": "Byzantinische Architektur",
+  "addr": "Istanbul, Türkei",
+  "teaser": "Moschee, byzantinisches Denkmal in Istanbul, Türkei",
+  "story": [
+   "Hagia Sophia, officially the Hagia Sophia Grand Mosque, is a mosque and a major cultural and historical site in Istanbul, Turkey. It was formerly a church (360–1453) and a museum (1935–2020). The last of three church buildings to be successively erected on the site by the Eastern Roman Empire, it was completed in AD 537, becoming the world's largest interior space and among the first to employ a fully pendentive dome. It is considered the epitome of Byzantine architecture and is said to have \"changed the history of architecture\". From its dedication in 360 until 1453, Hagia Sophia served as the cathedral of Constantinople in the Byzantine liturgical tradition, except for the period 1204–1261 when the Latin Crusaders installed their own hierarchy. After the fall of Constantinople in 1453, it served as a mosque, having its minarets added soon after. The site became a museum in 1935, and was redesignated as a mosque in 2020."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "532–537"
+   ],
+   [
+    "Architekt",
+    "Isidor von Milet",
+    "q-Q310028"
+   ],
+   [
+    "Architekt",
+    "Anthemios von Tralleis",
+    "q-Q298226"
+   ],
+   [
+    "Architekt",
+    "Trdat",
+    "q-Q29761"
+   ],
+   [
+    "Stil",
+    "Byzantinische Architektur, Basilika"
+   ],
+   [
+    "Ort",
+    "Istanbul, Türkei"
+   ],
+   [
+    "Typ",
+    "Moschee"
+   ],
+   [
+    "Welterbe",
+    "UNESCO-Welterbe"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Hagia_Sophia_Mars_2013.jpg/1280px-Hagia_Sophia_Mars_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg",
+   "author": "Arild Vågen",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 5514,
+   "height": 3681,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Hagia Sophia",
+    "https://en.wikipedia.org/wiki/Hagia_Sophia"
+   ],
+   [
+    "Wikidata: Q12506",
+    "https://www.wikidata.org/wiki/Q12506"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "alhambra",
+  "qid": "Q47476",
+  "name": "Alhambra",
+  "kind": "Palast- und Festungsanlage",
+  "tone": "stone",
+  "year": "1239",
+  "styles": [
+   "Mittelalter"
+  ],
+  "styleLabel": "Art of Al-Andalus",
+  "addr": "Granada, Spanien",
+  "teaser": "Stadtburg auf dem Sabikah-Hügel von Granada in Spanien",
+  "story": [
+   "The Alhambra is a palace and fortress complex located in Granada, Spain. It is one of the most famous monuments of Islamic architecture and the only well-preserved palace from the medieval Islamic world. Additionally, the palace contains notable examples of Spanish Renaissance architecture."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1239"
+   ],
+   [
+    "Stil",
+    "Art of Al-Andalus"
+   ],
+   [
+    "Ort",
+    "Granada, Spanien"
+   ],
+   [
+    "Typ",
+    "Palast- und Festungsanlage"
+   ],
+   [
+    "Welterbe",
+    "UNESCO-Welterbe"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Alhambra_detail.jpg/1280px-Alhambra_detail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Alhambra_detail.jpg",
+   "author": "Jebulon",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "width": 3007,
+   "height": 2038,
+   "attributionRequired": false
+  },
+  "src": [
+   [
+    "Wikipedia (en): Alhambra",
+    "https://en.wikipedia.org/wiki/Alhambra"
+   ],
+   [
+    "Wikidata: Q47476",
+    "https://www.wikidata.org/wiki/Q47476"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Alhambra_detail.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "taj-mahal",
+  "qid": "Q9141",
+  "name": "Taj Mahal",
+  "kind": "Mausoleum",
+  "tone": "ink",
+  "year": "1631",
+  "styles": [
+   "Frühe Neuzeit"
+  ],
+  "styleLabel": "Islamische Architektur",
+  "addr": "Agra, Indien",
+  "teaser": "Mausoleum in Indien",
+  "story": [
+   "The Taj Mahal is an ivory-white marble mausoleum on the right bank of the river Yamuna in Agra, Uttar Pradesh, India. It was commissioned in 1631 by the fifth Mughal emperor, Shah Jahan, to house the tomb of his late wife, Mumtaz Mahal; it also houses the tomb of Shah Jahan himself. The tomb is the centrepiece of a 17-hectare (42-acre) complex, which includes a mosque and a guest house, and is set in formal gardens bounded on three sides by a crenellated wall."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1631"
+   ],
+   [
+    "Architekt",
+    "Ustad Ahmad Lahauri",
+    "q-Q2551253"
+   ],
+   [
+    "Stil",
+    "Islamische Architektur, Persische Architektur"
+   ],
+   [
+    "Ort",
+    "Agra, Indien"
+   ],
+   [
+    "Typ",
+    "Mausoleum"
+   ],
+   [
+    "Welterbe",
+    "UNESCO-Welterbe"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Taj_Mahal%2C_Agra%2C_India_edit3.jpg/1280px-Taj_Mahal%2C_Agra%2C_India_edit3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_India_edit3.jpg",
+   "author": "Taj_Mahal,_Agra,_India_edit2.jpg: Yann; edited by King of Hearts derivative work",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 3144,
+   "height": 2173,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Taj Mahal",
+    "https://en.wikipedia.org/wiki/Taj_Mahal"
+   ],
+   [
+    "Wikidata: Q9141",
+    "https://www.wikidata.org/wiki/Q9141"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_India_edit3.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "angkor-wat",
+  "qid": "Q43473",
+  "name": "Angkor Wat",
+  "kind": "buddhistischer Tempel",
+  "tone": "brick",
+  "year": "1200",
+  "styles": [
+   "Mittelalter"
+  ],
+  "styleLabel": "Khmer architecture",
+  "addr": "Siem Reap, Kambodscha",
+  "teaser": "Tempelanlage in Kambodscha",
+  "story": [
+   "Angkor Wat is a Theravada Buddhist temple complex, originally built as a Vaishnava Hindu temple, in Siem Reap, Cambodia. It is the largest religious complex in the world. Located on a site measuring 162.6 hectares within the medieval capital of Angkor, it was constructed between 1113 and 1150 CE during the reign of the Khmer king Suryavarman II as a Hindu temple dedicated to Vishnu. From the late 13th century onward, the complex was gradually transformed into a Buddhist temple as Khmer kings adopted Buddhism. Angkor Wat has remained a Buddhist monastery and an active center of Buddhist worship into the present day. It is noted for its monumental scale and extensive bas-reliefs and an architectural unity characteristic of Khmer architecture. Unlike most Angkorian temples, it is oriented toward the west. It is a symbol of Cambodia and appears on the Cambodian national flag."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1200"
+   ],
+   [
+    "Stil",
+    "Khmer architecture, Dravidian architecture"
+   ],
+   [
+    "Ort",
+    "Siem Reap, Kambodscha"
+   ],
+   [
+    "Typ",
+    "buddhistischer Tempel"
+   ],
+   [
+    "Welterbe",
+    "UNESCO-Welterbe"
+   ]
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Angkor_wat_temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Angkor_wat_temple.jpg",
+   "author": "The original uploader was Fuzheado at English Wikipedia.",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "width": 448,
+   "height": 336,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Angkor Wat",
+    "https://en.wikipedia.org/wiki/Angkor_Wat"
+   ],
+   [
+    "Wikidata: Q43473",
+    "https://www.wikidata.org/wiki/Q43473"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Angkor_wat_temple.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "kathedrale-chartres",
+  "qid": "Q180274",
+  "name": "Kathedrale von Chartres",
+  "kind": "katholische Kathedrale",
+  "tone": "patina",
+  "year": "1194–1220",
+  "styles": [
+   "Mittelalter"
+  ],
+  "styleLabel": "classic gothic",
+  "addr": "Chartres, Frankreich",
+  "teaser": "Kirchengebäude in Chartres, Frankreich",
+  "story": [
+   "Chartres Cathedral is a Catholic cathedral in Chartres, France, about 80 km southwest of Paris, and is the seat of the Bishop of Chartres. Dedicated in honour of the Virgin Mary, it was mostly constructed between 1194 and 1220. It stands on the site of at least five cathedrals that have occupied the site since the Diocese of Chartres was formed as an episcopal see in the 4th century. It is one of the best-known and most influential examples of High Gothic and Classic Gothic architecture. It was built above earlier Romanesque basements, while its north spire is more recent (1507–1513) and is built in the more ornate Flamboyant style."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1194–1220"
+   ],
+   [
+    "Stil",
+    "classic gothic"
+   ],
+   [
+    "Ort",
+    "Chartres, Frankreich"
+   ],
+   [
+    "Typ",
+    "katholische Kathedrale"
+   ],
+   [
+    "Welterbe",
+    "UNESCO-Welterbe"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Westfassade_Chartres.jpg/1280px-Westfassade_Chartres.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Westfassade_Chartres.jpg",
+   "author": "BT",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "width": 1920,
+   "height": 2960,
+   "attributionRequired": false
+  },
+  "src": [
+   [
+    "Wikipedia (en): Chartres Cathedral",
+    "https://en.wikipedia.org/wiki/Chartres_Cathedral"
+   ],
+   [
+    "Wikidata: Q180274",
+    "https://www.wikidata.org/wiki/Q180274"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Westfassade_Chartres.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "notre-dame-paris",
+  "qid": "Q2981",
+  "name": "Notre-Dame de Paris",
+  "kind": "katholische Kathedrale",
+  "tone": "gold",
+  "year": "1163",
+  "styles": [
+   "Mittelalter"
+  ],
+  "styleLabel": "French Gothic architecture",
+  "addr": "Paris, Frankreich",
+  "teaser": "Kathedrale und Sitz des Erzbistums Paris",
+  "story": [
+   "Notre-Dame de Paris, often referred to simply as Notre-Dame, is a medieval Catholic cathedral and basilica on the Île de la Cité, in the 4th arrondissement of Paris, France. It is the cathedral church of the Roman Catholic Archdiocese of Paris."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1163"
+   ],
+   [
+    "Architekt",
+    "Jean de Chelles",
+    "q-Q374131"
+   ],
+   [
+    "Architekt",
+    "Pierre de Montreuil",
+    "q-Q1314747"
+   ],
+   [
+    "Architekt",
+    "Pierre de Chelles",
+    "q-Q3387499"
+   ],
+   [
+    "Stil",
+    "French Gothic architecture, Frühgotik"
+   ],
+   [
+    "Ort",
+    "Paris, Frankreich"
+   ],
+   [
+    "Typ",
+    "katholische Kathedrale"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Notre-Dame_de_Paris_2013-07-24.jpg/1280px-Notre-Dame_de_Paris_2013-07-24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris_2013-07-24.jpg",
+   "author": "P e z i",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 3348,
+   "height": 4519,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Notre-Dame de Paris",
+    "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris"
+   ],
+   [
+    "Wikidata: Q2981",
+    "https://www.wikidata.org/wiki/Q2981"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris_2013-07-24.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "koelner-dom",
+  "qid": "Q4176",
+  "name": "Kölner Dom",
+  "kind": "katholische Kathedrale",
+  "tone": "stone",
+  "year": "1248–1880",
+  "styles": [
+   "Mittelalter"
+  ],
+  "styleLabel": "Gotische Architektur",
+  "addr": "Köln, Deutschland",
+  "teaser": "Kirche in Köln, Deutschland",
+  "story": [
+   "Cologne Cathedral is a Catholic cathedral in Cologne, North Rhine-Westphalia, Germany. It is the seat of the Archbishop of Cologne and of the administration of the Archdiocese of Cologne. It is a renowned monument of German Catholicism and Gothic architecture and was declared a World Heritage Site in 1996. It is Germany's most visited landmark, attracting an average of 6 million people a year. At 157 m (515 ft), the cathedral is the tallest twin-spired church in the world, the third tallest church in Europe after Sagrada Família and Ulm Minster, and the tallest cathedral in the world."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1248–1880"
+   ],
+   [
+    "Stil",
+    "Gotische Architektur"
+   ],
+   [
+    "Ort",
+    "Köln, Deutschland"
+   ],
+   [
+    "Typ",
+    "katholische Kathedrale"
+   ],
+   [
+    "Welterbe",
+    "UNESCO-Welterbe"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/K%C3%B6lner_Dom_von_Osten.jpg/1280px-K%C3%B6lner_Dom_von_Osten.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_von_Osten.jpg",
+   "author": "Thomas Wolf, www.foto-tw.de",
+   "license": "CC BY-SA 3.0 de",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "width": 4589,
+   "height": 7220,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Cologne Cathedral",
+    "https://en.wikipedia.org/wiki/Cologne_Cathedral"
+   ],
+   [
+    "Wikidata: Q4176",
+    "https://www.wikidata.org/wiki/Q4176"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_von_Osten.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "dom-florenz",
+  "qid": "Q191739",
+  "name": "Kathedrale von Florenz",
+  "kind": "Kathedrale",
+  "tone": "ink",
+  "year": "1296",
+  "styles": [
+   "Mittelalter"
+  ],
+  "styleLabel": "Architektur der Renaissance",
+  "addr": "Florenz, Italien",
+  "teaser": "Kirchengebäude in Florenz",
+  "story": [
+   "Florence Cathedral, formally the Cathedral of Saint Mary of the Flower, is the cathedral of the Catholic Archdiocese of Florence in Florence, Italy. Commenced in 1296 in the Gothic style to a design of Arnolfo di Cambio and completed by 1436 with a dome engineered by Filippo Brunelleschi, the basilica's exterior is faced with polychrome marble panels in various shades of green and pink, alternated by white, and features an elaborate 19th-century Gothic Revival western façade by Emilio De Fabris."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1296"
+   ],
+   [
+    "Architekt",
+    "Arnolfo di Cambio",
+    "q-Q315249"
+   ],
+   [
+    "Architekt",
+    "Filippo Brunelleschi",
+    "q-Q174330"
+   ],
+   [
+    "Architekt",
+    "Emilio De Fabris",
+    "q-Q2252872"
+   ],
+   [
+    "Stil",
+    "Architektur der Renaissance, Italienische gotische Architektur"
+   ],
+   [
+    "Ort",
+    "Florenz, Italien"
+   ],
+   [
+    "Typ",
+    "Kathedrale"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Florence_Duomo_from_Michelangelo_hill.jpg/1280px-Florence_Duomo_from_Michelangelo_hill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Florence_Duomo_from_Michelangelo_hill.jpg",
+   "author": "Petar Milošević",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 3308,
+   "height": 2399,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Florence Cathedral",
+    "https://en.wikipedia.org/wiki/Florence_Cathedral"
+   ],
+   [
+    "Wikidata: Q191739",
+    "https://www.wikidata.org/wiki/Q191739"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Florence_Duomo_from_Michelangelo_hill.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "petersdom",
+  "qid": "Q12512",
+  "name": "Petersdom",
+  "kind": "Basilika",
+  "tone": "brick",
+  "year": "1506–1626",
+  "styles": [
+   "Frühe Neuzeit"
+  ],
+  "styleLabel": "Architektur der Renaissance",
+  "addr": "Vatikanstadt",
+  "teaser": "Basilika Sankt Peter im Vatikan",
+  "story": [
+   "The Papal Basilica of Saint Peter in the Vatican, or simply St. Peter's Basilica, is a church of the Italian Renaissance located in Vatican City, an independent microstate enclaved within the city of Rome, Italy. It was initially planned in the 15th century by Pope Nicholas V and then Pope Julius II to replace the ageing Old St. Peter's Basilica, which was built in the fourth century by Roman emperor Constantine the Great. Construction of the present basilica began on 18 April 1506 and was completed on 18 November 1626."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1506–1626"
+   ],
+   [
+    "Architekt",
+    "Michelangelo",
+    "q-Q5592"
+   ],
+   [
+    "Architekt",
+    "Giuliano da Sangallo",
+    "q-Q312365"
+   ],
+   [
+    "Architekt",
+    "Donato Bramante",
+    "q-Q7793"
+   ],
+   [
+    "Stil",
+    "Architektur der Renaissance, Barockarchitektur"
+   ],
+   [
+    "Ort",
+    "Vatikanstadt"
+   ],
+   [
+    "Typ",
+    "Basilika"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg/1280px-Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg",
+   "author": "Alvesgaspar",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 13066,
+   "height": 6823,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): St. Peter's Basilica",
+    "https://en.wikipedia.org/wiki/St._Peter's_Basilica"
+   ],
+   [
+    "Wikidata: Q12512",
+    "https://www.wikidata.org/wiki/Q12512"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "schloss-versailles",
+  "qid": "Q2946",
+  "name": "Schloss Versailles",
+  "kind": "Schloss",
+  "tone": "patina",
+  "year": "1661",
+  "styles": [
+   "Frühe Neuzeit"
+  ],
+  "styleLabel": "klassizistische Architektur",
+  "addr": "Versailles, Frankreich",
+  "teaser": "französisches Schloss, Residenz der Könige von Frankreich",
+  "story": [
+   "The Palace of Versailles is a château and historic monument in Versailles in the Yvelines department of France, southwest of Paris. It served as the principal residence of the French kings Louis XIV, Louis XV, and Louis XVI."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1661"
+   ],
+   [
+    "Architekt",
+    "Louis Le Vau",
+    "q-Q310530"
+   ],
+   [
+    "Architekt",
+    "François d'Orbay",
+    "q-Q1270258"
+   ],
+   [
+    "Architekt",
+    "Jules Hardouin-Mansart",
+    "q-Q8053"
+   ],
+   [
+    "Stil",
+    "klassizistische Architektur, Französische Barockarchitektur"
+   ],
+   [
+    "Ort",
+    "Versailles, Frankreich"
+   ],
+   [
+    "Typ",
+    "Schloss"
+   ],
+   [
+    "Welterbe",
+    "UNESCO-Welterbe"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Vue_a%C3%A9rienne_du_domaine_de_Versailles_par_ToucanWings_-_Creative_Commons_By_Sa_3.0_-_083.jpg/1280px-Vue_a%C3%A9rienne_du_domaine_de_Versailles_par_ToucanWings_-_Creative_Commons_By_Sa_3.0_-_083.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Vue_a%C3%A9rienne_du_domaine_de_Versailles_par_ToucanWings_-_Creative_Commons_By_Sa_3.0_-_083.jpg",
+   "author": "ToucanWings",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 4608,
+   "height": 3456,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Palace of Versailles",
+    "https://en.wikipedia.org/wiki/Palace_of_Versailles"
+   ],
+   [
+    "Wikidata: Q2946",
+    "https://www.wikidata.org/wiki/Q2946"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Vue_a%C3%A9rienne_du_domaine_de_Versailles_par_ToucanWings_-_Creative_Commons_By_Sa_3.0_-_083.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "eiffelturm",
+  "qid": "Q243",
+  "name": "Eiffelturm",
+  "kind": "Aussichtsturm",
+  "tone": "gold",
+  "year": "1887–1889",
+  "styles": [
+   "19. Jahrhundert"
+  ],
+  "styleLabel": "Eisenarchitektur",
+  "addr": "Paris, Frankreich",
+  "teaser": "Eisenfachwerkturm auf dem Champs de Mars in Paris",
+  "story": [
+   "The Eiffel Tower is a lattice tower on the Champ de Mars in Paris, France. It is named after the engineer Gustave Eiffel, whose company designed and built the tower from 1887 to 1889."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1887–1889"
+   ],
+   [
+    "Architekt",
+    "Charles Léon Stephen Sauvestre",
+    "q-Q778243"
+   ],
+   [
+    "Ort",
+    "Paris, Frankreich"
+   ],
+   [
+    "Typ",
+    "Aussichtsturm"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg/1280px-Tour_Eiffel_Wikimedia_Commons.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons.jpg",
+   "author": "Benh LIEU SONG",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "width": 2900,
+   "height": 5367,
+   "attributionRequired": false
+  },
+  "src": [
+   [
+    "Wikipedia (en): Eiffel Tower",
+    "https://en.wikipedia.org/wiki/Eiffel_Tower"
+   ],
+   [
+    "Wikidata: Q243",
+    "https://www.wikidata.org/wiki/Q243"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "neuschwanstein",
+  "qid": "Q4152",
+  "name": "Schloss Neuschwanstein",
+  "kind": "Palast",
+  "tone": "stone",
+  "year": "1869–1892",
+  "styles": [
+   "19. Jahrhundert"
+  ],
+  "styleLabel": "Neuromanik",
+  "addr": "Schwangau, Deutschland",
+  "teaser": "Schloss in Bayern",
+  "story": [
+   "Neuschwanstein Castle is a 19th-century historicist palace on a rugged hill of the foothills of the Alps in the south of Germany, near the border with Austria. It is located in the Swabia region of Bavaria, in the municipality of Schwangau, above the incorporated village of Hohenschwangau, which is also the location of Hohenschwangau Castle. The closest larger town is Füssen. The castle stands above the narrow gorge of the Pöllat stream, east of the Alpsee and Schwansee lakes, close to the mouth of the Lech into Lake Forggensee. Since 2025, the castle has been part of the UNESCO World Heritage Site \"The Palaces of King Ludwig II of Bavaria: Neuschwanstein, Linderhof, Schachen and Herrenchiemsee\". According to Guinness World Records, at 65 metres, it is the tallest castle in the world."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1869–1892"
+   ],
+   [
+    "Architekt",
+    "Christian Jank",
+    "q-Q573740"
+   ],
+   [
+    "Architekt",
+    "Eduard Riedel",
+    "q-Q106679"
+   ],
+   [
+    "Architekt",
+    "Georg von Dollmann",
+    "q-Q77138"
+   ],
+   [
+    "Stil",
+    "Neuromanik, Neogotik"
+   ],
+   [
+    "Ort",
+    "Schwangau, Deutschland"
+   ],
+   [
+    "Typ",
+    "Palast"
+   ],
+   [
+    "Welterbe",
+    "UNESCO-Welterbe"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Neuschwanstein_Castle_2024-02.jpg/1280px-Neuschwanstein_Castle_2024-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Neuschwanstein_Castle_2024-02.jpg",
+   "author": "Wilfredo Rodríguez (Wilfredor)",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "width": 15083,
+   "height": 10270,
+   "attributionRequired": false
+  },
+  "src": [
+   [
+    "Wikipedia (en): Neuschwanstein Castle",
+    "https://en.wikipedia.org/wiki/Neuschwanstein_Castle"
+   ],
+   [
+    "Wikidata: Q4152",
+    "https://www.wikidata.org/wiki/Q4152"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Neuschwanstein_Castle_2024-02.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "sagrada-familia",
+  "qid": "Q48435",
+  "name": "Sagrada Família",
+  "kind": "Basilika",
+  "tone": "ink",
+  "year": "1882",
+  "styles": [
+   "19. Jahrhundert"
+  ],
+  "styleLabel": "Modernismus",
+  "addr": "Barcelona, Spanien",
+  "teaser": "römisch-katholische Basilika im Bau in Barcelona, Katalonien, Spanien",
+  "story": [
+   "Basílica i Temple Expiatori de la Sagrada Família, or simply Sagrada Família, is a Catholic Basilica under construction in the Eixample district of Barcelona, Catalonia, Spain. Designed by the Spanish architect Antoni Gaudí, it is the tallest church \nin the world. On 7 November 2010, Pope Benedict XVI consecrated the church and proclaimed it a basilica. In 2005, parts of the Sagrada Família were declared a UNESCO World Heritage Site, under \"Works of Antoni Gaudí\"."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1882"
+   ],
+   [
+    "Architekt",
+    "Antoni Gaudí",
+    "q-Q25328"
+   ],
+   [
+    "Stil",
+    "Modernismus, Neogotik"
+   ],
+   [
+    "Ort",
+    "Barcelona, Spanien"
+   ],
+   [
+    "Typ",
+    "Basilika"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/SF_maig_2026.jpg/1280px-SF_maig_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:SF_maig_2026.jpg",
+   "author": "Canaan",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 2588,
+   "height": 1786,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Sagrada Família",
+    "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia"
+   ],
+   [
+    "Wikidata: Q48435",
+    "https://www.wikidata.org/wiki/Q48435"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:SF_maig_2026.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "bauhaus-dessau",
+  "qid": "Q516770",
+  "name": "Bauhausgebäude Dessau",
+  "kind": "Gebäudekomplex",
+  "tone": "brick",
+  "year": "1925–1926",
+  "styles": [
+   "Moderne"
+  ],
+  "styleLabel": "Bauhaus",
+  "addr": "Dessau-Roßlau, Deutschland",
+  "teaser": "ehemaliges Schulgebäude des Staatlichen Bauhauses in Dessau",
+  "story": [
+   "Bauhaus Dessau, also Bauhaus-Building Dessau, is a building-complex in Dessau-Roßlau. It is considered the pinnacle of pre-war modern design in Europe and originated out of the dissolution of the Weimar School and the move by local politicians to reconcile the city's industrial character with its cultural past."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1925–1926"
+   ],
+   [
+    "Architekt",
+    "Walter Gropius",
+    "q-Q61071"
+   ],
+   [
+    "Ort",
+    "Dessau-Roßlau, Deutschland"
+   ],
+   [
+    "Typ",
+    "Gebäudekomplex"
+   ],
+   [
+    "Welterbe",
+    "UNESCO-Welterbe"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Dessau_Bauhaus-Geb%C3%A4ude_asv2024-06_img1.jpg/1280px-Dessau_Bauhaus-Geb%C3%A4ude_asv2024-06_img1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Dessau_Bauhaus-Geb%C3%A4ude_asv2024-06_img1.jpg",
+   "author": "A.Savin",
+   "license": "FAL",
+   "licenseUrl": "http://artlibre.org/licence/lal/en",
+   "width": 6202,
+   "height": 3876,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Bauhaus Dessau",
+    "https://en.wikipedia.org/wiki/Bauhaus_Dessau"
+   ],
+   [
+    "Wikidata: Q516770",
+    "https://www.wikidata.org/wiki/Q516770"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Dessau_Bauhaus-Geb%C3%A4ude_asv2024-06_img1.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "villa-savoye",
+  "qid": "Q940746",
+  "name": "Villa Savoye",
+  "kind": "Villa",
+  "tone": "patina",
+  "year": "1928–1931",
+  "styles": [
+   "Moderne"
+  ],
+  "styleLabel": "Moderne",
+  "addr": "Poissy, Frankreich",
+  "teaser": "Privathaus in Poissy nahe Paris",
+  "story": [
+   "Villa Savoye is a modernist villa and gatelodge in Poissy, on the outskirts of Paris, France. It was designed by the Swiss-French architect Le Corbusier and his cousin Pierre Jeanneret with interior and furnishing by Charlotte Perriand, and built between 1928 and 1931 using reinforced concrete."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1928–1931"
+   ],
+   [
+    "Architekt",
+    "Le Corbusier",
+    "q-Q4724"
+   ],
+   [
+    "Stil",
+    "Moderne, Funktionalismus"
+   ],
+   [
+    "Ort",
+    "Poissy, Frankreich"
+   ],
+   [
+    "Typ",
+    "Villa"
+   ],
+   [
+    "Welterbe",
+    "UNESCO-Welterbe"
+   ]
+  ],
+  "photo": null,
+  "src": [
+   [
+    "Wikipedia (en): Villa Savoye",
+    "https://en.wikipedia.org/wiki/Villa_Savoye"
+   ],
+   [
+    "Wikidata: Q940746",
+    "https://www.wikidata.org/wiki/Q940746"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "fallingwater",
+  "qid": "Q463179",
+  "name": "Fallingwater",
+  "kind": "Einfamilienwohnhaus",
+  "tone": "gold",
+  "year": "1936–1939",
+  "styles": [
+   "Moderne"
+  ],
+  "styleLabel": "Moderne",
+  "addr": "Mill Run, Pennsylvania, USA",
+  "teaser": "Privathaus nahe Pittsburgh, Denkmalschutzobjekt",
+  "story": [
+   "Fallingwater is a house museum in Stewart Township in the Laurel Highlands of southwestern Pennsylvania, United States. Designed by the architect Frank Lloyd Wright, it is built partly over a waterfall on the Bear Run stream. The three-story residence was developed as a weekend retreat for Edgar J. Kaufmann Sr., the owner of Kaufmann's Department Store in Pittsburgh, and his wife Liliane. The Western Pennsylvania Conservancy (WPC), which has operated Fallingwater as a tourist attraction since 1963, maintains 5,000 acres (2,000 ha) surrounding the house."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1936–1939"
+   ],
+   [
+    "Architekt",
+    "Frank Lloyd Wright",
+    "q-Q5604"
+   ],
+   [
+    "Stil",
+    "Moderne, organische Architektur"
+   ],
+   [
+    "Ort",
+    "Mill Run, Pennsylvania, USA"
+   ],
+   [
+    "Typ",
+    "Einfamilienwohnhaus"
+   ],
+   [
+    "Welterbe",
+    "UNESCO-Welterbe"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Fallingwater_2007.jpg/1280px-Fallingwater_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Fallingwater_2007.jpg",
+   "author": "Carol M. Highsmith",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "width": 2957,
+   "height": 1940,
+   "attributionRequired": false
+  },
+  "src": [
+   [
+    "Wikipedia (en): Fallingwater",
+    "https://en.wikipedia.org/wiki/Fallingwater"
+   ],
+   [
+    "Wikidata: Q463179",
+    "https://www.wikidata.org/wiki/Q463179"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Fallingwater_2007.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "farnsworth-house",
+  "qid": "Q1397013",
+  "name": "Farnsworth House",
+  "kind": "Einfamilienwohnhaus",
+  "tone": "stone",
+  "year": "1951",
+  "styles": [
+   "Moderne"
+  ],
+  "styleLabel": "Neues Bauen",
+  "addr": "Plano, Illinois, USA",
+  "teaser": "house designed by Mies van der Rohe",
+  "story": [
+   "The Edith Farnsworth House is a historic house museum along the Fox River near Plano, Illinois, United States. Completed in 1951, it was designed by Ludwig Mies van der Rohe in the International Style and built as a weekend retreat for the nephrologist and physician Edith Farnsworth. It is one of three private residences Mies designed in the U.S. and is cited as a major modernist work. The house is raised 5+1⁄4 feet (1.6 m) above the floodplain, with a minimalist exterior and a mostly open plan interior. The surrounding 62-acre (25 ha) estate also includes a visitor center and exhibit gallery. The estate is owned and operated by the National Trust for Historic Preservation."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1951"
+   ],
+   [
+    "Architekt",
+    "Ludwig Mies van der Rohe",
+    "q-Q41508"
+   ],
+   [
+    "Stil",
+    "Neues Bauen"
+   ],
+   [
+    "Ort",
+    "Plano, Illinois, USA"
+   ],
+   [
+    "Typ",
+    "Einfamilienwohnhaus"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Farnsworth_House_by_Mies_Van_Der_Rohe_-_exterior-8.jpg/1280px-Farnsworth_House_by_Mies_Van_Der_Rohe_-_exterior-8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Farnsworth_House_by_Mies_Van_Der_Rohe_-_exterior-8.jpg",
+   "author": "Victor Grigas",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 5456,
+   "height": 3638,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Farnsworth House",
+    "https://en.wikipedia.org/wiki/Farnsworth_House"
+   ],
+   [
+    "Wikidata: Q1397013",
+    "https://www.wikidata.org/wiki/Q1397013"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Farnsworth_House_by_Mies_Van_Der_Rohe_-_exterior-8.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "seagram-building",
+  "qid": "Q737484",
+  "name": "Seagram Building",
+  "kind": "Wolkenkratzer",
+  "tone": "ink",
+  "year": "1958",
+  "styles": [
+   "Moderne"
+  ],
+  "styleLabel": "Internationaler Stil",
+  "addr": "New York, USA",
+  "teaser": "Hochhaus in New York City",
+  "story": [
+   "The Seagram Building is a skyscraper at 375 Park Avenue, between 52nd and 53rd streets, in the Midtown Manhattan neighborhood of New York City, New York, United States. It was designed in the International Style by Ludwig Mies van der Rohe along with Philip Johnson, Ely Jacques Kahn, and Robert Allan Jacobs. The high-rise tower is 515 feet (157 m) tall with 38 stories and, when completed in 1958, initially served as the headquarters of the Seagram Company, a Canadian distiller."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1958"
+   ],
+   [
+    "Architekt",
+    "Ludwig Mies van der Rohe",
+    "q-Q41508"
+   ],
+   [
+    "Architekt",
+    "Philip Johnson",
+    "q-Q183528"
+   ],
+   [
+    "Stil",
+    "Internationaler Stil"
+   ],
+   [
+    "Ort",
+    "New York, USA"
+   ],
+   [
+    "Typ",
+    "Wolkenkratzer"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Seagrambuilding.JPG/1280px-Seagrambuilding.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Seagrambuilding.JPG",
+   "author": "Max Hermus at Dutch Wikipedia",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "width": 1536,
+   "height": 2048,
+   "attributionRequired": false
+  },
+  "src": [
+   [
+    "Wikipedia (en): Seagram Building",
+    "https://en.wikipedia.org/wiki/Seagram_Building"
+   ],
+   [
+    "Wikidata: Q737484",
+    "https://www.wikidata.org/wiki/Q737484"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Seagrambuilding.JPG"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "oper-sydney",
+  "qid": "Q45178",
+  "name": "Sydney Opera House",
+  "kind": "Opernhaus",
+  "tone": "brick",
+  "year": "1973",
+  "styles": [
+   "Moderne"
+  ],
+  "styleLabel": "Expressionistische Architektur",
+  "addr": "Sydney, Australien",
+  "teaser": "Opernhaus und Wahrzeichen von Sydney, Australien",
+  "story": [
+   "The Sydney Opera House is a multi-venue performing arts centre in Sydney, New South Wales, Australia. Located on the foreshore of Sydney Harbour, it is widely regarded as one of the world's most famous and distinctive buildings, and a masterpiece of 20th-century architecture."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1973"
+   ],
+   [
+    "Architekt",
+    "Jørn Utzon",
+    "q-Q180398"
+   ],
+   [
+    "Architekt",
+    "Peter Brian Hall",
+    "q-Q64797517"
+   ],
+   [
+    "Stil",
+    "Expressionistische Architektur"
+   ],
+   [
+    "Ort",
+    "Sydney, Australien"
+   ],
+   [
+    "Typ",
+    "Opernhaus"
+   ],
+   [
+    "Welterbe",
+    "UNESCO-Welterbe"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Sydney_Opera_House_Sails.jpg/1280px-Sydney_Opera_House_Sails.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_Sails.jpg",
+   "author": "No machine-readable author provided. Roybb95~commonswiki assumed (based on copyr",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "width": 2125,
+   "height": 1405,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Sydney Opera House",
+    "https://en.wikipedia.org/wiki/Sydney_Opera_House"
+   ],
+   [
+    "Wikidata: Q45178",
+    "https://www.wikidata.org/wiki/Q45178"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_Sails.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "guggenheim-bilbao",
+  "qid": "Q179199",
+  "name": "Guggenheim-Museum Bilbao",
+  "kind": "Museumsgebäude",
+  "tone": "patina",
+  "year": "1997",
+  "styles": [
+   "Gegenwart"
+  ],
+  "styleLabel": "Dekonstruktivismus",
+  "addr": "Bilbao, Spanien",
+  "teaser": "Museum für Moderne Kunst in Bilbao",
+  "story": [
+   "The Guggenheim Museum Bilbao is a museum of modern and contemporary art in Bilbao, Biscay, Spain. It is one of several museums affiliated to the Solomon R. Guggenheim Foundation and features permanent and visiting exhibits of works by Spanish and international artists. It was inaugurated on 18 October 1997 by King Juan Carlos I of Spain, with an exhibition of 250 contemporary works of art. It is one of the largest museums in Spain."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1997"
+   ],
+   [
+    "Architekt",
+    "Frank Gehry",
+    "q-Q180374"
+   ],
+   [
+    "Ort",
+    "Bilbao, Spanien"
+   ],
+   [
+    "Typ",
+    "Museumsgebäude"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Museo_Guggenheim%2C_Bilbao_%2831273245344%29.jpg/1280px-Museo_Guggenheim%2C_Bilbao_%2831273245344%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Museo_Guggenheim,_Bilbao_(31273245344).jpg",
+   "author": "Naotake Murayama",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "width": 4272,
+   "height": 2848,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Guggenheim Museum Bilbao",
+    "https://en.wikipedia.org/wiki/Guggenheim_Museum_Bilbao"
+   ],
+   [
+    "Wikidata: Q179199",
+    "https://www.wikidata.org/wiki/Q179199"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Museo_Guggenheim,_Bilbao_(31273245344).jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "elbphilharmonie",
+  "qid": "Q673223",
+  "name": "Elbphilharmonie",
+  "kind": "Konzerthaus",
+  "tone": "gold",
+  "year": "2007–2016",
+  "styles": [
+   "Gegenwart"
+  ],
+  "styleLabel": "Gegenwart",
+  "addr": "Hamburg, Deutschland",
+  "teaser": "Konzerthaus in Hamburg",
+  "story": [
+   "The Elbphilharmonie, popularly nicknamed Elphi, is a concert hall in the HafenCity quarter of Hamburg, Germany, on the Grasbrook peninsula of the Elbe River."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "2007–2016"
+   ],
+   [
+    "Architekt",
+    "Herzog & de Meuron",
+    "q-Q308776"
+   ],
+   [
+    "Ort",
+    "Hamburg, Deutschland"
+   ],
+   [
+    "Typ",
+    "Konzerthaus"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/2019-05-10_Elbphilharmonie_Hamburg.jpg/1280px-2019-05-10_Elbphilharmonie_Hamburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-05-10_Elbphilharmonie_Hamburg.jpg",
+   "author": "Burkhard Mücke",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 5309,
+   "height": 2988,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Elbphilharmonie",
+    "https://en.wikipedia.org/wiki/Elbphilharmonie"
+   ],
+   [
+    "Wikidata: Q673223",
+    "https://www.wikidata.org/wiki/Q673223"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:2019-05-10_Elbphilharmonie_Hamburg.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "burj-khalifa",
+  "qid": "Q12495",
+  "name": "Burj Khalifa",
+  "kind": "Wolkenkratzer",
+  "tone": "stone",
+  "year": "2004–2010",
+  "styles": [
+   "Gegenwart"
+  ],
+  "styleLabel": "High-Tech-Architektur",
+  "addr": "Dubai, Vereinigte Arabische Emirate",
+  "teaser": "Wolkenkratzer in Dubai",
+  "story": [
+   "The Burj Khalifa is a megatall skyscraper in Dubai, United Arab Emirates. Designed by Skidmore, Owings & Merrill, it is the world's tallest structure, with a total height of 829.8 m and a roof height of 828 m (2,717 ft). It has been the tallest building in the world since its complete inauguration in 2011, surpassing Taipei 101, which had held the record since 2004."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "2004–2010"
+   ],
+   [
+    "Architekt",
+    "Adrian Smith",
+    "q-Q374276"
+   ],
+   [
+    "Architekt",
+    "Marshall Strabala",
+    "q-Q13647155"
+   ],
+   [
+    "Architekt",
+    "George J. Efstathiou",
+    "q-Q5540994"
+   ],
+   [
+    "Stil",
+    "High-Tech-Architektur, Neo-Futurismus"
+   ],
+   [
+    "Ort",
+    "Dubai, Vereinigte Arabische Emirate"
+   ],
+   [
+    "Typ",
+    "Wolkenkratzer"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Dubai_skyline_2015_%28crop%29.jpg/1280px-Dubai_skyline_2015_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Dubai_skyline_2015_(crop).jpg",
+   "author": "Tim.Reckmann",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 1558,
+   "height": 1179,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Burj Khalifa",
+    "https://en.wikipedia.org/wiki/Burj_Khalifa"
+   ],
+   [
+    "Wikidata: Q12495",
+    "https://www.wikidata.org/wiki/Q12495"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Dubai_skyline_2015_(crop).jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ }
+]
