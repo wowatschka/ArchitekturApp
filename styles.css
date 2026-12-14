@@ -162,3 +162,14 @@ img.ill.photo{object-fit:cover;object-position:center;width:100%;height:100%;dis
 .pills .pill.clear{max-width:52%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .lic{margin:10px 0 0;font:400 12.5px/1.45 var(--sans);color:var(--muted)}
 .lic a{color:inherit}
+
+/* Wischen und 3D-Einbettung */
+#view{overflow-x:hidden;overscroll-behavior-x:none}
+.hero:not(.v3),.dpanel{touch-action:pan-y}
+.gl{touch-action:auto;cursor:auto}
+.gl iframe{display:block;width:100%;height:100%;border:0;background:transparent}
+.hero.v3 .credit{display:none}
+.m3c{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);z-index:3;max-width:86%;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,.6);color:#fff;font:500 11px/1.3 var(--sans);text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.m3c:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.hero.v3 .gh{bottom:40px}
+.hero.full .m3c{bottom:max(14px,env(safe-area-inset-bottom))}
