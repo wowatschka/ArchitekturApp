@@ -672,5 +672,313 @@
    "license": "CC BY 3.0"
   },
   "wikidata": "https://www.wikidata.org/wiki/Q5540994"
+ },
+ {
+  "id": "q-Q2106252",
+  "qid": "Q2106252",
+  "name": "Postnik Jakowlew",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1500–1500",
+  "bio": "russischer Architekt",
+  "works": [
+   "basilius-kathedrale"
+  ],
+  "img": null,
+  "wikidata": "https://www.wikidata.org/wiki/Q2106252"
+ },
+ {
+  "id": "q-Q5075445",
+  "qid": "Q5075445",
+  "name": "Charles Barry",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1823–1900",
+  "bio": "British architect",
+  "works": [
+   "palace-of-westminster"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/RSC_Staircase.jpg/500px-RSC_Staircase.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:RSC_Staircase.jpg",
+   "author": "Giano (talk) (Uploads)",
+   "license": "CC0"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q5075445"
+ },
+ {
+  "id": "q-Q313288",
+  "qid": "Q313288",
+  "name": "Augustus Welby Northmore Pugin",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1812–1852",
+  "bio": "englischer Architekt und Architekturtheoretiker",
+  "works": [
+   "palace-of-westminster"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Augustus_Welby_Northmore_Pugin_from_NPG.jpg/500px-Augustus_Welby_Northmore_Pugin_from_NPG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Augustus_Welby_Northmore_Pugin_from_NPG.jpg",
+   "author": "Unidentified painter",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q313288"
+ },
+ {
+  "id": "q-Q313181",
+  "qid": "Q313181",
+  "name": "Carl Gotthard Langhans",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1732–1808",
+  "bio": "preußischer Baumeister und Architekt",
+  "works": [
+   "brandenburger-tor"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Carl_Gotthard_Langhans_Portrait_Detail_-_Wikimedia_-_Kopie.jpg/500px-Carl_Gotthard_Langhans_Portrait_Detail_-_Wikimedia_-_Kopie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Carl_Gotthard_Langhans_Portrait_Detail_-_Wikimedia_-_Kopie.jpg",
+   "author": "AnonymousUnknown author",
+   "license": "CC0"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q313181"
+ },
+ {
+  "id": "q-Q72120",
+  "qid": "Q72120",
+  "name": "Heinrich Strack",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1805–1880",
+  "bio": "deutscher Architekt (1805–1880)",
+  "works": [
+   "brandenburger-tor"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Johann_Heinrich_Strack.jpg/500px-Johann_Heinrich_Strack.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Johann_Heinrich_Strack.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q72120"
+ },
+ {
+  "id": "q-Q65901",
+  "qid": "Q65901",
+  "name": "Georg Wenzeslaus von Knobelsdorff",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1699–1753",
+  "bio": "deutscher Baumeister, Maler und Architekt in Preußen",
+  "works": [
+   "schloss-sanssouci"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Georg_Wenzeslaus_von_Knobelsdorff_1738.jpg/500px-Georg_Wenzeslaus_von_Knobelsdorff_1738.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Georg_Wenzeslaus_von_Knobelsdorff_1738.jpg",
+   "author": "Antoine Pesne",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q65901"
+ },
+ {
+  "id": "q-Q77357",
+  "qid": "Q77357",
+  "name": "Paul Wallot",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1841–1912",
+  "bio": "deutscher Architekt und Hochschullehrer",
+  "works": [
+   "reichstagsgebaeude"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/1894_Paul_Wallot.jpg/500px-1894_Paul_Wallot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:1894_Paul_Wallot.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q77357"
+ },
+ {
+  "id": "q-Q104898",
+  "qid": "Q104898",
+  "name": "Norman Foster",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "geboren 1935",
+  "bio": "britischer Architekt",
+  "works": [
+   "reichstagsgebaeude"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Un_edificio_sostenible_de_acero_y_cristal%2C_nuevo_proyecto_de_Foster_para_Madrid_04_%28cropped%29.jpg/500px-Un_edificio_sostenible_de_acero_y_cristal%2C_nuevo_proyecto_de_Foster_para_Madrid_04_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Un_edificio_sostenible_de_acero_y_cristal,_nuevo_proyecto_de_Foster_para_Madrid_04_(cropped).jpg",
+   "author": "Diario de Madrid",
+   "license": "CC BY 4.0"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q104898"
+ },
+ {
+  "id": "q-Q99324",
+  "qid": "Q99324",
+  "name": "Paul Baumgarten",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1900–1984",
+  "bio": "deutscher Architekt (1900–1984)",
+  "works": [
+   "reichstagsgebaeude"
+  ],
+  "img": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Bundesarchiv_B_145_Bild-P057014%2C_Berlin%2C_Verleihung_des_Berliner_Kunstpreises_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-P057014,_Berlin,_Verleihung_des_Berliner_Kunstpreises_(cropped).jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "CC BY-SA 3.0 de"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q99324"
+ },
+ {
+  "id": "q-Q10513613",
+  "qid": "Q10513613",
+  "name": "Kuai Xiang",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1398–1481",
+  "bio": "Chinese architect and engineer",
+  "works": [
+   "verbotene-stadt"
+  ],
+  "img": null,
+  "wikidata": "https://www.wikidata.org/wiki/Q10513613"
+ },
+ {
+  "id": "q-Q617190",
+  "qid": "Q617190",
+  "name": "Shreve, Lamb and Harmon",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "",
+  "bio": "Architekturbüro",
+  "works": [
+   "empire-state-building"
+  ],
+  "img": null,
+  "wikidata": "https://www.wikidata.org/wiki/Q617190"
+ },
+ {
+  "id": "q-Q706549",
+  "qid": "Q706549",
+  "name": "William Van Alen",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1883–1954",
+  "bio": "US-amerikanischer Architekt",
+  "works": [
+   "chrysler-building"
+  ],
+  "img": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/William_Van_Alen_%281883%E2%80%931954%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:William_Van_Alen_(1883%E2%80%931954).png",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q706549"
+ },
+ {
+  "id": "q-Q237412",
+  "qid": "Q237412",
+  "name": "Richard Rogers",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1933–2021",
+  "bio": "britischer Architekt italienischer Abstammung und Gewinner des Pritzker-Preises 2007",
+  "works": [
+   "centre-pompidou"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Richard_Rogers_%282013%29_%28cropped%29.jpg/500px-Richard_Rogers_%282013%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Richard_Rogers_(2013)_(cropped).jpg",
+   "author": "Dezeen",
+   "license": "CC BY 3.0"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q237412"
+ },
+ {
+  "id": "q-Q190148",
+  "qid": "Q190148",
+  "name": "Renzo Piano",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "geboren 1937",
+  "bio": "italienischer Architekt",
+  "works": [
+   "centre-pompidou"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Renzo_Piano%2C_portrait.jpg/500px-Renzo_Piano%2C_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Renzo_Piano,_portrait.jpg",
+   "author": "Cirone-Musi (Festival della Scienza, Genova)Color and edits by the uploader.",
+   "license": "CC BY-SA 2.0"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q190148"
+ },
+ {
+  "id": "q-Q177692",
+  "qid": "Q177692",
+  "name": "Andrea Palladio",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1508–1580",
+  "bio": "italienischer Architekt und Architekturtheoretiker (1508–1580)",
+  "works": [
+   "villa-rotonda"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Andrea_Palladio2.jpeg/500px-Andrea_Palladio2.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Andrea_Palladio2.jpeg",
+   "author": "Alessandro Maganza",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q177692"
+ },
+ {
+  "id": "q-Q309733",
+  "qid": "Q309733",
+  "name": "Vincenzo Scamozzi",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1548–1616",
+  "bio": "italienischer Architekt und Architekturtheoretiker",
+  "works": [
+   "villa-rotonda"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Scamozzi_portrait_by_Veronese.jpg/500px-Scamozzi_portrait_by_Veronese.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Scamozzi_portrait_by_Veronese.jpg",
+   "author": "Paolo Veronese",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q309733"
+ },
+ {
+  "id": "q-Q57481",
+  "qid": "Q57481",
+  "name": "Hans Scharoun",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1893–1972",
+  "bio": "deutscher Architekt",
+  "works": [
+   "berliner-philharmonie"
+  ],
+  "img": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Hans_Scharoun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Hans_Scharoun.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "CC BY-SA 3.0 de"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q57481"
  }
 ]

@@ -166,5 +166,131 @@
   "author": "PeeJaa",
   "license": "Sketchfab-Standardlizenz",
   "page": "https://sketchfab.com/3d-models/ad12df2228474a8da8e4f4b8bff18f3b"
+ },
+ "kolosseum": {
+  "uid": "544c64b6445e4899a17350c949b7766a",
+  "title": "Coliseo de Roma / Roman Colosseum",
+  "author": "Néstor F. Marqués",
+  "license": "",
+  "page": "https://sketchfab.com/3d-models/544c64b6445e4899a17350c949b7766a"
+ },
+ "basilius-kathedrale": {
+  "uid": "fb52c0ba7ab24c43a9c89530be24a695",
+  "title": "Saint Basil's Cathedral 3D Model",
+  "author": "Dinendra Neyo",
+  "license": "CC BY 4.0",
+  "page": "https://sketchfab.com/3d-models/fb52c0ba7ab24c43a9c89530be24a695"
+ },
+ "schiefer-turm-pisa": {
+  "uid": "f0456bc36bdc4bfd8890f0dfdaf86656",
+  "title": "Leaning tower of Pisa",
+  "author": "Aglaiapoulida",
+  "license": "CC BY 4.0",
+  "page": "https://sketchfab.com/3d-models/f0456bc36bdc4bfd8890f0dfdaf86656"
+ },
+ "markusdom": {
+  "uid": "6582cb69ee00465b8dcaff261f246231",
+  "title": "Saint Mark's Basilica",
+  "author": "mohamedhussien",
+  "license": "CC BY 4.0",
+  "page": "https://sketchfab.com/3d-models/6582cb69ee00465b8dcaff261f246231"
+ },
+ "westminster-abbey": {
+  "uid": "4412dbe28ec6406c9e4d21aaab099de3",
+  "title": "Westminster Abbey",
+  "author": "333DDD",
+  "license": "CC BY 4.0",
+  "page": "https://sketchfab.com/3d-models/4412dbe28ec6406c9e4d21aaab099de3"
+ },
+ "palace-of-westminster": {
+  "uid": "b2d9a724e079424a9c8ae857f1654ec6",
+  "title": "PALACE OF WESTMINSTER",
+  "author": "PeeJaa",
+  "license": "Sketchfab-Standardlizenz",
+  "page": "https://sketchfab.com/3d-models/b2d9a724e079424a9c8ae857f1654ec6"
+ },
+ "brandenburger-tor": {
+  "uid": "1df210f3fec941768ceb50c375856c10",
+  "title": "Brandenburg Gate, Germany",
+  "author": "Fovea",
+  "license": "CC BY 4.0",
+  "page": "https://sketchfab.com/3d-models/1df210f3fec941768ceb50c375856c10"
+ },
+ "reichstagsgebaeude": {
+  "uid": "fe92b38df11a4255a5df99088d8b0ba9",
+  "title": "Reichstag preview",
+  "author": "Nikitos & 3130",
+  "license": "CC BY 4.0",
+  "page": "https://sketchfab.com/3d-models/fe92b38df11a4255a5df99088d8b0ba9"
+ },
+ "pont-du-gard": {
+  "uid": "e0e9c01d0ec645729109e9bec2fa1da5",
+  "title": "Pont du Gard (Eric Bappel)",
+  "author": "pontdugard",
+  "license": "",
+  "page": "https://sketchfab.com/3d-models/e0e9c01d0ec645729109e9bec2fa1da5"
+ },
+ "verbotene-stadt": {
+  "uid": "5d300689fcae47ed980b38f680f59e02",
+  "title": "Forbidden city model",
+  "author": "Naffis Tang",
+  "license": "CC BY 4.0",
+  "page": "https://sketchfab.com/3d-models/5d300689fcae47ed980b38f680f59e02"
+ },
+ "burg-himeji": {
+  "uid": "6e33b2a9dd42486da236b015bce8c366",
+  "title": "Himeji Castle, Himeji, Hyogo, Japan",
+  "author": "Brian Trepanier",
+  "license": "CC BY 4.0",
+  "page": "https://sketchfab.com/3d-models/6e33b2a9dd42486da236b015bce8c366"
+ },
+ "al-khazneh": {
+  "uid": "39ef0f6c82224860ad49039d2534046d",
+  "title": "Al Khazneh - The Treasury, Petra",
+  "author": "Raiz",
+  "license": "",
+  "page": "https://sketchfab.com/3d-models/39ef0f6c82224860ad49039d2534046d"
+ },
+ "chichen-itza": {
+  "uid": "1624b224a7514762baf9025e6fe7dc4f",
+  "title": "El Castillo at Chichén Itzá",
+  "author": "CyArk",
+  "license": "",
+  "page": "https://sketchfab.com/3d-models/1624b224a7514762baf9025e6fe7dc4f"
+ },
+ "machu-picchu": {
+  "uid": "ce5fa32af6cf46ca9de57e1a780db651",
+  "title": "Machu Picchu - Peru, Andes Mountains",
+  "author": "Nate Loper",
+  "license": "CC BY 4.0",
+  "page": "https://sketchfab.com/3d-models/ce5fa32af6cf46ca9de57e1a780db651"
+ },
+ "empire-state-building": {
+  "uid": "ea4915140d774717ada3cf61d4ef201c",
+  "title": "Empire State Building",
+  "author": "mohamedhussien",
+  "license": "CC BY 4.0",
+  "page": "https://sketchfab.com/3d-models/ea4915140d774717ada3cf61d4ef201c"
+ },
+ "chrysler-building": {
+  "uid": "6345ce92f01b4e569d6d438f5038414f",
+  "title": "Chrysler Building",
+  "author": "mohamedhussien",
+  "license": "CC BY 4.0",
+  "page": "https://sketchfab.com/3d-models/6345ce92f01b4e569d6d438f5038414f"
+ },
+ "centre-pompidou": {
+  "uid": "6e092f736fb4440f9ff1c0641504c86d",
+  "title": "Centre Pompidou",
+  "author": "javiPnas",
+  "license": "",
+  "page": "https://sketchfab.com/3d-models/6e092f736fb4440f9ff1c0641504c86d"
+ },
+ "villa-rotonda": {
+  "uid": "af8119d87045412890c92b9ce0f4cc4d",
+  "title": "LA ROTONDA",
+  "author": "Chiara Modoni",
+  "license": "CC BY 4.0",
+  "page": "https://sketchfab.com/3d-models/af8119d87045412890c92b9ce0f4cc4d"
  }
 }

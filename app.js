@@ -1,4 +1,4 @@
-var APP_VERSION='0.4.0';
+var APP_VERSION='0.5.0';
 function start(GEN,GENA,MOD,TXT){
 'use strict';
 function S(inner){return '<svg class="ill" viewBox="0 0 320 230" aria-hidden="true" focusable="false"><rect class="f-ground" x="-500" y="196" width="1320" height="400"/>'+inner+'</svg>';}

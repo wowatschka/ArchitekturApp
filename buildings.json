@@ -891,6 +891,10 @@
     "q-Q778243"
    ],
    [
+    "Stil",
+    "Eisenarchitektur"
+   ],
+   [
     "Ort",
     "Paris, Frankreich"
    ],
@@ -1097,6 +1101,10 @@
     "Architekt",
     "Walter Gropius",
     "q-Q61071"
+   ],
+   [
+    "Stil",
+    "Bauhaus"
    ],
    [
     "Ort",
@@ -1504,6 +1512,10 @@
     "q-Q180374"
    ],
    [
+    "Stil",
+    "Dekonstruktivismus"
+   ],
+   [
     "Ort",
     "Bilbao, Spanien"
    ],
@@ -1564,6 +1576,10 @@
     "Architekt",
     "Herzog & de Meuron",
     "q-Q308776"
+   ],
+   [
+    "Stil",
+    "Gegenwart"
    ],
    [
     "Ort",
@@ -1672,6 +1688,1327 @@
    [
     "Foto auf Wikimedia Commons",
     "https://commons.wikimedia.org/wiki/File:Dubai_skyline_2015_(crop).jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "kolosseum",
+  "qid": "Q10285",
+  "name": "Kolosseum",
+  "kind": "Amphitheater",
+  "tone": "ink",
+  "year": "72–80 n. Chr.",
+  "styles": [
+   "Antike"
+  ],
+  "styleLabel": "Römische Architektur",
+  "addr": "Rom, Italien",
+  "teaser": "antikes Amphitheater in Rom, Italien",
+  "story": [
+   "The Colosseum is an elliptical amphitheatre in the centre of the city of Rome, Italy, just east of the Roman Forum. It is the largest ancient amphitheatre ever built, and is the largest standing amphitheatre in the world. Construction began under Emperor Vespasian in 72 and was completed in AD 80 under his successor and heir, Titus. Further modifications were made during the reign of Domitian. The three emperors who were patrons of the work are known as the Flavian dynasty, and the amphitheatre was named the Flavian Amphitheatre by later classicists and archaeologists for its association with their family name (Flavius)."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "72–80 n. Chr."
+   ],
+   [
+    "Stil",
+    "Römische Architektur"
+   ],
+   [
+    "Ort",
+    "Rom, Italien"
+   ],
+   [
+    "Typ",
+    "Amphitheater"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/1280px-Colosseo_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg",
+   "author": "FeaturedPics",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 12051,
+   "height": 8442,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Colosseum",
+    "https://en.wikipedia.org/wiki/Colosseum"
+   ],
+   [
+    "Wikidata: Q10285",
+    "https://www.wikidata.org/wiki/Q10285"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "basilius-kathedrale",
+  "qid": "Q129846",
+  "name": "Basilius-Kathedrale",
+  "kind": "Kathedrale",
+  "tone": "brick",
+  "year": "1555–1561",
+  "styles": [
+   "Frühe Neuzeit"
+  ],
+  "styleLabel": "Russische Architektur",
+  "addr": "Moskau, Russland",
+  "teaser": "Kirchengebäude in Moskau",
+  "story": [
+   "The Cathedral of Vasily the Blessed, commonly known as Saint Basil's Cathedral, is a Russian Orthodox church on Red Square in the historic centre of Moscow. It is one of the most popular cultural symbols of Russia. The building, now a museum, is officially known as the Cathedral of the Intercession of the Most Holy Theotokos on the Moat, or Pokrovsky Cathedral. It was built from 1555 to 1561 on orders from Ivan the Terrible and commemorates the capture of Kazan and Astrakhan. It was completed, with its colours, in 1683."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1555–1561"
+   ],
+   [
+    "Architekt",
+    "Postnik Jakowlew",
+    "q-Q2106252"
+   ],
+   [
+    "Stil",
+    "Russische Architektur"
+   ],
+   [
+    "Ort",
+    "Moskau, Russland"
+   ],
+   [
+    "Typ",
+    "Kathedrale"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/00_0568_Saint_Basil%27s_Cathedral_-_Moscow.jpg/1280px-00_0568_Saint_Basil%27s_Cathedral_-_Moscow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:00_0568_Saint_Basil%27s_Cathedral_-_Moscow.jpg",
+   "author": "W. Bulach",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 2000,
+   "height": 3000,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Saint Basil's Cathedral",
+    "https://en.wikipedia.org/wiki/Saint_Basil's_Cathedral"
+   ],
+   [
+    "Wikidata: Q129846",
+    "https://www.wikidata.org/wiki/Q129846"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:00_0568_Saint_Basil%27s_Cathedral_-_Moscow.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "schiefer-turm-pisa",
+  "qid": "Q39054",
+  "name": "Schiefer Turm von Pisa",
+  "kind": "Glockenturm",
+  "tone": "patina",
+  "year": "1173–1372",
+  "styles": [
+   "Mittelalter"
+  ],
+  "styleLabel": "Romanik",
+  "addr": "Pisa, Italien",
+  "teaser": "historisches Bauwerk in Pisa",
+  "story": [
+   "The Leaning Tower of Pisa, or simply the Tower of Pisa, is the campanile, or freestanding bell tower, of Pisa Cathedral. It is known for its nearly four-degree lean, the result of an unstable foundation. The tower is one of three structures in Pisa's Cathedral Square, which includes the cathedral and Pisa Baptistry. Over time, the flawed tower has become one of the most visited tourist attractions in the world as well as an architectural icon of Italy, receiving over 5 million visitors each year."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1173–1372"
+   ],
+   [
+    "Stil",
+    "Romanik"
+   ],
+   [
+    "Ort",
+    "Pisa, Italien"
+   ],
+   [
+    "Typ",
+    "Glockenturm"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Campanile_D%C3%B4me_-_Pise_%28IT52%29_-_2022-08-31_-_20.jpg/1280px-Campanile_D%C3%B4me_-_Pise_%28IT52%29_-_2022-08-31_-_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Campanile_D%C3%B4me_-_Pise_(IT52)_-_2022-08-31_-_20.jpg",
+   "author": "Chabe01",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 2601,
+   "height": 5767,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Leaning Tower of Pisa",
+    "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa"
+   ],
+   [
+    "Wikidata: Q39054",
+    "https://www.wikidata.org/wiki/Q39054"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Campanile_D%C3%B4me_-_Pise_(IT52)_-_2022-08-31_-_20.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "markusdom",
+  "qid": "Q172988",
+  "name": "Markusdom",
+  "kind": "Basilika",
+  "tone": "gold",
+  "year": "ab 1063",
+  "styles": [
+   "Mittelalter"
+  ],
+  "styleLabel": "Byzantinische Architektur",
+  "addr": "Venedig, Italien",
+  "teaser": "Kathedrale in Venedig",
+  "story": [
+   "The Patriarchal Cathedral Basilica of Saint Mark, commonly known as St Mark's Basilica, is the cathedral church of the Patriarchate of Venice; it became the episcopal seat of the Patriarch of Venice in 1807, replacing the earlier cathedral of San Pietro di Castello. It is dedicated to and holds the relics of Saint Mark the Evangelist, the patron saint of the city."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "ab 1063"
+   ],
+   [
+    "Stil",
+    "Byzantinische Architektur"
+   ],
+   [
+    "Ort",
+    "Venedig, Italien"
+   ],
+   [
+    "Typ",
+    "Basilika"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Venice_-_St._Marc%27s_Basilica_01.jpg/1280px-Venice_-_St._Marc%27s_Basilica_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Venice_-_St._Marc%27s_Basilica_01.jpg",
+   "author": "Nino Barbieri",
+   "license": "CC BY-SA 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+   "width": 3072,
+   "height": 2048,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): St Mark's Basilica",
+    "https://en.wikipedia.org/wiki/St_Mark's_Basilica"
+   ],
+   [
+    "Wikidata: Q172988",
+    "https://www.wikidata.org/wiki/Q172988"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Venice_-_St._Marc%27s_Basilica_01.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "westminster-abbey",
+  "qid": "Q5933",
+  "name": "Westminster Abbey",
+  "kind": "Abteikirche",
+  "tone": "stone",
+  "year": "ab 1245",
+  "styles": [
+   "Mittelalter"
+  ],
+  "styleLabel": "Gotik",
+  "addr": "London, Vereinigtes Königreich",
+  "teaser": "Krönungskirche der britischen Monarchie in London",
+  "story": [
+   "Westminster Abbey, formally titled the Collegiate Church of Saint Peter at Westminster, is an Anglican church in the City of Westminster, London, England. Since 1066, it has been the location of the coronations of 40 English and British monarchs and a burial site for 18 English, Scottish, and British monarchs. At least 16 royal weddings have taken place at the abbey since 1100."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "ab 1245"
+   ],
+   [
+    "Stil",
+    "Gotik"
+   ],
+   [
+    "Ort",
+    "London, Vereinigtes Königreich"
+   ],
+   [
+    "Typ",
+    "Abteikirche"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Westminster-Abbey.JPG/1280px-Westminster-Abbey.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Westminster-Abbey.JPG",
+   "author": "Σπάρτακος",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 3000,
+   "height": 4000,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Westminster Abbey",
+    "https://en.wikipedia.org/wiki/Westminster_Abbey"
+   ],
+   [
+    "Wikidata: Q5933",
+    "https://www.wikidata.org/wiki/Q5933"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Westminster-Abbey.JPG"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "palace-of-westminster",
+  "qid": "Q62408",
+  "name": "Palace of Westminster",
+  "kind": "Parlamentsgebäude",
+  "tone": "ink",
+  "year": "1840–1870",
+  "styles": [
+   "19. Jahrhundert"
+  ],
+  "styleLabel": "Neugotik",
+  "addr": "London, Vereinigtes Königreich",
+  "teaser": "Sitz des britischen Parlaments in London",
+  "story": [
+   "The Palace of Westminster is the meeting place of the Parliament of the United Kingdom and is located in London, England. It is colloquially known as the Houses of Parliament after the House of Commons and the House of Lords, the two legislative chambers which occupy the building. The palace is one of the centres of political life in the United Kingdom; \"Westminster\" has become a metonym for the UK Parliament and government, and the Westminster system of government commemorates the name of the palace. The Elizabeth Tower of the palace houses the bell nicknamed Big Ben and is a landmark of London and the United Kingdom in general. The palace has been a Grade I listed building since 1970 and part of a UNESCO World Heritage Site since 1987."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1840–1870"
+   ],
+   [
+    "Architekt",
+    "Charles Barry",
+    "q-Q5075445"
+   ],
+   [
+    "Architekt",
+    "Augustus Welby Northmore Pugin",
+    "q-Q313288"
+   ],
+   [
+    "Stil",
+    "Neugotik"
+   ],
+   [
+    "Ort",
+    "London, Vereinigtes Königreich"
+   ],
+   [
+    "Typ",
+    "Parlamentsgebäude"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Houses_of_Parliament_in_2022_%28cropped%29.jpg/1280px-Houses_of_Parliament_in_2022_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Houses_of_Parliament_in_2022_(cropped).jpg",
+   "author": "Terry Ott from Washington, DC Metro Area, United States of America",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "width": 5616,
+   "height": 2843,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Palace of Westminster",
+    "https://en.wikipedia.org/wiki/Palace_of_Westminster"
+   ],
+   [
+    "Wikidata: Q62408",
+    "https://www.wikidata.org/wiki/Q62408"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Houses_of_Parliament_in_2022_(cropped).jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "brandenburger-tor",
+  "qid": "Q82425",
+  "name": "Brandenburger Tor",
+  "kind": "Stadttor",
+  "tone": "brick",
+  "year": "1788–1791",
+  "styles": [
+   "Frühe Neuzeit"
+  ],
+  "styleLabel": "Klassizismus",
+  "addr": "Berlin, Deutschland",
+  "teaser": "klassizistisches Triumphtor in Berlin",
+  "story": [
+   "The Brandenburg Gate is an 18th-century neoclassical monument in Berlin, Germany. One of the best-known landmarks of the country, it was erected on the site of a former city gate that marked the start of the road from Berlin to Brandenburg an der Havel, the former capital of the Margraviate of Brandenburg. The current structure was built from 1788 to 1791 by orders of King Frederick William II of Prussia, based on designs by the royal architect Carl Gotthard Langhans. The bronze sculpture of the quadriga crowning the gate is a work by the sculptor Johann Gottfried Schadow."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1788–1791"
+   ],
+   [
+    "Architekt",
+    "Carl Gotthard Langhans",
+    "q-Q313181"
+   ],
+   [
+    "Architekt",
+    "Heinrich Strack",
+    "q-Q72120"
+   ],
+   [
+    "Stil",
+    "Klassizismus"
+   ],
+   [
+    "Ort",
+    "Berlin, Deutschland"
+   ],
+   [
+    "Typ",
+    "Stadttor"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Brandenburger_Tor_morgens.jpg/1280px-Brandenburger_Tor_morgens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_morgens.jpg",
+   "author": "Thomas Wolf, www.foto-tw.de",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 5009,
+   "height": 3347,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Brandenburg Gate",
+    "https://en.wikipedia.org/wiki/Brandenburg_Gate"
+   ],
+   [
+    "Wikidata: Q82425",
+    "https://www.wikidata.org/wiki/Q82425"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_morgens.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "schloss-sanssouci",
+  "qid": "Q151330",
+  "name": "Schloss Sanssouci",
+  "kind": "Schloss",
+  "tone": "patina",
+  "year": "1745–1747",
+  "styles": [
+   "Frühe Neuzeit"
+  ],
+  "styleLabel": "Friderizianisches Rokoko",
+  "addr": "Potsdam, Deutschland",
+  "teaser": "Schloss in Brandenburg, Deutschland",
+  "story": [
+   "Schloss Sanssouci is a historical building in Potsdam, near Berlin. Built by Prussian King Frederick the Great as his summer palace, it is often counted among the German rivals of Versailles. While Sanssouci is in the more intimate Rococo style and is far smaller than its French Baroque counterpart, it is similarly notable for the numerous temples and follies in the surrounding park. The palace was designed and built by Georg Wenzeslaus von Knobelsdorff between 1745 and 1747 to meet Frederick's need for a private residence where he could escape the pomp and ceremony of the royal court. The palace's name is a French phrase meaning \"without worries\" or \"carefree\", emphasising that the palace was meant as a place of relaxation rather than a seat of power."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1745–1747"
+   ],
+   [
+    "Architekt",
+    "Georg Wenzeslaus von Knobelsdorff",
+    "q-Q65901"
+   ],
+   [
+    "Stil",
+    "Friderizianisches Rokoko"
+   ],
+   [
+    "Ort",
+    "Potsdam, Deutschland"
+   ],
+   [
+    "Typ",
+    "Schloss"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/.00_2522_Schloss_Sanssouci_in_Potsdam.jpg/1280px-.00_2522_Schloss_Sanssouci_in_Potsdam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:.00_2522_Schloss_Sanssouci_in_Potsdam.jpg",
+   "author": "W. Bulach",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 3300,
+   "height": 2200,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Sanssouci",
+    "https://en.wikipedia.org/wiki/Sanssouci"
+   ],
+   [
+    "Wikidata: Q151330",
+    "https://www.wikidata.org/wiki/Q151330"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:.00_2522_Schloss_Sanssouci_in_Potsdam.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "reichstagsgebaeude",
+  "qid": "Q151897",
+  "name": "Reichstagsgebäude",
+  "kind": "Parlamentsgebäude",
+  "tone": "gold",
+  "year": "1884–1894",
+  "styles": [
+   "19. Jahrhundert"
+  ],
+  "styleLabel": "Neorenaissance",
+  "addr": "Berlin, Deutschland",
+  "teaser": "Sitz des Deutschen Bundestags",
+  "story": [
+   "The Reichstag is a historic legislative government building on Platz der Republik in Berlin that is the seat of the Bundestag parliament. It is also the meeting place of the Federal Convention, which elects the president of Germany."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1884–1894"
+   ],
+   [
+    "Architekt",
+    "Paul Wallot",
+    "q-Q77357"
+   ],
+   [
+    "Architekt",
+    "Norman Foster",
+    "q-Q104898"
+   ],
+   [
+    "Architekt",
+    "Paul Baumgarten",
+    "q-Q99324"
+   ],
+   [
+    "Stil",
+    "Neorenaissance"
+   ],
+   [
+    "Ort",
+    "Berlin, Deutschland"
+   ],
+   [
+    "Typ",
+    "Parlamentsgebäude"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg",
+   "author": "Jörg Braukmann",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 8483,
+   "height": 5000,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Reichstag building",
+    "https://en.wikipedia.org/wiki/Reichstag_building"
+   ],
+   [
+    "Wikidata: Q151897",
+    "https://www.wikidata.org/wiki/Q151897"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "pont-du-gard",
+  "qid": "Q189764",
+  "name": "Pont du Gard",
+  "kind": "Aquädukt",
+  "tone": "stone",
+  "year": "um 50 n. Chr.",
+  "styles": [
+   "Antike"
+  ],
+  "styleLabel": "Römische Architektur",
+  "addr": "bei Nîmes, Frankreich",
+  "teaser": "Aquädukt in Südfrankreich",
+  "story": [
+   "The Pont du Gard is an ancient Roman aqueduct bridge built in the first century AD to carry water over 50 km (31 mi) to the Roman colony of Nemausus (Nîmes). It crosses the river Gardon near the town of Vers-Pont-du-Gard in southern France. The Pont du Gard is one of the best preserved Roman aqueduct bridges. It was added to UNESCO's list of World Heritage sites in 1985 because of its exceptional preservation, historical importance, and architectural ingenuity."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "um 50 n. Chr."
+   ],
+   [
+    "Stil",
+    "Römische Architektur"
+   ],
+   [
+    "Ort",
+    "bei Nîmes, Frankreich"
+   ],
+   [
+    "Typ",
+    "Aquädukt"
+   ],
+   [
+    "Welterbe",
+    "UNESCO-Welterbe"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Pont_du_Gard_BLS.jpg/1280px-Pont_du_Gard_BLS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Pont_du_Gard_BLS.jpg",
+   "author": "Benh LIEU SONG (Flickr)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 12648,
+   "height": 4882,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Pont du Gard",
+    "https://en.wikipedia.org/wiki/Pont_du_Gard"
+   ],
+   [
+    "Wikidata: Q189764",
+    "https://www.wikidata.org/wiki/Q189764"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Pont_du_Gard_BLS.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "verbotene-stadt",
+  "qid": "Q80290",
+  "name": "Verbotene Stadt",
+  "kind": "Kaiserpalast",
+  "tone": "ink",
+  "year": "1406–1420",
+  "styles": [
+   "Frühe Neuzeit"
+  ],
+  "styleLabel": "Chinesische Palastarchitektur",
+  "addr": "Peking, China",
+  "teaser": "Palast in Peking",
+  "story": [
+   "The Forbidden City is the imperial palace complex in the center of the Imperial City in Beijing, China. It was the residence of twenty-four Ming and Qing dynasty Emperors and was the center of political power in China from 1420 to 1924. The palace is now administered by the Palace Museum and has been a UNESCO World Heritage Site since 1987. The Forbidden City is one of the most famous palaces in all of Chinese history and is the largest preserved royal palace complex still standing in the world."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1406–1420"
+   ],
+   [
+    "Architekt",
+    "Kuai Xiang",
+    "q-Q10513613"
+   ],
+   [
+    "Stil",
+    "Chinesische Palastarchitektur"
+   ],
+   [
+    "Ort",
+    "Peking, China"
+   ],
+   [
+    "Typ",
+    "Kaiserpalast"
+   ],
+   [
+    "Welterbe",
+    "UNESCO-Welterbe"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Hall_of_Supreme_Harmony_%2820241127120000%29.jpg/1280px-Hall_of_Supreme_Harmony_%2820241127120000%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Hall_of_Supreme_Harmony_(20241127120000).jpg",
+   "author": "N509FZ",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 7190,
+   "height": 4793,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Forbidden City",
+    "https://en.wikipedia.org/wiki/Forbidden_City"
+   ],
+   [
+    "Wikidata: Q80290",
+    "https://www.wikidata.org/wiki/Q80290"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Hall_of_Supreme_Harmony_(20241127120000).jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "burg-himeji",
+  "qid": "Q188754",
+  "name": "Burg Himeji",
+  "kind": "Burg",
+  "tone": "brick",
+  "year": "1601–1609",
+  "styles": [
+   "Frühe Neuzeit"
+  ],
+  "styleLabel": "Japanische Burgenarchitektur",
+  "addr": "Himeji, Japan",
+  "teaser": "Burg in Japan",
+  "story": [
+   "Himeji Castle  is a hilltop Japanese castle complex situated in Himeji, a city in Hyōgo Prefecture, Japan. The castle is regarded as the finest surviving example of prototypical Japanese castle architecture, comprising a network of 83 structures with advanced defensive systems from the feudal period. The castle is frequently known as Hakuro-jō or Shirasagi-jō because of its brilliant white exterior and supposed resemblance to a bird taking flight."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1601–1609"
+   ],
+   [
+    "Stil",
+    "Japanische Burgenarchitektur"
+   ],
+   [
+    "Ort",
+    "Himeji, Japan"
+   ],
+   [
+    "Typ",
+    "Burg"
+   ],
+   [
+    "Welterbe",
+    "UNESCO-Welterbe"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Himeji_castle_in_may_2015.jpg/1280px-Himeji_castle_in_may_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Himeji_castle_in_may_2015.jpg",
+   "author": "Nikos Kitsakis",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 5632,
+   "height": 3754,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Himeji Castle",
+    "https://en.wikipedia.org/wiki/Himeji_Castle"
+   ],
+   [
+    "Wikidata: Q188754",
+    "https://www.wikidata.org/wiki/Q188754"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Himeji_castle_in_may_2015.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "al-khazneh",
+  "qid": "Q1259626",
+  "name": "Al-Khazneh (Petra)",
+  "kind": "Felsengrab",
+  "tone": "patina",
+  "year": "1. Jh. n. Chr.",
+  "styles": [
+   "Antike"
+  ],
+  "styleLabel": "Nabatäische Architektur",
+  "addr": "Petra, Jordanien",
+  "teaser": "Mausoleum in Petra",
+  "story": [
+   "Al-Khazneh, also known as Khaznat el-Far'oun, is one of the most elaborate rock-cut tombs in Petra, a city of the Nabatean Kingdom inhabited by the Arabs in ancient times. As with most of the other buildings in this ancient town, including the Monastery, this structure was carved out of a sandstone rock face."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1. Jh. n. Chr."
+   ],
+   [
+    "Stil",
+    "Nabatäische Architektur"
+   ],
+   [
+    "Ort",
+    "Petra, Jordanien"
+   ],
+   [
+    "Typ",
+    "Felsengrab"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Al_Khazneh_Petra_edit_2.jpg/1280px-Al_Khazneh_Petra_edit_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Al_Khazneh_Petra_edit_2.jpg",
+   "author": "Al_Khazneh_Petra.jpg: Graham Racher from London, UK derivative work: MrPanyGoff",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "width": 1683,
+   "height": 2810,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Al-Khazneh",
+    "https://en.wikipedia.org/wiki/Al-Khazneh"
+   ],
+   [
+    "Wikidata: Q1259626",
+    "https://www.wikidata.org/wiki/Q1259626"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Al_Khazneh_Petra_edit_2.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "chichen-itza",
+  "qid": "Q1128327",
+  "name": "El Castillo (Chichén Itzá)",
+  "kind": "Stufenpyramide",
+  "tone": "gold",
+  "year": "9.–12. Jh.",
+  "styles": [
+   "Mittelalter"
+  ],
+  "styleLabel": "Maya-Architektur",
+  "addr": "Chichén Itzá, Mexiko",
+  "teaser": "Tempelpyramide in Mexiko",
+  "story": [
+   "El Castillo, also known as the Temple of Kukulcán, is a Mesoamerican step-pyramid that dominates the center of the Chichen Itza archaeological site in the Mexican state of Yucatán. The temple building is more formally designated by archaeologists as Chichen Itza Structure 5B18."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "9.–12. Jh."
+   ],
+   [
+    "Stil",
+    "Maya-Architektur"
+   ],
+   [
+    "Ort",
+    "Chichén Itzá, Mexiko"
+   ],
+   [
+    "Typ",
+    "Stufenpyramide"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Chichen_Itza_3.jpg/1280px-Chichen_Itza_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Chichen_Itza_3.jpg",
+   "author": "Daniel Schwen",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 9771,
+   "height": 5197,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): El Castillo, Chichen Itza",
+    "https://en.wikipedia.org/wiki/El_Castillo%2C_Chichen_Itza"
+   ],
+   [
+    "Wikidata: Q1128327",
+    "https://www.wikidata.org/wiki/Q1128327"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Chichen_Itza_3.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "machu-picchu",
+  "qid": "Q676203",
+  "name": "Machu Picchu",
+  "kind": "Inka-Stadt",
+  "tone": "stone",
+  "year": "um 1450",
+  "styles": [
+   "Frühe Neuzeit"
+  ],
+  "styleLabel": "Inka-Architektur",
+  "addr": "bei Cusco, Peru",
+  "teaser": "Ruinenstadt in Peru",
+  "story": [
+   "Machu Picchu is a 15th-century Inca citadel located in the Eastern Cordillera of southern Peru on a mountain ridge at 2,430 meters (7,970 ft). It is situated in the Machupicchu District of Urubamba Province about 80 kilometers northwest of Cusco, above the Sacred Valley and along the Urubamba River, which forms a deep canyon with a subtropical mountain climate."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "um 1450"
+   ],
+   [
+    "Stil",
+    "Inka-Architektur"
+   ],
+   [
+    "Ort",
+    "bei Cusco, Peru"
+   ],
+   [
+    "Typ",
+    "Inka-Stadt"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Machu_Picchu%2C_2023_%28012%29.jpg/1280px-Machu_Picchu%2C_2023_%28012%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_2023_(012).jpg",
+   "author": "Draceane",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 6960,
+   "height": 4640,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Machu Picchu",
+    "https://en.wikipedia.org/wiki/Machu_Picchu"
+   ],
+   [
+    "Wikidata: Q676203",
+    "https://www.wikidata.org/wiki/Q676203"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_2023_(012).jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "empire-state-building",
+  "qid": "Q9188",
+  "name": "Empire State Building",
+  "kind": "Wolkenkratzer",
+  "tone": "ink",
+  "year": "1930–1931",
+  "styles": [
+   "Moderne"
+  ],
+  "styleLabel": "Art déco",
+  "addr": "New York, USA",
+  "teaser": "Wolkenkratzer in New York",
+  "story": [
+   "The Empire State Building is a 102-story, supertall skyscraper in the Midtown South neighborhood of Manhattan, New York City, United States. The building was designed in the Art Deco style by Shreve, Lamb & Harmon and constructed between 1930 and 1931. Its name is derived from \"Empire State\", the nickname of New York state. The building has a roof height of 1,250 feet (380 m) and stands a total of 1,454 feet (443.2 m) tall including its antenna. The Empire State Building was the world's tallest building until the North Tower of the World Trade Center was topped out in 1970; following the September 11 attacks in 2001, the Empire State Building was once more New York City's tallest building until it was surpassed in 2012 by One World Trade Center. As of 2025, the building is the eighth-tallest building in New York City, the tenth-tallest completed skyscraper in the United States, and the 59th-tallest completed skyscraper in the world."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1930–1931"
+   ],
+   [
+    "Architekt",
+    "Shreve, Lamb and Harmon",
+    "q-Q617190"
+   ],
+   [
+    "Stil",
+    "Art déco"
+   ],
+   [
+    "Ort",
+    "New York, USA"
+   ],
+   [
+    "Typ",
+    "Wolkenkratzer"
+   ]
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Empire_State_Building_%28aerial_view%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Empire_State_Building_(aerial_view).jpg",
+   "author": "Sam Valadi",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "width": 846,
+   "height": 1270,
+   "attributionRequired": false
+  },
+  "src": [
+   [
+    "Wikipedia (en): Empire State Building",
+    "https://en.wikipedia.org/wiki/Empire_State_Building"
+   ],
+   [
+    "Wikidata: Q9188",
+    "https://www.wikidata.org/wiki/Q9188"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Empire_State_Building_(aerial_view).jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "chrysler-building",
+  "qid": "Q11274",
+  "name": "Chrysler Building",
+  "kind": "Wolkenkratzer",
+  "tone": "brick",
+  "year": "1928–1930",
+  "styles": [
+   "Moderne"
+  ],
+  "styleLabel": "Art déco",
+  "addr": "New York, USA",
+  "teaser": "Wolkenkratzer in New York City",
+  "story": [
+   "The Chrysler Building is a 1,046-foot-tall (319 m), Art Deco-style supertall skyscraper in the East Midtown neighborhood of Manhattan, New York City, United States. Located at the intersection of 42nd Street and Lexington Avenue, it is the tallest steel-framed brick building in the world. It was both the world's first supertall skyscraper and the world's tallest building for 11 months after its completion in 1930. As of 2019, the Chrysler is the 13th-tallest building in the city, tied with The New York Times Building."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1928–1930"
+   ],
+   [
+    "Architekt",
+    "William Van Alen",
+    "q-Q706549"
+   ],
+   [
+    "Stil",
+    "Art déco"
+   ],
+   [
+    "Ort",
+    "New York, USA"
+   ],
+   [
+    "Typ",
+    "Wolkenkratzer"
+   ]
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Chrysler_Building_by_David_Shankbone_Retouched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Chrysler_Building_by_David_Shankbone_Retouched.jpg",
+   "author": "w:User:Overand derivative work: Overand (talk)",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "width": 1036,
+   "height": 3055,
+   "attributionRequired": false
+  },
+  "src": [
+   [
+    "Wikipedia (en): Chrysler Building",
+    "https://en.wikipedia.org/wiki/Chrysler_Building"
+   ],
+   [
+    "Wikidata: Q11274",
+    "https://www.wikidata.org/wiki/Q11274"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Chrysler_Building_by_David_Shankbone_Retouched.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "centre-pompidou",
+  "qid": "Q178065",
+  "name": "Centre Pompidou",
+  "kind": "Kulturzentrum",
+  "tone": "patina",
+  "year": "1971–1977",
+  "styles": [
+   "Moderne"
+  ],
+  "styleLabel": "High-Tech-Architektur",
+  "addr": "Paris, Frankreich",
+  "teaser": "Nationales Kulturzentrum für zeitgenössische Kunst in Paris, Frankreich (verwenden Sie Q125769482 für die öffentliche Einrichtung, die das Zentrum verwaltet)",
+  "story": [
+   "The Centre Pompidou, more fully the Centre national d'art et de culture Georges-Pompidou, also known as the Pompidou Centre in English and colloquially as Beaubourg, is a building complex in Paris, France. It was designed in the style of high-tech architecture by the architectural team of Richard Rogers, Su Rogers and Renzo Piano, along with Gianfranco Franchini. It is named after Georges Pompidou, the President of France from 1969 to 1974 who commissioned the building, and was officially opened on 31 January 1977 by President Valéry Giscard d'Estaing."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1971–1977"
+   ],
+   [
+    "Architekt",
+    "Richard Rogers",
+    "q-Q237412"
+   ],
+   [
+    "Architekt",
+    "Renzo Piano",
+    "q-Q190148"
+   ],
+   [
+    "Stil",
+    "High-Tech-Architektur"
+   ],
+   [
+    "Ort",
+    "Paris, Frankreich"
+   ],
+   [
+    "Typ",
+    "Kulturzentrum"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Paris_Montmartre_Blick_aufs_Centre_Georges-Pompidou.jpg/1280px-Paris_Montmartre_Blick_aufs_Centre_Georges-Pompidou.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Paris_Montmartre_Blick_aufs_Centre_Georges-Pompidou.jpg",
+   "author": "Zairon",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 4584,
+   "height": 2509,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Centre Pompidou",
+    "https://en.wikipedia.org/wiki/Centre_Pompidou"
+   ],
+   [
+    "Wikidata: Q178065",
+    "https://www.wikidata.org/wiki/Q178065"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Paris_Montmartre_Blick_aufs_Centre_Georges-Pompidou.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "villa-rotonda",
+  "qid": "Q505574",
+  "name": "Villa Rotonda",
+  "kind": "Villa",
+  "tone": "gold",
+  "year": "ab 1566",
+  "styles": [
+   "Renaissance"
+  ],
+  "styleLabel": "Renaissance (Palladianismus)",
+  "addr": "Vicenza, Italien",
+  "teaser": "Villa nahe Vicenza, Italien",
+  "story": [
+   "Villa La Rotonda is a Renaissance villa just outside Vicenza in Northern Italy designed by Italian Renaissance architect Andrea Palladio, and begun in 1567, though not completed until 1605. The villa's official name is Villa Almerico Capra Valmarana, but it is also known as \"La Rotonda\", \"Villa Rotonda\", \"Villa Capra\", and \"Villa Almerico Capra\". The name Capra derives from the Capra brothers, who completed the building after they acquired it in 1592. Along with other works by Palladio, the building is conserved as part of the World Heritage Site \"City of Vicenza and the Palladian Villas of the Veneto\"."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "ab 1566"
+   ],
+   [
+    "Architekt",
+    "Andrea Palladio",
+    "q-Q177692"
+   ],
+   [
+    "Architekt",
+    "Vincenzo Scamozzi",
+    "q-Q309733"
+   ],
+   [
+    "Stil",
+    "Renaissance (Palladianismus)"
+   ],
+   [
+    "Ort",
+    "Vicenza, Italien"
+   ],
+   [
+    "Typ",
+    "Villa"
+   ],
+   [
+    "Welterbe",
+    "UNESCO-Welterbe"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/07-Villa-Rotonda-Palladio.jpg/1280px-07-Villa-Rotonda-Palladio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:07-Villa-Rotonda-Palladio.jpg",
+   "author": "Quinok",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 1600,
+   "height": 1067,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Villa La Rotonda",
+    "https://en.wikipedia.org/wiki/Villa_La_Rotonda"
+   ],
+   [
+    "Wikidata: Q505574",
+    "https://www.wikidata.org/wiki/Q505574"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:07-Villa-Rotonda-Palladio.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "berliner-philharmonie",
+  "qid": "Q32653910",
+  "name": "Berliner Philharmonie",
+  "kind": "Konzerthaus",
+  "tone": "stone",
+  "year": "1960–1963",
+  "styles": [
+   "Moderne"
+  ],
+  "styleLabel": "Organische Architektur",
+  "addr": "Berlin, Deutschland",
+  "teaser": "Konzerthaus in Berlin",
+  "story": [
+   "The Berliner Philharmonie is a concert hall in Berlin, Germany, and home to the Berlin Philharmonic Orchestra."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1960–1963"
+   ],
+   [
+    "Architekt",
+    "Hans Scharoun",
+    "q-Q57481"
+   ],
+   [
+    "Stil",
+    "Organische Architektur"
+   ],
+   [
+    "Ort",
+    "Berlin, Deutschland"
+   ],
+   [
+    "Typ",
+    "Konzerthaus"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Berlin_Philharmonie_asv2018-05_img2.jpg/1280px-Berlin_Philharmonie_asv2018-05_img2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Berlin_Philharmonie_asv2018-05_img2.jpg",
+   "author": "A.Savin",
+   "license": "FAL",
+   "licenseUrl": "http://artlibre.org/licence/lal/en",
+   "width": 7594,
+   "height": 3797,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Berliner Philharmonie",
+    "https://en.wikipedia.org/wiki/Berliner_Philharmonie"
+   ],
+   [
+    "Wikidata: Q32653910",
+    "https://www.wikidata.org/wiki/Q32653910"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Berlin_Philharmonie_asv2018-05_img2.jpg"
    ]
   ],
   "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
