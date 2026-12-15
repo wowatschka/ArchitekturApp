@@ -3012,5 +3012,1609 @@
    ]
   ],
   "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "veitsdom",
+  "qid": "Q5949",
+  "name": "Veitsdom",
+  "kind": "Kathedrale",
+  "tone": "ink",
+  "year": "1344–1929",
+  "styles": [
+   "Mittelalter"
+  ],
+  "styleLabel": "Gotik",
+  "addr": "Prag, Tschechien",
+  "teaser": "Kathedrale des Erzbistums Prag",
+  "story": [
+   "The Metropolitan Cathedral of Saints Vitus, Wenceslaus and Adalbert is a Catholic metropolitan cathedral in Prague, and the seat of the Archbishop of Prague. Until 1997, the cathedral was dedicated only to Saint Vitus, and is still commonly named only as St. Vitus Cathedral."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1344–1929"
+   ],
+   [
+    "Architekt",
+    "Matthias von Arras",
+    "q-Q388362"
+   ],
+   [
+    "Architekt",
+    "Peter Parler",
+    "q-Q61332"
+   ],
+   [
+    "Architekt",
+    "Josef Mocker",
+    "q-Q731384"
+   ],
+   [
+    "Stil",
+    "Gotik"
+   ],
+   [
+    "Ort",
+    "Prag, Tschechien"
+   ],
+   [
+    "Typ",
+    "Kathedrale"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Praha%2C_Katedr%C3%A1la%2C_JV_01.jpg/1280px-Praha%2C_Katedr%C3%A1la%2C_JV_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Praha,_Katedr%C3%A1la,_JV_01.jpg",
+   "author": "o¬.",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "width": 6160,
+   "height": 6098,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): St. Vitus Cathedral",
+    "https://en.wikipedia.org/wiki/St._Vitus_Cathedral"
+   ],
+   [
+    "Wikidata: Q5949",
+    "https://www.wikidata.org/wiki/Q5949"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Praha,_Katedr%C3%A1la,_JV_01.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "karlsbruecke",
+  "qid": "Q204871",
+  "name": "Karlsbrücke",
+  "kind": "Steinbrücke",
+  "tone": "brick",
+  "year": "1357–1402",
+  "styles": [
+   "Mittelalter"
+  ],
+  "styleLabel": "Gotik",
+  "addr": "Prag, Tschechien",
+  "teaser": "Brücke über die Moldau in Prag, Tschechien",
+  "story": [
+   "Charles Bridge is a medieval stone arch bridge that crosses the Vltava river in Prague, Czech Republic. Its construction started in 1357 under the auspices of King Charles IV, and finished in the early 15th century. The bridge replaced the old Judith Bridge built 1158–1172 that had been severely damaged by a flood in 1342. This new bridge was originally called Stone Bridge or Prague Bridge, but has been referred to as \"Charles Bridge\" since 1870."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1357–1402"
+   ],
+   [
+    "Architekt",
+    "Peter Parler",
+    "q-Q61332"
+   ],
+   [
+    "Stil",
+    "Gotik"
+   ],
+   [
+    "Ort",
+    "Prag, Tschechien"
+   ],
+   [
+    "Typ",
+    "Steinbrücke"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Prague_07-2016_View_from_Petrinska_Tower_img2.jpg/1280px-Prague_07-2016_View_from_Petrinska_Tower_img2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Prague_07-2016_View_from_Petrinska_Tower_img2.jpg",
+   "author": "A.Savin",
+   "license": "FAL",
+   "licenseUrl": "http://artlibre.org/licence/lal/en",
+   "width": 5021,
+   "height": 3347,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Charles Bridge",
+    "https://en.wikipedia.org/wiki/Charles_Bridge"
+   ],
+   [
+    "Wikidata: Q204871",
+    "https://www.wikidata.org/wiki/Q204871"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Prague_07-2016_View_from_Petrinska_Tower_img2.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "astronomische-uhr-prag",
+  "qid": "Q729370",
+  "name": "Prager Astronomische Uhr",
+  "kind": "Astronomische Uhr",
+  "tone": "patina",
+  "year": "ab 1410",
+  "styles": [
+   "Mittelalter"
+  ],
+  "styleLabel": "Gotik",
+  "addr": "Prag, Tschechien",
+  "teaser": "astronomische Uhr",
+  "story": [
+   "The Prague astronomical clock, or Prague Orloj, is a medieval astronomical clock attached to the Old Town Hall in Prague, the capital of the Czech Republic."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "ab 1410"
+   ],
+   [
+    "Stil",
+    "Gotik"
+   ],
+   [
+    "Ort",
+    "Prag, Tschechien"
+   ],
+   [
+    "Typ",
+    "Astronomische Uhr"
+   ]
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Astronomical_Clock_%288341899828%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Astronomical_Clock_(8341899828).jpg",
+   "author": "Steve Collis from Melbourne, Australia",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "width": 1068,
+   "height": 1600,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Prague astronomical clock",
+    "https://en.wikipedia.org/wiki/Prague_astronomical_clock"
+   ],
+   [
+    "Wikidata: Q729370",
+    "https://www.wikidata.org/wiki/Q729370"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Astronomical_Clock_(8341899828).jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "teynkirche",
+  "qid": "Q1453427",
+  "name": "Teynkirche",
+  "kind": "Pfarrkirche",
+  "tone": "gold",
+  "year": "14. Jh.–1511",
+  "styles": [
+   "Mittelalter"
+  ],
+  "styleLabel": "Gotik",
+  "addr": "Prag, Tschechien",
+  "teaser": "Christliches Gotteshaus in der Prager Altstadt",
+  "story": [
+   "The Church of the Mother of God in front of Týn, or Church of Our Lady in front of Týn, is a Gothic church and a dominant feature of the Old Town of Prague, Czech Republic. It has been the main church of this part of the city since the 14th century. The church's two towers are 80 m high, and each tower's spire is topped by eight smaller spires in two layers of four."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "14. Jh.–1511"
+   ],
+   [
+    "Stil",
+    "Gotik"
+   ],
+   [
+    "Ort",
+    "Prag, Tschechien"
+   ],
+   [
+    "Typ",
+    "Pfarrkirche"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Prague_07-2016_View_from_Old_Town_Hall_Tower_img2.jpg/1280px-Prague_07-2016_View_from_Old_Town_Hall_Tower_img2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Prague_07-2016_View_from_Old_Town_Hall_Tower_img2.jpg",
+   "author": "A.Savin",
+   "license": "FAL",
+   "licenseUrl": "http://artlibre.org/licence/lal/en",
+   "width": 3368,
+   "height": 5052,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Church of Our Lady before Týn",
+    "https://en.wikipedia.org/wiki/Church_of_Our_Lady_before_T%C3%BDn"
+   ],
+   [
+    "Wikidata: Q1453427",
+    "https://www.wikidata.org/wiki/Q1453427"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Prague_07-2016_View_from_Old_Town_Hall_Tower_img2.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "tanzendes-haus",
+  "qid": "Q244816",
+  "name": "Tanzendes Haus",
+  "kind": "Bürogebäude",
+  "tone": "stone",
+  "year": "1992–1996",
+  "styles": [
+   "Gegenwart"
+  ],
+  "styleLabel": "Dekonstruktivismus",
+  "addr": "Prag, Tschechien",
+  "teaser": "Bürogebäude in der tschechischen Hauptstadt Prag",
+  "story": [
+   "The Dancing House, or Ginger and Fred, is the nickname given to the Nationale-Nederlanden building on the Rašínovo nábřeží in Prague, Czech Republic. It was designed by the Croatian-Czech architect Vlado Milunić in cooperation with Canadian-American architect Frank Gehry on a vacant riverfront plot. The building was designed in 1992. The construction, carried out by BESIX, was completed four years later in 1996."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1992–1996"
+   ],
+   [
+    "Architekt",
+    "Vlado Milunić",
+    "q-Q521787"
+   ],
+   [
+    "Architekt",
+    "Frank Gehry",
+    "q-Q180374"
+   ],
+   [
+    "Stil",
+    "Dekonstruktivismus"
+   ],
+   [
+    "Ort",
+    "Prag, Tschechien"
+   ],
+   [
+    "Typ",
+    "Bürogebäude"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/La_Casa_Danzante_de_Praga_1.JPG/1280px-La_Casa_Danzante_de_Praga_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:La_Casa_Danzante_de_Praga_1.JPG",
+   "author": "No machine-readable author provided. Chosovi assumed (based on copyright claims)",
+   "license": "CC BY-SA 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+   "width": 1479,
+   "height": 2227,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Dancing House",
+    "https://en.wikipedia.org/wiki/Dancing_House"
+   ],
+   [
+    "Wikidata: Q244816",
+    "https://www.wikidata.org/wiki/Q244816"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:La_Casa_Danzante_de_Praga_1.JPG"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "villa-mueller",
+  "qid": "Q1468582",
+  "name": "Villa Müller",
+  "kind": "Villa",
+  "tone": "ink",
+  "year": "1930",
+  "styles": [
+   "Moderne"
+  ],
+  "styleLabel": "Raumplan (Moderne)",
+  "addr": "Prag, Tschechien",
+  "teaser": "Denkmalschutzobjekt in Tschechien",
+  "story": [
+   "The Villa Müller is a Modernist villa in Prague, Czech Republic built in 1930. It was designed by Adolf Loos as a residence for František Müller, co-owner of the Kapsa-Müller construction company from Plzeň."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1930"
+   ],
+   [
+    "Architekt",
+    "Adolf Loos",
+    "q-Q44323"
+   ],
+   [
+    "Architekt",
+    "Karel Lhota",
+    "q-Q22616892"
+   ],
+   [
+    "Stil",
+    "Raumplan (Moderne)"
+   ],
+   [
+    "Ort",
+    "Prag, Tschechien"
+   ],
+   [
+    "Typ",
+    "Villa"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/St%C5%99e%C5%A1ovice_M%C3%BCllerova_vila_1.jpg/1280px-St%C5%99e%C5%A1ovice_M%C3%BCllerova_vila_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:St%C5%99e%C5%A1ovice_M%C3%BCllerova_vila_1.jpg",
+   "author": "VitVit",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 2000,
+   "height": 1429,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Villa Müller",
+    "https://en.wikipedia.org/wiki/Villa_M%C3%BCller"
+   ],
+   [
+    "Wikidata: Q1468582",
+    "https://www.wikidata.org/wiki/Q1468582"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:St%C5%99e%C5%A1ovice_M%C3%BCllerova_vila_1.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "nationaltheater-prag",
+  "qid": "Q732697",
+  "name": "Nationaltheater Prag",
+  "kind": "Theater",
+  "tone": "brick",
+  "year": "1868–1883",
+  "styles": [
+   "19. Jahrhundert"
+  ],
+  "styleLabel": "Neorenaissance",
+  "addr": "Prag, Tschechien",
+  "teaser": "Theater und Opernhaus in Prag",
+  "story": [
+   "The National Theatre is a historic opera house in Prague, Czech Republic. It is known as the alma mater of Czech opera, and as the national monument of Czech history and art."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1868–1883"
+   ],
+   [
+    "Architekt",
+    "Josef Zítek"
+   ],
+   [
+    "Architekt",
+    "Josef Schulz"
+   ],
+   [
+    "Stil",
+    "Neorenaissance"
+   ],
+   [
+    "Ort",
+    "Prag, Tschechien"
+   ],
+   [
+    "Typ",
+    "Theater"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Prague_07-2016_View_from_Petrinska_Tower_img4.jpg/1280px-Prague_07-2016_View_from_Petrinska_Tower_img4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Prague_07-2016_View_from_Petrinska_Tower_img4.jpg",
+   "author": "A.Savin",
+   "license": "FAL",
+   "licenseUrl": "http://artlibre.org/licence/lal/en",
+   "width": 4847,
+   "height": 3029,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): National Theatre (Prague)",
+    "https://en.wikipedia.org/wiki/National_Theatre_(Prague)"
+   ],
+   [
+    "Wikidata: Q732697",
+    "https://www.wikidata.org/wiki/Q732697"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Prague_07-2016_View_from_Petrinska_Tower_img4.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "repraesentationshaus-prag",
+  "qid": "Q2334312",
+  "name": "Repräsentationshaus Prag",
+  "kind": "Gesellschaftshaus",
+  "tone": "patina",
+  "year": "1905–1912",
+  "styles": [
+   "Moderne"
+  ],
+  "styleLabel": "Jugendstil",
+  "addr": "Prag, Tschechien",
+  "teaser": "Konzerthalle in Prag, Tschechische Republik",
+  "story": [
+   "Municipal House is a civic building that houses Smetana Hall, a celebrated concert venue, in Prague, Czech Republic. It is located on Náměstí Republiky next to the Powder Gate in the centre of the city."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1905–1912"
+   ],
+   [
+    "Architekt",
+    "Antonín Balšánek",
+    "q-Q608226"
+   ],
+   [
+    "Architekt",
+    "Osvald Polívka",
+    "q-Q7108033"
+   ],
+   [
+    "Stil",
+    "Jugendstil"
+   ],
+   [
+    "Ort",
+    "Prag, Tschechien"
+   ],
+   [
+    "Typ",
+    "Gesellschaftshaus"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Casa_municipal%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_09.jpg/1280px-Casa_municipal%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Casa_municipal,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_09.jpg",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 5693,
+   "height": 3328,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Municipal House",
+    "https://en.wikipedia.org/wiki/Municipal_House"
+   ],
+   [
+    "Wikidata: Q2334312",
+    "https://www.wikidata.org/wiki/Q2334312"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Casa_municipal,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_09.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "stephansdom",
+  "qid": "Q5943",
+  "name": "Stephansdom",
+  "kind": "Kathedrale",
+  "tone": "gold",
+  "year": "ab 1137",
+  "styles": [
+   "Mittelalter"
+  ],
+  "styleLabel": "Gotik",
+  "addr": "Wien, Österreich",
+  "teaser": "Kathedrale des Erzbistums Wien",
+  "story": [
+   "St. Stephen's Cathedral is a Roman Catholic church in Vienna, Austria, and the mother church of the Archdiocese of Vienna. It is the seat of the Archbishop of Vienna, Josef Grünwidl."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "ab 1137"
+   ],
+   [
+    "Stil",
+    "Gotik"
+   ],
+   [
+    "Ort",
+    "Wien, Österreich"
+   ],
+   [
+    "Typ",
+    "Kathedrale"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Wien_-_Stephansdom_%281%29.JPG/1280px-Wien_-_Stephansdom_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Stephansdom_(1).JPG",
+   "author": "C.Stadler/Bwag",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 2625,
+   "height": 3937,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): St. Stephen's Cathedral, Vienna",
+    "https://en.wikipedia.org/wiki/St._Stephen's_Cathedral%2C_Vienna"
+   ],
+   [
+    "Wikidata: Q5943",
+    "https://www.wikidata.org/wiki/Q5943"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Wien_-_Stephansdom_(1).JPG"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "schloss-schoenbrunn",
+  "qid": "Q131330",
+  "name": "Schloss Schönbrunn",
+  "kind": "Schloss",
+  "tone": "stone",
+  "year": "ab 1638",
+  "styles": [
+   "Frühe Neuzeit"
+  ],
+  "styleLabel": "Barock",
+  "addr": "Wien, Österreich",
+  "teaser": "Schloss in Wien, Österreich",
+  "story": [
+   "Schönbrunn Palace was the main summer residence of the Habsburg rulers, located in Hietzing, the 13th district of Vienna. The name Schönbrunn has its roots in an artesian well from which water was consumed by the court."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "ab 1638"
+   ],
+   [
+    "Architekt",
+    "Johann Bernhard Fischer von Erlach",
+    "q-Q84305"
+   ],
+   [
+    "Architekt",
+    "Nikolaus von Pacassi",
+    "q-Q78775"
+   ],
+   [
+    "Stil",
+    "Barock"
+   ],
+   [
+    "Ort",
+    "Wien, Österreich"
+   ],
+   [
+    "Typ",
+    "Schloss"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Wien_-_Schloss_Sch%C3%B6nbrunn.JPG/1280px-Wien_-_Schloss_Sch%C3%B6nbrunn.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Schloss_Sch%C3%B6nbrunn.JPG",
+   "author": "C.Stadler/Bwag",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 5650,
+   "height": 3860,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Schönbrunn Palace",
+    "https://en.wikipedia.org/wiki/Sch%C3%B6nbrunn_Palace"
+   ],
+   [
+    "Wikidata: Q131330",
+    "https://www.wikidata.org/wiki/Q131330"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Wien_-_Schloss_Sch%C3%B6nbrunn.JPG"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "hundertwasserhaus",
+  "qid": "Q493126",
+  "name": "Hundertwasserhaus",
+  "kind": "Wohnhaus",
+  "tone": "ink",
+  "year": "1983–1985",
+  "styles": [
+   "Moderne"
+  ],
+  "styleLabel": "Postmoderne",
+  "addr": "Wien, Österreich",
+  "teaser": "Gebäude in Wien",
+  "story": [
+   "The Hundertwasserhaus is an apartment house in Vienna, Austria, completed in 1985, after the idea and concept of Austrian artist Friedensreich Hundertwasser."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1983–1985"
+   ],
+   [
+    "Architekt",
+    "Friedensreich Hundertwasser",
+    "q-Q151836"
+   ],
+   [
+    "Architekt",
+    "Peter Pelikan",
+    "q-Q88916"
+   ],
+   [
+    "Architekt",
+    "Josef Krawina",
+    "q-Q87563"
+   ],
+   [
+    "Stil",
+    "Postmoderne"
+   ],
+   [
+    "Ort",
+    "Wien, Österreich"
+   ],
+   [
+    "Typ",
+    "Wohnhaus"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Wien_-_Hundertwasserhaus_%2803%29.JPG/1280px-Wien_-_Hundertwasserhaus_%2803%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Hundertwasserhaus_(03).JPG",
+   "author": "C.Stadler/Bwag",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 2944,
+   "height": 3425,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Hundertwasserhaus",
+    "https://en.wikipedia.org/wiki/Hundertwasserhaus"
+   ],
+   [
+    "Wikidata: Q493126",
+    "https://www.wikidata.org/wiki/Q493126"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Wien_-_Hundertwasserhaus_(03).JPG"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "parlament-budapest",
+  "qid": "Q11819",
+  "name": "Ungarisches Parlament",
+  "kind": "Parlamentsgebäude",
+  "tone": "brick",
+  "year": "1885–1904",
+  "styles": [
+   "19. Jahrhundert"
+  ],
+  "styleLabel": "Neugotik",
+  "addr": "Budapest, Ungarn",
+  "teaser": "Sitz des ungarischen Parlaments in Budapest",
+  "story": [
+   "The Hungarian Parliament Building, also known as the Parliament of Budapest after its location, is the seat of the National Assembly of Hungary, a notable landmark of Hungary, and a popular tourist destination in Budapest. It is situated on Kossuth Square in the Pest side of the city, on the eastern bank of the Danube. It was designed by Hungarian architect Imre Steindl in neo-Gothic style and opened in 1902. It has been the largest building in Hungary since its completion. The architectural style of the Hungarian parliament building was influenced by the gothic Vienna City Hall, and the renaissance elements like the cupola was influenced by the Maria vom Siege church in Vienna."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1885–1904"
+   ],
+   [
+    "Architekt",
+    "Imre Steindl",
+    "q-Q337876"
+   ],
+   [
+    "Stil",
+    "Neugotik"
+   ],
+   [
+    "Ort",
+    "Budapest, Ungarn"
+   ],
+   [
+    "Typ",
+    "Parlamentsgebäude"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Hungarian_Parliament_Building_2023-9.jpg/1280px-Hungarian_Parliament_Building_2023-9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Hungarian_Parliament_Building_2023-9.jpg",
+   "author": "Pierre Blaché",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "width": 5078,
+   "height": 2856,
+   "attributionRequired": false
+  },
+  "src": [
+   [
+    "Wikipedia (en): Hungarian Parliament Building",
+    "https://en.wikipedia.org/wiki/Hungarian_Parliament_Building"
+   ],
+   [
+    "Wikidata: Q11819",
+    "https://www.wikidata.org/wiki/Q11819"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Hungarian_Parliament_Building_2023-9.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "frauenkirche-dresden",
+  "qid": "Q157229",
+  "name": "Frauenkirche Dresden",
+  "kind": "Kirche",
+  "tone": "patina",
+  "year": "1726–1743",
+  "styles": [
+   "Frühe Neuzeit"
+  ],
+  "styleLabel": "Barock",
+  "addr": "Dresden, Deutschland",
+  "teaser": "barocker Sakralbau in Dresden, Sachsen",
+  "story": [
+   "The Frauenkirche is a Lutheran church in Dresden, the capital of the German state of Saxony. Destroyed during the Allied firebombing of Dresden towards the end of World War II, the church was reconstructed between 1994 and 2005."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1726–1743"
+   ],
+   [
+    "Architekt",
+    "George Bähr",
+    "q-Q66169"
+   ],
+   [
+    "Stil",
+    "Barock"
+   ],
+   [
+    "Ort",
+    "Dresden, Deutschland"
+   ],
+   [
+    "Typ",
+    "Kirche"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/100130_150006_Dresden_Frauenkirche_winter_blue_sky-2.jpg/1280px-100130_150006_Dresden_Frauenkirche_winter_blue_sky-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:100130_150006_Dresden_Frauenkirche_winter_blue_sky-2.jpg",
+   "author": "Netopyr",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 3075,
+   "height": 4559,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Frauenkirche, Dresden",
+    "https://en.wikipedia.org/wiki/Frauenkirche%2C_Dresden"
+   ],
+   [
+    "Wikidata: Q157229",
+    "https://www.wikidata.org/wiki/Q157229"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:100130_150006_Dresden_Frauenkirche_winter_blue_sky-2.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "tuchhallen-krakau",
+  "qid": "Q1072350",
+  "name": "Krakauer Tuchhallen",
+  "kind": "Handelshalle",
+  "tone": "gold",
+  "year": "um 1358",
+  "styles": [
+   "Mittelalter"
+  ],
+  "styleLabel": "Renaissance",
+  "addr": "Krakau, Polen",
+  "teaser": "historische Messehalle der Tuchmacher, Museum in Polen",
+  "story": [
+   "The Cloth Hall, is a historic cloth hall located in the centre of the Main Market Square in Old Town of Kraków, Poland."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "um 1358"
+   ],
+   [
+    "Stil",
+    "Renaissance"
+   ],
+   [
+    "Ort",
+    "Krakau, Polen"
+   ],
+   [
+    "Typ",
+    "Handelshalle"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Sukiennice_and_Main_Market_Square_Krakow_Poland.JPG/1280px-Sukiennice_and_Main_Market_Square_Krakow_Poland.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Sukiennice_and_Main_Market_Square_Krakow_Poland.JPG",
+   "author": "Jorge Lascar",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "width": 4095,
+   "height": 2790,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Kraków Cloth Hall",
+    "https://en.wikipedia.org/wiki/Krak%C3%B3w_Cloth_Hall"
+   ],
+   [
+    "Wikidata: Q1072350",
+    "https://www.wikidata.org/wiki/Q1072350"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Sukiennice_and_Main_Market_Square_Krakow_Poland.JPG"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "mont-saint-michel",
+  "qid": "Q20892",
+  "name": "Le Mont-Saint-Michel",
+  "kind": "Klosterberg",
+  "tone": "stone",
+  "year": "ab dem 8. Jh.",
+  "styles": [
+   "Mittelalter"
+  ],
+  "styleLabel": "Romanik und Gotik",
+  "addr": "Normandie, Frankreich",
+  "teaser": "französische Gemeinde im Département Manche",
+  "story": [
+   "Mont-Saint-Michel is a tidal island and mainland commune in Normandy, France."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "ab dem 8. Jh."
+   ],
+   [
+    "Stil",
+    "Romanik und Gotik"
+   ],
+   [
+    "Ort",
+    "Normandie, Frankreich"
+   ],
+   [
+    "Typ",
+    "Klosterberg"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Mont_St_Michel_3%2C_Brittany%2C_France_-_July_2011.jpg/1280px-Mont_St_Michel_3%2C_Brittany%2C_France_-_July_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Mont_St_Michel_3,_Brittany,_France_-_July_2011.jpg",
+   "author": "Diliff",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "width": 2811,
+   "height": 1993,
+   "attributionRequired": false
+  },
+  "src": [
+   [
+    "Wikipedia (en): Mont-Saint-Michel",
+    "https://en.wikipedia.org/wiki/Mont-Saint-Michel"
+   ],
+   [
+    "Wikidata: Q20892",
+    "https://www.wikidata.org/wiki/Q20892"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Mont_St_Michel_3,_Brittany,_France_-_July_2011.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "sainte-chapelle",
+  "qid": "Q193193",
+  "name": "Sainte-Chapelle",
+  "kind": "Palastkapelle",
+  "tone": "ink",
+  "year": "1248 geweiht",
+  "styles": [
+   "Mittelalter"
+  ],
+  "styleLabel": "Gotik",
+  "addr": "Paris, Frankreich",
+  "teaser": "Kirchengebäude in Paris",
+  "story": [
+   "The Sainte-Chapelle is a royal chapel located on the Île de la Cité in the middle of the River Seine in Paris. It was part of the medieval Palais de la Cité, the main residence of the Kings of France until the 14th century. Built between 1238 and 1248, the chapel was commissioned by King Louis IX of France to house his collection of relics of the Passion, including one of the most important relics in medieval Christendom: the Crown of Thorns. During the French Revolution, the relics were removed from the Sainte-Chapelle, later to be given to the Cathedral of Notre-Dame de Paris, where they continue to be displayed."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1248 geweiht"
+   ],
+   [
+    "Stil",
+    "Gotik"
+   ],
+   [
+    "Ort",
+    "Paris, Frankreich"
+   ],
+   [
+    "Typ",
+    "Palastkapelle"
+   ]
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Szensapel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Szensapel.jpg",
+   "author": "Mathae",
+   "license": "CC BY 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+   "width": 960,
+   "height": 1280,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Sainte-Chapelle",
+    "https://en.wikipedia.org/wiki/Sainte-Chapelle"
+   ],
+   [
+    "Wikidata: Q193193",
+    "https://www.wikidata.org/wiki/Q193193"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Szensapel.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "casa-batllo",
+  "qid": "Q461371",
+  "name": "Casa Batlló",
+  "kind": "Wohnhaus",
+  "tone": "brick",
+  "year": "1904–1906",
+  "styles": [
+   "Moderne"
+  ],
+  "styleLabel": "Modernisme",
+  "addr": "Barcelona, Spanien",
+  "teaser": "Haus nach einem Entwurf von Antoni Gaudí in Barcelona",
+  "story": [
+   "Casa Batlló is a building in the center of Barcelona, Spain. It was designed by Antoni Gaudí, and is considered one of his masterpieces. A remodel of a previously built house, it was redesigned in 1904 by Gaudí and has been refurbished several times since. Gaudí's assistants Domènec Sugrañes i Gras, Josep Canaleta and Joan Rubió also contributed to the renovation project."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1904–1906"
+   ],
+   [
+    "Architekt",
+    "Antoni Gaudí",
+    "q-Q25328"
+   ],
+   [
+    "Stil",
+    "Modernisme"
+   ],
+   [
+    "Ort",
+    "Barcelona, Spanien"
+   ],
+   [
+    "Typ",
+    "Wohnhaus"
+   ],
+   [
+    "Welterbe",
+    "UNESCO-Welterbe"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Casa_Batllo_Overview_Barcelona_Spain_cut.jpg/1280px-Casa_Batllo_Overview_Barcelona_Spain_cut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Casa_Batllo_Overview_Barcelona_Spain_cut.jpg",
+   "author": "ChristianSchd",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 2244,
+   "height": 2765,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Casa Batlló",
+    "https://en.wikipedia.org/wiki/Casa_Batll%C3%B3"
+   ],
+   [
+    "Wikidata: Q461371",
+    "https://www.wikidata.org/wiki/Q461371"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Casa_Batllo_Overview_Barcelona_Spain_cut.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "aachener-dom",
+  "qid": "Q5908",
+  "name": "Aachener Dom",
+  "kind": "Dom",
+  "tone": "patina",
+  "year": "ab 796",
+  "styles": [
+   "Mittelalter"
+  ],
+  "styleLabel": "Karolingische Architektur",
+  "addr": "Aachen, Deutschland",
+  "teaser": "Bischofskirche des Bistums Aachen",
+  "story": [
+   "Aachen Cathedral is a Catholic church in Aachen, Germany, and the cathedral of the Diocese of Aachen."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "ab 796"
+   ],
+   [
+    "Architekt",
+    "Odo von Metz"
+   ],
+   [
+    "Stil",
+    "Karolingische Architektur"
+   ],
+   [
+    "Ort",
+    "Aachen, Deutschland"
+   ],
+   [
+    "Typ",
+    "Dom"
+   ],
+   [
+    "Welterbe",
+    "UNESCO-Welterbe"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Aachen_Germany_Imperial-Cathedral-01.jpg/1280px-Aachen_Germany_Imperial-Cathedral-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Aachen_Germany_Imperial-Cathedral-01.jpg",
+   "author": "CEphoto, Uwe Aranas",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 4690,
+   "height": 3350,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Aachen Cathedral",
+    "https://en.wikipedia.org/wiki/Aachen_Cathedral"
+   ],
+   [
+    "Wikidata: Q5908",
+    "https://www.wikidata.org/wiki/Q5908"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Aachen_Germany_Imperial-Cathedral-01.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "speyerer-dom",
+  "qid": "Q22720",
+  "name": "Speyerer Dom",
+  "kind": "Dom",
+  "tone": "gold",
+  "year": "1030–1106",
+  "styles": [
+   "Mittelalter"
+  ],
+  "styleLabel": "Romanik",
+  "addr": "Speyer, Deutschland",
+  "teaser": "Kathedrale in Speyer",
+  "story": [
+   "Speyer Cathedral, officially the Imperial Cathedral Basilica of the Assumption and St Stephen, in Latin: Domus sanctae Mariae Spirae is a historical religious building in Speyer, Germany. It is the seat of the Roman Catholic Bishop of Speyer and is suffragan to the Roman Catholic Archdiocese of Bamberg. The cathedral, which is dedicated to St. Mary, patron saint of Speyer and St. Stephen is generally known as the Kaiserdom zu Speyer. Pope Pius XI raised Speyer Cathedral to the rank of a minor basilica of the Roman Catholic Church in 1925."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1030–1106"
+   ],
+   [
+    "Stil",
+    "Romanik"
+   ],
+   [
+    "Ort",
+    "Speyer, Deutschland"
+   ],
+   [
+    "Typ",
+    "Dom"
+   ],
+   [
+    "Welterbe",
+    "UNESCO-Welterbe"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Aerial_image_of_the_Speyer_Cathedral_%28view_from_the_southwest%29_%28cropped%29.jpg/1280px-Aerial_image_of_the_Speyer_Cathedral_%28view_from_the_southwest%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Speyer_Cathedral_(view_from_the_southwest)_(cropped).jpg",
+   "author": "Carsten Steger",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 2029,
+   "height": 2451,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Speyer Cathedral",
+    "https://en.wikipedia.org/wiki/Speyer_Cathedral"
+   ],
+   [
+    "Wikidata: Q22720",
+    "https://www.wikidata.org/wiki/Q22720"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Speyer_Cathedral_(view_from_the_southwest)_(cropped).jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "heidelberger-schloss",
+  "qid": "Q327265",
+  "name": "Heidelberger Schloss",
+  "kind": "Schlossruine",
+  "tone": "stone",
+  "year": "ab 1214",
+  "styles": [
+   "Frühe Neuzeit"
+  ],
+  "styleLabel": "Renaissance",
+  "addr": "Heidelberg, Deutschland",
+  "teaser": "Schloss in Deutschland",
+  "story": [
+   "Heidelberg Castle is a ruin in Germany and landmark of Heidelberg. The castle ruins are among the most important Renaissance structures north of the Alps."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "ab 1214"
+   ],
+   [
+    "Stil",
+    "Renaissance"
+   ],
+   [
+    "Ort",
+    "Heidelberg, Deutschland"
+   ],
+   [
+    "Typ",
+    "Schlossruine"
+   ]
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Heidelberg-Schlo%C3%9F.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Heidelberg-Schlo%C3%9F.JPG",
+   "author": "Pumuckel42 (Reinhard Wolf) at de:Wikipedia",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "width": 1222,
+   "height": 918,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Heidelberg Castle",
+    "https://en.wikipedia.org/wiki/Heidelberg_Castle"
+   ],
+   [
+    "Wikidata: Q327265",
+    "https://www.wikidata.org/wiki/Q327265"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Heidelberg-Schlo%C3%9F.JPG"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "wartburg",
+  "qid": "Q151545",
+  "name": "Wartburg",
+  "kind": "Burg",
+  "tone": "ink",
+  "year": "ab 1067",
+  "styles": [
+   "Mittelalter"
+  ],
+  "styleLabel": "Romanik",
+  "addr": "Eisenach, Deutschland",
+  "teaser": "Burg über der Stadt Eisenach in Thüringen, Deutschland",
+  "story": [
+   "The Wartburg is a castle originally built in the Middle Ages. At an elevation of 410 metres (1,350 ft) in the state of Thuringia, Germany, it is situated on a southwest-facing precipice and overlooks the town of Eisenach to the north. It was the home of St. Elisabeth of Hungary, the place where Martin Luther translated the New Testament of the Bible into German, the site of the Wartburg festival of 1817 and the supposed setting for the possibly legendary Sängerkrieg. It was an important inspiration for Ludwig II when he decided to build Neuschwanstein Castle."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "ab 1067"
+   ],
+   [
+    "Stil",
+    "Romanik"
+   ],
+   [
+    "Ort",
+    "Eisenach, Deutschland"
+   ],
+   [
+    "Typ",
+    "Burg"
+   ],
+   [
+    "Welterbe",
+    "UNESCO-Welterbe"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Thuringia_Eisenach_asv2020-07_img23_Wartburg_Castle.jpg/1280px-Thuringia_Eisenach_asv2020-07_img23_Wartburg_Castle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Thuringia_Eisenach_asv2020-07_img23_Wartburg_Castle.jpg",
+   "author": "A.Savin",
+   "license": "FAL",
+   "licenseUrl": "http://artlibre.org/licence/lal/en",
+   "width": 7616,
+   "height": 4284,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Wartburg",
+    "https://en.wikipedia.org/wiki/Wartburg"
+   ],
+   [
+    "Wikidata: Q151545",
+    "https://www.wikidata.org/wiki/Q151545"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Thuringia_Eisenach_asv2020-07_img23_Wartburg_Castle.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "ronchamp",
+  "qid": "Q638250",
+  "name": "Notre-Dame-du-Haut (Ronchamp)",
+  "kind": "Wallfahrtskapelle",
+  "tone": "brick",
+  "year": "1953–1955",
+  "styles": [
+   "Moderne"
+  ],
+  "styleLabel": "Moderne",
+  "addr": "Ronchamp, Frankreich",
+  "teaser": "Kirchengebäude in Ronchamp, Frankreich",
+  "story": [
+   "Notre-Dame du Haut is a Roman Catholic chapel in Ronchamp, France. Built in 1955, it is one of the finest examples of the architecture of French-Swiss architect Le Corbusier. Blessed in 1955, it was consecrated in 2005. The chapel is a working religious building and is under the guardianship of the private foundation Association de l’Œuvre de Notre-Dame du Haut. It attracts 80,000 visitors each year. In 2016, it was inscribed on the UNESCO World Heritage List in along with sixteen other works by Le Corbusier, because of its importance to the development of modernist architecture."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1953–1955"
+   ],
+   [
+    "Architekt",
+    "Le Corbusier",
+    "q-Q4724"
+   ],
+   [
+    "Stil",
+    "Moderne"
+   ],
+   [
+    "Ort",
+    "Ronchamp, Frankreich"
+   ],
+   [
+    "Typ",
+    "Wallfahrtskapelle"
+   ],
+   [
+    "Welterbe",
+    "UNESCO-Welterbe"
+   ]
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/RonchampsBruxelles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:RonchampsBruxelles.jpg",
+   "author": "Immanuel Giel",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "width": 554,
+   "height": 359,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Notre-Dame du Haut",
+    "https://en.wikipedia.org/wiki/Notre-Dame_du_Haut"
+   ],
+   [
+    "Wikidata: Q638250",
+    "https://www.wikidata.org/wiki/Q638250"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:RonchampsBruxelles.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "kathedrale-santiago",
+  "qid": "Q205136",
+  "name": "Kathedrale von Santiago de Compostela",
+  "kind": "Kathedrale",
+  "tone": "patina",
+  "year": "ab 1075",
+  "styles": [
+   "Mittelalter"
+  ],
+  "styleLabel": "Romanik und Barock",
+  "addr": "Santiago de Compostela, Spanien",
+  "teaser": "Kathedralkirche des Erzbistums Santiago de Compostela",
+  "story": [
+   "The Santiago de Compostela Archcathedral Basilica is part of the Metropolitan Archdiocese of Santiago de Compostela and is an integral component of the Santiago de Compostela World Heritage Site in Galicia, Spain. The cathedral is the reputed burial place of Saint James the Great, one of the apostles of Jesus Christ. It is also among the remaining churches in the world built over the tomb of an apostle, the other ones being St Peter's Basilica in Vatican City, St Thomas Cathedral Basilica in Chennai, India, and Basilica of St. John in İzmir, Turkey."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "ab 1075"
+   ],
+   [
+    "Stil",
+    "Romanik und Barock"
+   ],
+   [
+    "Ort",
+    "Santiago de Compostela, Spanien"
+   ],
+   [
+    "Typ",
+    "Kathedrale"
+   ],
+   [
+    "Welterbe",
+    "UNESCO-Welterbe"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Santiago_cathedral_2021.jpg/1280px-Santiago_cathedral_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Santiago_cathedral_2021.jpg",
+   "author": "Fernando",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 3507,
+   "height": 4384,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Santiago de Compostela Cathedral",
+    "https://en.wikipedia.org/wiki/Santiago_de_Compostela_Cathedral"
+   ],
+   [
+    "Wikidata: Q205136",
+    "https://www.wikidata.org/wiki/Q205136"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Santiago_cathedral_2021.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "guggenheim-new-york",
+  "qid": "Q201469",
+  "name": "Solomon R. Guggenheim Museum",
+  "kind": "Museum",
+  "tone": "gold",
+  "year": "1956–1959",
+  "styles": [
+   "Moderne"
+  ],
+  "styleLabel": "Organische Architektur",
+  "addr": "New York, USA",
+  "teaser": "Kunstmuseum in New York City",
+  "story": [
+   "The Solomon R. Guggenheim Museum, often referred to as The Guggenheim, is an art museum at 1071 Fifth Avenue between 88th and 89th Streets on the Upper East Side of Manhattan in New York City. It hosts a permanent collection of Impressionist, Post-Impressionist, early Modern and contemporary art and also features special exhibitions throughout the year. It was established by the Solomon R. Guggenheim Foundation in 1939 as the Museum of Non-Objective Painting, under the guidance of its first director, Hilla von Rebay. The museum adopted its current name in 1952, three years after the death of its founder Solomon R. Guggenheim. It continues to be operated and owned by the Solomon R. Guggenheim Foundation, which operates sister museums in Bilbao, Venice, and Abu Dhabi."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1956–1959"
+   ],
+   [
+    "Architekt",
+    "Frank Lloyd Wright",
+    "q-Q5604"
+   ],
+   [
+    "Stil",
+    "Organische Architektur"
+   ],
+   [
+    "Ort",
+    "New York, USA"
+   ],
+   [
+    "Typ",
+    "Museum"
+   ],
+   [
+    "Welterbe",
+    "UNESCO-Welterbe"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/NYC_-_Guggenheim_Museum.jpg/1280px-NYC_-_Guggenheim_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:NYC_-_Guggenheim_Museum.jpg",
+   "author": "Jean-Christophe BENOIST",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "width": 6000,
+   "height": 4000,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Solomon R. Guggenheim Museum",
+    "https://en.wikipedia.org/wiki/Solomon_R._Guggenheim_Museum"
+   ],
+   [
+    "Wikidata: Q201469",
+    "https://www.wikidata.org/wiki/Q201469"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:NYC_-_Guggenheim_Museum.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
  }
 ]

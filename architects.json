@@ -444,7 +444,8 @@
   "years": "1852–1926",
   "bio": "spanischer Architekt des katalanischen Modernismus",
   "works": [
-   "sagrada-familia"
+   "sagrada-familia",
+   "casa-batllo"
   ],
   "img": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Gaud%C3%AD_%281878%29.jpg/500px-Gaud%C3%AD_%281878%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -482,7 +483,8 @@
   "years": "1887–1965",
   "bio": "schweizerisch-französischer Architekt, Stadtplaner, Maler, Zeichner, Bildhauer und Möbeldesigner (1886–1965)",
   "works": [
-   "villa-savoye"
+   "villa-savoye",
+   "ronchamp"
   ],
   "img": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Le_Corbusier_%281964%29.jpg/500px-Le_Corbusier_%281964%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -501,7 +503,8 @@
   "years": "1867–1959",
   "bio": "amerikanischer Architekt (1867-1959)",
   "works": [
-   "fallingwater"
+   "fallingwater",
+   "guggenheim-new-york"
   ],
   "img": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Frank_Lloyd_Wright_LC-USZ62-36384.jpg/500px-Frank_Lloyd_Wright_LC-USZ62-36384.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -587,7 +590,8 @@
   "years": "1929–2025",
   "bio": "kanadisch-US-amerikanischer Architekt und Designer",
   "works": [
-   "guggenheim-bilbao"
+   "guggenheim-bilbao",
+   "tanzendes-haus"
   ],
   "img": {
    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Frank_Gehry%2C_Viljo_Revell_Centenary_reception%2C_2010_%28S2311_fl2969_it0089%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -980,5 +984,276 @@
    "license": "CC BY-SA 3.0 de"
   },
   "wikidata": "https://www.wikidata.org/wiki/Q57481"
+ },
+ {
+  "id": "q-Q388362",
+  "qid": "Q388362",
+  "name": "Matthias von Arras",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1290–1352",
+  "bio": "französischer Architekt und Baumeister, der in Böhmen wirkte",
+  "works": [
+   "veitsdom"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Matyas_z_Arrasu.jpg/500px-Matyas_z_Arrasu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Matyas_z_Arrasu.jpg",
+   "author": "The original uploader was Yaago at Czech Wikipedia.",
+   "license": "CC BY-SA 3.0"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q388362"
+ },
+ {
+  "id": "q-Q61332",
+  "qid": "Q61332",
+  "name": "Peter Parler",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1330–1399",
+  "bio": "deutscher Dombaumeister und Bildhauer",
+  "works": [
+   "veitsdom",
+   "karlsbruecke"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Busta_Petr_Parl%C3%A9%C5%99.jpg/500px-Busta_Petr_Parl%C3%A9%C5%99.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Busta_Petr_Parl%C3%A9%C5%99.jpg",
+   "author": "Packare",
+   "license": "CC0"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q61332"
+ },
+ {
+  "id": "q-Q731384",
+  "qid": "Q731384",
+  "name": "Josef Mocker",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1835–1899",
+  "bio": "böhmischer Architekt und Restaurator",
+  "works": [
+   "veitsdom"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Jan_Vil%C3%ADmek_-_Josef_Mocker_HL.jpg/500px-Jan_Vil%C3%ADmek_-_Josef_Mocker_HL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Jan_Vil%C3%ADmek_-_Josef_Mocker_HL.jpg",
+   "author": "Jan Vilímek",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q731384"
+ },
+ {
+  "id": "q-Q521787",
+  "qid": "Q521787",
+  "name": "Vlado Milunić",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1941–2022",
+  "bio": "tschechischer Architekt",
+  "works": [
+   "tanzendes-haus"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Vlado_Miluni%C4%87.jpg/500px-Vlado_Miluni%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Vlado_Miluni%C4%87.jpg",
+   "author": "St VM at Czech Wikipedia",
+   "license": "CC BY-SA 3.0"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q521787"
+ },
+ {
+  "id": "q-Q44323",
+  "qid": "Q44323",
+  "name": "Adolf Loos",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1870–1933",
+  "bio": "österreichischer und tschechischer Architekt und Architekturtheoretiker",
+  "works": [
+   "villa-mueller"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Adolf_Loos_%281870%E2%80%931933%29_%28vor_1920%3B_Franz_L%C3%B6wy%29.jpg/500px-Adolf_Loos_%281870%E2%80%931933%29_%28vor_1920%3B_Franz_L%C3%B6wy%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Adolf_Loos_(1870%E2%80%931933)_(vor_1920;_Franz_L%C3%B6wy).jpg",
+   "author": "Franz Löwy",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q44323"
+ },
+ {
+  "id": "q-Q22616892",
+  "qid": "Q22616892",
+  "name": "Karel Lhota",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1894–1947",
+  "bio": "Czech architect (1894-1947)",
+  "works": [
+   "villa-mueller"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Karel_Lhota_%281894-1947%29.jpg/500px-Karel_Lhota_%281894-1947%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Karel_Lhota_(1894-1947).jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q22616892"
+ },
+ {
+  "id": "q-Q608226",
+  "qid": "Q608226",
+  "name": "Antonín Balšánek",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1865–1921",
+  "bio": "tschechischer Architekt",
+  "works": [
+   "repraesentationshaus-prag"
+  ],
+  "img": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Anton%C3%ADn_Bal%C5%A1%C3%A1nek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Anton%C3%ADn_Bal%C5%A1%C3%A1nek.jpg",
+   "author": "neznámí",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q608226"
+ },
+ {
+  "id": "q-Q7108033",
+  "qid": "Q7108033",
+  "name": "Osvald Polívka",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1859–1931",
+  "bio": "tschechischer Architekt",
+  "works": [
+   "repraesentationshaus-prag"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Osvald_Polivka_1896_Tomas.png/500px-Osvald_Polivka_1896_Tomas.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Osvald_Polivka_1896_Tomas.png",
+   "author": "Jan Tomáš",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q7108033"
+ },
+ {
+  "id": "q-Q84305",
+  "qid": "Q84305",
+  "name": "Johann Bernhard Fischer von Erlach",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1656–1723",
+  "bio": "Bildhauer und Baumeister des Barock",
+  "works": [
+   "schloss-schoenbrunn"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Johann_Bernhard_Fischer_von_Erlach_by_%C3%81d%C3%A1m_M%C3%A1nyoki.jpg/500px-Johann_Bernhard_Fischer_von_Erlach_by_%C3%81d%C3%A1m_M%C3%A1nyoki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Johann_Bernhard_Fischer_von_Erlach_by_%C3%81d%C3%A1m_M%C3%A1nyoki.jpg",
+   "author": "Ádám Mányoki",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q84305"
+ },
+ {
+  "id": "q-Q78775",
+  "qid": "Q78775",
+  "name": "Nikolaus von Pacassi",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1716–1790",
+  "bio": "österreichischer-italienischer Architekt",
+  "works": [
+   "schloss-schoenbrunn"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Palais_Ro%C5%BEmberk_-_Wohnzimmer_Portr%C3%A4t_Pacassi.jpg/500px-Palais_Ro%C5%BEmberk_-_Wohnzimmer_Portr%C3%A4t_Pacassi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Palais_Ro%C5%BEmberk_-_Wohnzimmer_Portr%C3%A4t_Pacassi.jpg",
+   "author": "Unidentified painter",
+   "license": "CC BY-SA 3.0"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q78775"
+ },
+ {
+  "id": "q-Q151836",
+  "qid": "Q151836",
+  "name": "Friedensreich Hundertwasser",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1928–2000",
+  "bio": "österreichischer Künstler (1928–2000)",
+  "works": [
+   "hundertwasserhaus"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Friedensreich_Hundertwasser_%281998%29.jpg/500px-Friedensreich_Hundertwasser_%281998%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Friedensreich_Hundertwasser_(1998).jpg",
+   "author": "Hannes Grobe",
+   "license": "CC BY-SA 2.5"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q151836"
+ },
+ {
+  "id": "q-Q88916",
+  "qid": "Q88916",
+  "name": "Peter Pelikan",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "geboren 1941",
+  "bio": "österreichischer Architekt",
+  "works": [
+   "hundertwasserhaus"
+  ],
+  "img": null,
+  "wikidata": "https://www.wikidata.org/wiki/Q88916"
+ },
+ {
+  "id": "q-Q87563",
+  "qid": "Q87563",
+  "name": "Josef Krawina",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1928–2018",
+  "bio": "österreichischer Architekt",
+  "works": [
+   "hundertwasserhaus"
+  ],
+  "img": null,
+  "wikidata": "https://www.wikidata.org/wiki/Q87563"
+ },
+ {
+  "id": "q-Q337876",
+  "qid": "Q337876",
+  "name": "Imre Steindl",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1839–1902",
+  "bio": "ungarischer Architekt und Hochschullehrer",
+  "works": [
+   "parlament-budapest"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Steindl_Imre_Poll%C3%A1k.jpg/500px-Steindl_Imre_Poll%C3%A1k.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Steindl_Imre_Poll%C3%A1k.jpg",
+   "author": "Zsigmond Pollák",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q337876"
+ },
+ {
+  "id": "q-Q66169",
+  "qid": "Q66169",
+  "name": "George Bähr",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1666–1738",
+  "bio": "deutscher Baumeister",
+  "works": [
+   "frauenkirche-dresden"
+  ],
+  "img": null,
+  "wikidata": "https://www.wikidata.org/wiki/Q66169"
  }
 ]

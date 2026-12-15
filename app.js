@@ -1,4 +1,4 @@
-var APP_VERSION='0.5.0';
+var APP_VERSION='0.6.0';
 function start(GEN,GENA,MOD,TXT){
 'use strict';
 function S(inner){return '<svg class="ill" viewBox="0 0 320 230" aria-hidden="true" focusable="false"><rect class="f-ground" x="-500" y="196" width="1320" height="400"/>'+inner+'</svg>';}
@@ -46,6 +46,9 @@ var COLL=[];
  var defs=[
   ['welterbe','UNESCO-Welterbe','gold','Bauwerke, die Wikidata als Welterbestätten führt.',pick(function(b){return b.facts.some(function(f){return f[0]==='Welterbe';});})],
   ['moderne-bauten','Moderne und Gegenwart','ink','Von Villa und Hochhaus bis Konzerthaus: Bauwerke seit 1900.',pick(function(b){return b.styles.indexOf('Moderne')>=0||b.styles.indexOf('Gegenwart')>=0;})],
+  ['prag','Prag','brick','Gotik, Jugendstil und Gegenwart in einer Stadt.',pick(function(b){return (b.addr||'').indexOf('Prag')>=0;})],
+  ['wien','Wien','gold','Dom, Schloss und ein Haus von Hundertwasser.',pick(function(b){return (b.addr||'').indexOf('Wien')>=0;})],
+  ['deutschland','Baukultur in Deutschland','patina','Vom Aachener Dom bis zur Elbphilharmonie.',pick(function(b){return (b.addr||'').indexOf('Deutschland')>=0;})],
   ['antike-mittelalter','Antike und Mittelalter','stone','Von Tempeln und Moscheen bis zu den großen Kathedralen.',pick(function(b){return b.styles.indexOf('Antike')>=0||b.styles.indexOf('Mittelalter')>=0;})]
  ];
  defs.forEach(function(d){if(d[4].length>=2){COLL.push({id:d[0],name:d[1],cover:cov(d[4]),tone:d[2],b:d[4],t:d[3]});}});
