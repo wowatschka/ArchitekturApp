@@ -118,6 +118,26 @@
   "wikidata": "https://www.wikidata.org/wiki/Q29761"
  },
  {
+  "id": "q-Q5600",
+  "qid": "Q5600",
+  "name": "Sinan",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1490–1588",
+  "bio": "osmanischer Architekt, Stadtplaner (1490-1588)",
+  "works": [
+   "hagia-sophia",
+   "suleymaniye-moschee"
+  ],
+  "img": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Mimar_Sinan%2C_architecte_de_Soliman_le_Magnifique.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Mimar_Sinan,_architecte_de_Soliman_le_Magnifique.jpg",
+   "author": "Drawn by Hazan Riza",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q5600"
+ },
+ {
   "id": "q-Q2551253",
   "qid": "Q2551253",
   "name": "Ustad Ahmad Lahauri",
@@ -445,7 +465,8 @@
   "bio": "spanischer Architekt des katalanischen Modernismus",
   "works": [
    "sagrada-familia",
-   "casa-batllo"
+   "casa-batllo",
+   "casa-mila"
   ],
   "img": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Gaud%C3%AD_%281878%29.jpg/500px-Gaud%C3%AD_%281878%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -484,7 +505,8 @@
   "bio": "schweizerisch-französischer Architekt, Stadtplaner, Maler, Zeichner, Bildhauer und Möbeldesigner (1886–1965)",
   "works": [
    "villa-savoye",
-   "ronchamp"
+   "ronchamp",
+   "unite-d-habitation"
   ],
   "img": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Le_Corbusier_%281964%29.jpg/500px-Le_Corbusier_%281964%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -524,7 +546,9 @@
   "bio": "deutscher Architekt",
   "works": [
    "farnsworth-house",
-   "seagram-building"
+   "seagram-building",
+   "villa-tugendhat",
+   "barcelona-pavillon"
   ],
   "img": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Ludwig_Mies_van_der_Rohe_in_Arts_%26_Architecture%2C_June_1960_issue.jpg/500px-Ludwig_Mies_van_der_Rohe_in_Arts_%26_Architecture%2C_June_1960_issue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -591,7 +615,8 @@
   "bio": "kanadisch-US-amerikanischer Architekt und Designer",
   "works": [
    "guggenheim-bilbao",
-   "tanzendes-haus"
+   "tanzendes-haus",
+   "walt-disney-concert-hall"
   ],
   "img": {
    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Frank_Gehry%2C_Viljo_Revell_Centenary_reception%2C_2010_%28S2311_fl2969_it0089%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -814,7 +839,8 @@
   "years": "geboren 1935",
   "bio": "britischer Architekt",
   "works": [
-   "reichstagsgebaeude"
+   "reichstagsgebaeude",
+   "gherkin"
   ],
   "img": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Un_edificio_sostenible_de_acero_y_cristal%2C_nuevo_proyecto_de_Foster_para_Madrid_04_%28cropped%29.jpg/500px-Un_edificio_sostenible_de_acero_y_cristal%2C_nuevo_proyecto_de_Foster_para_Madrid_04_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -1255,5 +1281,327 @@
   ],
   "img": null,
   "wikidata": "https://www.wikidata.org/wiki/Q66169"
+ },
+ {
+  "id": "q-Q170373",
+  "qid": "Q170373",
+  "name": "Christopher Wren",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1632–1723",
+  "bio": "britischer Astronom und Architekt",
+  "works": [
+   "st-pauls-cathedral"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Christopher_Wren_by_Godfrey_Kneller_1711.jpg/500px-Christopher_Wren_by_Godfrey_Kneller_1711.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Christopher_Wren_by_Godfrey_Kneller_1711.jpg",
+   "author": "Godfrey Kneller",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q170373"
+ },
+ {
+  "id": "q-Q61349",
+  "qid": "Q61349",
+  "name": "Balthasar Neumann",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1687–1753",
+  "bio": "Baumeister des Barocks",
+  "works": [
+   "wuerzburger-residenz"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Balthasar_Neumann_W%C3%BCrzburg_Mainfr%C3%A4nkisches_Museum_Marienberg.jpg/500px-Balthasar_Neumann_W%C3%BCrzburg_Mainfr%C3%A4nkisches_Museum_Marienberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Balthasar_Neumann_W%C3%BCrzburg_Mainfr%C3%A4nkisches_Museum_Marienberg.jpg",
+   "author": "Marcus Friedrich Kleinert (1694-1742)",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q61349"
+ },
+ {
+  "id": "q-Q88651",
+  "qid": "Q88651",
+  "name": "Johann Maximilian von Welsch",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1671–1745",
+  "bio": "deutscher Architekt des Barock und Festungsbaumeister",
+  "works": [
+   "wuerzburger-residenz"
+  ],
+  "img": null,
+  "wikidata": "https://www.wikidata.org/wiki/Q88651"
+ },
+ {
+  "id": "q-Q62637",
+  "qid": "Q62637",
+  "name": "Matthäus Daniel Pöppelmann",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1662–1736",
+  "bio": "deutscher Baumeister des Barock",
+  "works": [
+   "zwinger-dresden"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Matthaeus_Daniel_Poeppelmann.jpg/500px-Matthaeus_Daniel_Poeppelmann.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Matthaeus_Daniel_Poeppelmann.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q62637"
+ },
+ {
+  "id": "q-Q1347934",
+  "qid": "Q1347934",
+  "name": "William Thornton",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1759–1828",
+  "bio": "britisch-amerikanischer Architekt und Erfinder",
+  "works": [
+   "us-capitol"
+  ],
+  "img": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/William-thorton.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:William-thorton.png",
+   "author": "Robert Field",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q1347934"
+ },
+ {
+  "id": "q-Q8078495",
+  "qid": "Q8078495",
+  "name": "Étienne Sulpice Hallet",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1755–1825",
+  "bio": "American architect",
+  "works": [
+   "us-capitol"
+  ],
+  "img": null,
+  "wikidata": "https://www.wikidata.org/wiki/Q8078495"
+ },
+ {
+  "id": "q-Q726082",
+  "qid": "Q726082",
+  "name": "Benjamin Latrobe",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1764–1820",
+  "bio": "US-amerikanischer Architekt des United States Capitols",
+  "works": [
+   "us-capitol"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Benjamin_latrobe_by_peale.jpg/500px-Benjamin_latrobe_by_peale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Benjamin_latrobe_by_peale.jpg",
+   "author": "Charles Willson Peale",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q726082"
+ },
+ {
+  "id": "q-Q151759",
+  "qid": "Q151759",
+  "name": "Karl Friedrich Schinkel",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1781–1841",
+  "bio": "preußischer Architekt und Maler (1781–1841)",
+  "works": [
+   "altes-museum-berlin"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Schinkel1.jpg/500px-Schinkel1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Schinkel1.jpg",
+   "author": "Carl Joseph Begas",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q151759"
+ },
+ {
+  "id": "q-Q3140459",
+  "qid": "Q3140459",
+  "name": "Horace Jones",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1819–1887",
+  "bio": "britischer Architekt",
+  "works": [
+   "tower-bridge"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Horace_Jones%2C_by_Walter_William_Ouless.jpg/500px-Horace_Jones%2C_by_Walter_William_Ouless.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Horace_Jones,_by_Walter_William_Ouless.jpg",
+   "author": "Walter William Ouless",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q3140459"
+ },
+ {
+  "id": "q-Q313556",
+  "qid": "Q313556",
+  "name": "Charles Garnier",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1825–1898",
+  "bio": "französischer Architekt",
+  "works": [
+   "palais-garnier"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Charles_Garnier_by_Nadar_-_Leniaud_2003_p142.jpg/500px-Charles_Garnier_by_Nadar_-_Leniaud_2003_p142.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Charles_Garnier_by_Nadar_-_Leniaud_2003_p142.jpg",
+   "author": "Nadar",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q313556"
+ },
+ {
+  "id": "q-Q367627",
+  "qid": "Q367627",
+  "name": "Paul Abadie",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1812–1884",
+  "bio": "französischer Baumeister und Restaurator",
+  "works": [
+   "sacre-coeur"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Paul_Abadie_b_2013.jpg/500px-Paul_Abadie_b_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Paul_Abadie_b_2013.jpg",
+   "author": "Unknown authorUnknown author Uploaded, stiched and restored by JLPC",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q367627"
+ },
+ {
+  "id": "q-Q64648",
+  "qid": "Q64648",
+  "name": "Lilly Reich",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1885–1947",
+  "bio": "deutsche Designerin und Innenarchitektin",
+  "works": [
+   "villa-tugendhat"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Lillyreich04.jpg/500px-Lillyreich04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Lillyreich04.jpg",
+   "author": "design TOP 100",
+   "license": "CC BY-SA 3.0"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q64648"
+ },
+ {
+  "id": "q-Q46868",
+  "qid": "Q46868",
+  "name": "Ieoh Ming Pei",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1917–2019",
+  "bio": "chinesisch-amerikanischer Architekt",
+  "works": [
+   "louvre-pyramide"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Itzhak_Perlman_with_I.M._Pei%2C_architect%2C_looking_at_model_of_NYC_Convention_Center_%2803124v%29_%28cropped%29.jpg/500px-Itzhak_Perlman_with_I.M._Pei%2C_architect%2C_looking_at_model_of_NYC_Convention_Center_%2803124v%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Itzhak_Perlman_with_I.M._Pei,_architect,_looking_at_model_of_NYC_Convention_Center_(03124v)_(cropped).jpg",
+   "author": "Bernard Gotfryd",
+   "license": "Public domain"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q46868"
+ },
+ {
+  "id": "q-Q309483",
+  "qid": "Q309483",
+  "name": "César Pelli",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1926–2019",
+  "bio": "argentinischer Architekt",
+  "works": [
+   "petronas-towers"
+  ],
+  "img": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/C%C3%A9sar_Pelli_%28cropped%29.jpg/500px-C%C3%A9sar_Pelli_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:C%C3%A9sar_Pelli_(cropped).jpg",
+   "author": "Presidencia de la N. Argentina",
+   "license": "CC BY-SA 2.0"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q309483"
+ },
+ {
+  "id": "q-Q29561372",
+  "qid": "Q29561372",
+  "name": "Adamson Associates",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "",
+  "bio": "Architekturbüro",
+  "works": [
+   "petronas-towers"
+  ],
+  "img": null,
+  "wikidata": "https://www.wikidata.org/wiki/Q29561372"
+ },
+ {
+  "id": "q-Q6388488",
+  "qid": "Q6388488",
+  "name": "Ken Shuttleworth",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "geboren 1952",
+  "bio": "britischer Achitekt",
+  "works": [
+   "gherkin"
+  ],
+  "img": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Ken_Shuttleworth_%28architect%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Ken_Shuttleworth_(architect).jpg",
+   "author": "Kulub10",
+   "license": "CC BY-SA 3.0"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q6388488"
+ },
+ {
+  "id": "q-Q8064602",
+  "qid": "Q8064602",
+  "name": "",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "",
+  "bio": "British architecture and design firm",
+  "works": [
+   "heydar-aliyev-zentrum"
+  ],
+  "img": null,
+  "wikidata": "https://www.wikidata.org/wiki/Q8064602"
+ },
+ {
+  "id": "q-Q47780",
+  "qid": "Q47780",
+  "name": "Zaha Hadid",
+  "role": "Architekt oder Baumeister",
+  "epoch": "",
+  "years": "1950–2016",
+  "bio": "irakisch-britische Architektin und Professorin",
+  "works": [
+   "heydar-aliyev-zentrum"
+  ],
+  "img": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Zaha_Hadid_in_Heydar_Aliyev_Cultural_center_in_Baku_nov_2013_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Zaha_Hadid_in_Heydar_Aliyev_Cultural_center_in_Baku_nov_2013_(cropped).jpg",
+   "author": "Dmitry Ternovoy",
+   "license": "FAL"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q47780"
  }
 ]

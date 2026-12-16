@@ -183,6 +183,11 @@
     "q-Q29761"
    ],
    [
+    "Architekt",
+    "Sinan",
+    "q-Q5600"
+   ],
+   [
     "Stil",
     "Byzantinische Architektur, Basilika"
    ],
@@ -736,13 +741,13 @@
    ],
    [
     "Architekt",
-    "Giuliano da Sangallo",
-    "q-Q312365"
+    "Donato Bramante",
+    "q-Q7793"
    ],
    [
     "Architekt",
-    "Donato Bramante",
-    "q-Q7793"
+    "Giuliano da Sangallo",
+    "q-Q312365"
    ],
    [
     "Stil",
@@ -812,13 +817,13 @@
    ],
    [
     "Architekt",
-    "François d'Orbay",
-    "q-Q1270258"
+    "Jules Hardouin-Mansart",
+    "q-Q8053"
    ],
    [
     "Architekt",
-    "Jules Hardouin-Mansart",
-    "q-Q8053"
+    "François d'Orbay",
+    "q-Q1270258"
    ],
    [
     "Stil",
@@ -953,11 +958,6 @@
    ],
    [
     "Architekt",
-    "Christian Jank",
-    "q-Q573740"
-   ],
-   [
-    "Architekt",
     "Eduard Riedel",
     "q-Q106679"
    ],
@@ -965,6 +965,11 @@
     "Architekt",
     "Georg von Dollmann",
     "q-Q77138"
+   ],
+   [
+    "Architekt",
+    "Christian Jank",
+    "q-Q573740"
    ],
    [
     "Stil",
@@ -3720,13 +3725,13 @@
    ],
    [
     "Architekt",
-    "Peter Pelikan",
-    "q-Q88916"
+    "Josef Krawina",
+    "q-Q87563"
    ],
    [
     "Architekt",
-    "Josef Krawina",
-    "q-Q87563"
+    "Peter Pelikan",
+    "q-Q88916"
    ],
    [
     "Stil",
@@ -4613,6 +4618,2130 @@
    [
     "Foto auf Wikimedia Commons",
     "https://commons.wikimedia.org/wiki/File:NYC_-_Guggenheim_Museum.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "cheops-pyramide",
+  "qid": "Q37200",
+  "name": "Cheops-Pyramide",
+  "kind": "Pyramide",
+  "tone": "stone",
+  "year": "um 2600 v. Chr.",
+  "styles": [
+   "Antike"
+  ],
+  "styleLabel": "Altägyptisch",
+  "addr": "Gizeh, Ägypten",
+  "teaser": "älteste und größte der drei Pyramiden von Gizeh",
+  "story": [
+   "The Great Pyramid of Giza is the largest of the Egyptian pyramids and the most famous landmark of the Giza pyramid complex in Giza, Egypt. It is the oldest of the Seven Wonders of the Ancient World, and the only wonder that has remained largely intact. The Great Pyramid served as the tomb of Egyptian Pharaoh Khufu (\"Cheops\"), who ruled during the Fourth Dynasty of the Old Kingdom. It was built c. 2600 BC over a period of about 26 years."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "um 2600 v. Chr."
+   ],
+   [
+    "Stil",
+    "Altägyptisch"
+   ],
+   [
+    "Ort",
+    "Gizeh, Ägypten"
+   ],
+   [
+    "Typ",
+    "Pyramide"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg/1280px-Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg",
+   "author": "Douwe C. van der Zee",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 2000,
+   "height": 1125,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Great Pyramid of Giza",
+    "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+   ],
+   [
+    "Wikidata: Q37200",
+    "https://www.wikidata.org/wiki/Q37200"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "stonehenge",
+  "qid": "Q39671",
+  "name": "Stonehenge",
+  "kind": "Steinkreis",
+  "tone": "ink",
+  "year": "3100–1600 v. Chr.",
+  "styles": [
+   "Antike"
+  ],
+  "styleLabel": "Neolithikum",
+  "addr": "Wiltshire, England",
+  "teaser": "jungsteinzeitliches Bauwerk in Wiltshire, England",
+  "story": [
+   "Stonehenge is a prehistoric megalithic structure on Salisbury Plain in Wiltshire, England, two miles (3 km) west of Amesbury. It consists of an outer ring of vertical sarsen standing stones, each around 13 feet (4.0 m) high, seven feet (2.1 m) wide, and weighing around 25 tons, topped by connecting horizontal lintel stones which are held in place with mortise and tenon joints—a feature unique among contemporary monuments. Inside is a ring of smaller bluestones. Inside these are free-standing trilithons: two bulkier vertical sarsens joined by a single lintel. The whole monument, now in ruins, is aligned towards the sunrise on the summer solstice and sunset on the winter solstice. The stones are set within earthworks in the middle of the densest complex of Neolithic and Bronze Age monuments in England, including several hundred tumuli."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "3100–1600 v. Chr."
+   ],
+   [
+    "Stil",
+    "Neolithikum"
+   ],
+   [
+    "Ort",
+    "Wiltshire, England"
+   ],
+   [
+    "Typ",
+    "Steinkreis"
+   ],
+   [
+    "Welterbe",
+    "UNESCO-Welterbe"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Stonehenge_Total.jpg/1280px-Stonehenge_Total.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Stonehenge_Total.jpg",
+   "author": "Stefan Kühn",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "width": 2048,
+   "height": 1536,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Stonehenge",
+    "https://en.wikipedia.org/wiki/Stonehenge"
+   ],
+   [
+    "Wikidata: Q39671",
+    "https://www.wikidata.org/wiki/Q39671"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Stonehenge_Total.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "karnak",
+  "qid": "Q522862",
+  "name": "Karnak-Tempel",
+  "kind": "Tempelanlage",
+  "tone": "brick",
+  "year": "ab 1970 v. Chr.",
+  "styles": [
+   "Antike"
+  ],
+  "styleLabel": "Altägyptisch",
+  "addr": "Luxor, Ägypten",
+  "teaser": "größte Tempelanlage Ägyptens, nahe Luxor",
+  "story": [
+   "The Karnak Temple Complex, commonly known as Karnak, comprises a vast mix of temples, pylons, chapels, and other buildings near Luxor, Egypt. Construction at the complex began during the reign of Senusret I in the Middle Kingdom and continued into the Ptolemaic Kingdom, although most of the extant buildings date from the New Kingdom. The area around Karnak was the ancient Egyptian Ipet-isut and the main place of worship of the 18th Dynastic Theban Triad, with the god Amun as its head."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "ab 1970 v. Chr."
+   ],
+   [
+    "Stil",
+    "Altägyptisch"
+   ],
+   [
+    "Ort",
+    "Luxor, Ägypten"
+   ],
+   [
+    "Typ",
+    "Tempelanlage"
+   ],
+   [
+    "Welterbe",
+    "UNESCO-Welterbe"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Luxor%2C_Egypt%2C_Karnak.jpg/1280px-Luxor%2C_Egypt%2C_Karnak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Luxor,_Egypt,_Karnak.jpg",
+   "author": "Vyacheslav Argenberg",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "width": 3072,
+   "height": 2048,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Karnak",
+    "https://en.wikipedia.org/wiki/Karnak"
+   ],
+   [
+    "Wikidata: Q522862",
+    "https://www.wikidata.org/wiki/Q522862"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Luxor,_Egypt,_Karnak.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "persepolis",
+  "qid": "Q129072",
+  "name": "Persepolis",
+  "kind": "Palaststadt",
+  "tone": "patina",
+  "year": "ab 515 v. Chr.",
+  "styles": [
+   "Antike"
+  ],
+  "styleLabel": "Achämenidisch",
+  "addr": "Fars, Iran",
+  "teaser": "archäologische Stätte im Iran; ehemalige zeremonielle Hauptstadt des Achämenidenreiches",
+  "story": [
+   "Persepolis was the ceremonial capital of the Achaemenid Empire. It is situated in the plains of Marvdasht, encircled by the southern Zagros Mountains, Fars province of Iran. It is one of the key Iranian cultural heritage sites and a UNESCO World Heritage Site."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "ab 515 v. Chr."
+   ],
+   [
+    "Stil",
+    "Achämenidisch"
+   ],
+   [
+    "Ort",
+    "Fars, Iran"
+   ],
+   [
+    "Typ",
+    "Palaststadt"
+   ],
+   [
+    "Welterbe",
+    "UNESCO-Welterbe"
+   ]
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Gate_of_All_Nations%2C_Persepolis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Gate_of_All_Nations,_Persepolis.jpg",
+   "author": "Alborzagros",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 918,
+   "height": 600,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Persepolis",
+    "https://en.wikipedia.org/wiki/Persepolis"
+   ],
+   [
+    "Wikidata: Q129072",
+    "https://www.wikidata.org/wiki/Q129072"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Gate_of_All_Nations,_Persepolis.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "chinesische-mauer",
+  "qid": "Q12501",
+  "name": "Chinesische Mauer",
+  "kind": "Befestigungsanlage",
+  "tone": "gold",
+  "year": "ab 7. Jh. v. Chr.",
+  "styles": [
+   "Antike"
+  ],
+  "styleLabel": "Chinesische Militärarchitektur",
+  "addr": "Nordchina",
+  "teaser": "historische Grenzbefestigung in China",
+  "story": [
+   "The Great Wall of China is a series of fortifications in China. They were built across the historical northern borders of ancient Chinese states and Imperial China as protection against various nomadic groups from the Eurasian Steppe. The first walls date to the 7th century BC; these were joined together in the Qin dynasty. Successive dynasties expanded the wall system; the best-known sections were built by the Ming dynasty (1368–1644)."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "ab 7. Jh. v. Chr."
+   ],
+   [
+    "Stil",
+    "Chinesische Militärarchitektur"
+   ],
+   [
+    "Ort",
+    "Nordchina"
+   ],
+   [
+    "Typ",
+    "Befestigungsanlage"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/The_Great_Wall_of_China_at_Jinshanling-edit.jpg/1280px-The_Great_Wall_of_China_at_Jinshanling-edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Great_Wall_of_China_at_Jinshanling-edit.jpg",
+   "author": "Severin.stalder",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 4288,
+   "height": 2848,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Great Wall of China",
+    "https://en.wikipedia.org/wiki/Great_Wall_of_China"
+   ],
+   [
+    "Wikidata: Q12501",
+    "https://www.wikidata.org/wiki/Q12501"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:The_Great_Wall_of_China_at_Jinshanling-edit.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "borobudur",
+  "qid": "Q42798",
+  "name": "Borobudur",
+  "kind": "Stupa-Tempel",
+  "tone": "stone",
+  "year": "8./9. Jh.",
+  "styles": [
+   "Mittelalter"
+  ],
+  "styleLabel": "Buddhistische Architektur",
+  "addr": "Java, Indonesien",
+  "teaser": "Buddhistische Tempelanlage auf der indonesischen Insel Java",
+  "story": [
+   "Borobudur, also transcribed Barabudur, is a 9th-century Mahayana Buddhist temple in Magelang Regency, near the town of Muntilan, northwest of the city of Yogyakarta, in Central Java, Indonesia."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "8./9. Jh."
+   ],
+   [
+    "Stil",
+    "Buddhistische Architektur"
+   ],
+   [
+    "Ort",
+    "Java, Indonesien"
+   ],
+   [
+    "Typ",
+    "Stupa-Tempel"
+   ],
+   [
+    "Welterbe",
+    "UNESCO-Welterbe"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Borobudur-Nothwest-view.jpg/1280px-Borobudur-Nothwest-view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Borobudur-Nothwest-view.jpg",
+   "author": "Gunawan Kartapranata",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "width": 2816,
+   "height": 1108,
+   "attributionRequired": false
+  },
+  "src": [
+   [
+    "Wikipedia (en): Borobudur",
+    "https://en.wikipedia.org/wiki/Borobudur"
+   ],
+   [
+    "Wikidata: Q42798",
+    "https://www.wikidata.org/wiki/Q42798"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Borobudur-Nothwest-view.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "felsendom",
+  "qid": "Q172077",
+  "name": "Felsendom",
+  "kind": "Schrein",
+  "tone": "ink",
+  "year": "691/692",
+  "styles": [
+   "Mittelalter"
+  ],
+  "styleLabel": "Frühislamisch",
+  "addr": "Jerusalem",
+  "teaser": "Islamisches Gebäude in Al-Aqsa, Jerusalem",
+  "story": [
+   "The Dome of the Rock is an octagonal Islamic shrine at the center of the Al-Aqsa mosque compound on the Temple Mount in the Old City of Jerusalem. It is the world's oldest surviving work of Islamic architecture, the earliest archaeologically-attested religious structure to be built by a Muslim ruler and contains the earliest inscriptions proclaiming Islam and the prophet Muhammad."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "691/692"
+   ],
+   [
+    "Stil",
+    "Frühislamisch"
+   ],
+   [
+    "Ort",
+    "Jerusalem"
+   ],
+   [
+    "Typ",
+    "Schrein"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/16-04-04-Felsendom-Tempelberg-Jerusalem-RalfR-WAT_6385.jpg/1280px-16-04-04-Felsendom-Tempelberg-Jerusalem-RalfR-WAT_6385.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:16-04-04-Felsendom-Tempelberg-Jerusalem-RalfR-WAT_6385.jpg",
+   "author": "Ralf Roletschek",
+   "license": "GFDL 1.2",
+   "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+   "width": 4288,
+   "height": 2848,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Dome of the Rock",
+    "https://en.wikipedia.org/wiki/Dome_of_the_Rock"
+   ],
+   [
+    "Wikidata: Q172077",
+    "https://www.wikidata.org/wiki/Q172077"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:16-04-04-Felsendom-Tempelberg-Jerusalem-RalfR-WAT_6385.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "mezquita-cordoba",
+  "qid": "Q33200",
+  "name": "Mezquita-Catedral",
+  "kind": "Moschee-Kathedrale",
+  "tone": "brick",
+  "year": "ab 785",
+  "styles": [
+   "Mittelalter"
+  ],
+  "styleLabel": "Maurisch",
+  "addr": "Córdoba, Spanien",
+  "teaser": "ehemalige Hauptmoschee und römisch-katholische Kirche in Córdoba, Spanien",
+  "story": [
+   "The Mosque–Cathedral of Córdoba is the cathedral of the Roman Catholic Diocese of Córdoba in the Spanish region of Andalusia. Officially called the Cathedral of Our Lady of the Assumption, it is dedicated to the Assumption of Mary. Due to its status as a former mosque, it is also known as the Mezquita and, in a historical sense, as the Great Mosque of Córdoba."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "ab 785"
+   ],
+   [
+    "Stil",
+    "Maurisch"
+   ],
+   [
+    "Ort",
+    "Córdoba, Spanien"
+   ],
+   [
+    "Typ",
+    "Moschee-Kathedrale"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg/1280px-Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Mezquita_de_C%C3%B3rdoba_desde_el_aire_(C%C3%B3rdoba,_Espa%C3%B1a).jpg",
+   "author": "Toni Castillo Quero",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "width": 4288,
+   "height": 2848,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Mosque–Cathedral of Córdoba",
+    "https://en.wikipedia.org/wiki/Mosque%E2%80%93Cathedral_of_C%C3%B3rdoba"
+   ],
+   [
+    "Wikidata: Q33200",
+    "https://www.wikidata.org/wiki/Q33200"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Mezquita_de_C%C3%B3rdoba_desde_el_aire_(C%C3%B3rdoba,_Espa%C3%B1a).jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "durham-cathedral",
+  "qid": "Q746207",
+  "name": "Durham Cathedral",
+  "kind": "Kathedrale",
+  "tone": "patina",
+  "year": "1093–1133",
+  "styles": [
+   "Mittelalter"
+  ],
+  "styleLabel": "Normannische Romanik",
+  "addr": "Durham, England",
+  "teaser": "Kirchengebäude in England",
+  "story": [
+   "Durham Cathedral, formally the Cathedral Church of Christ, Blessed Mary the Virgin and St Cuthbert of Durham, is a Church of England cathedral in the city of Durham, England. The cathedral is the seat of the Bishop of Durham and is the mother church of the diocese of Durham. It also contains the shrines of the Anglo-Saxon saints Cuthbert and Bede. There are daily Church of England services at the cathedral, and it received 393,090 visitors in 2024. It is a grade I listed building and forms part of the Durham Castle and Cathedral World Heritage Site."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1093–1133"
+   ],
+   [
+    "Stil",
+    "Normannische Romanik"
+   ],
+   [
+    "Ort",
+    "Durham, England"
+   ],
+   [
+    "Typ",
+    "Kathedrale"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Durham_-_Cathedral_-_Exterior_-_01.jpg/1280px-Durham_-_Cathedral_-_Exterior_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Durham_-_Cathedral_-_Exterior_-_01.jpg",
+   "author": "Benjamin Smith",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 6322,
+   "height": 3161,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Durham Cathedral",
+    "https://en.wikipedia.org/wiki/Durham_Cathedral"
+   ],
+   [
+    "Wikidata: Q746207",
+    "https://www.wikidata.org/wiki/Q746207"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Durham_-_Cathedral_-_Exterior_-_01.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "san-vitale",
+  "qid": "Q721817",
+  "name": "San Vitale",
+  "kind": "Basilika",
+  "tone": "gold",
+  "year": "526–547",
+  "styles": [
+   "Mittelalter"
+  ],
+  "styleLabel": "Byzantinisch",
+  "addr": "Ravenna, Italien",
+  "teaser": "spätantike Kirche in Ravenna, Italien",
+  "story": [
+   "The Basilica of San Vitale is a late antique church in Ravenna, Italy. The sixth-century church is an important surviving example of early Byzantine art and architecture, and its mosaics in particular are some of the most-studied works in Byzantine art. It is one of eight structures in Ravenna inscribed in the UNESCO World Heritage List. Its foundational inscription describes the church as a basilica, though its centrally-planned design is not typical of the basilica form. Within the Roman Catholic Church it holds the honorific title of basilica for its historic and ecclesial importance."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "526–547"
+   ],
+   [
+    "Stil",
+    "Byzantinisch"
+   ],
+   [
+    "Ort",
+    "Ravenna, Italien"
+   ],
+   [
+    "Typ",
+    "Basilika"
+   ],
+   [
+    "Welterbe",
+    "UNESCO-Welterbe"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Basilica_of_San_Vitale.jpg/1280px-Basilica_of_San_Vitale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Basilica_of_San_Vitale.jpg",
+   "author": "Commonists",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 6728,
+   "height": 6160,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Basilica of San Vitale",
+    "https://en.wikipedia.org/wiki/Basilica_of_San_Vitale"
+   ],
+   [
+    "Wikidata: Q721817",
+    "https://www.wikidata.org/wiki/Q721817"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Basilica_of_San_Vitale.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "horyu-ji",
+  "qid": "Q261932",
+  "name": "Hōryū-ji",
+  "kind": "Tempel",
+  "tone": "stone",
+  "year": "607 (Wiederaufbau um 711)",
+  "styles": [
+   "Mittelalter"
+  ],
+  "styleLabel": "Asuka-Stil",
+  "addr": "Nara, Japan",
+  "teaser": "buddhistischer Tempel in Japan",
+  "story": [
+   "Hōryū-ji  is a Buddhist temple that was once one of the powerful Seven Great Temples, located in Ikaruga, Nara Prefecture, Japan. Built shortly after Buddhism was introduced to Japan, it is also one of the oldest Buddhist sites in the country. Its full name is Hōryū Gakumonji (法隆学問寺), or Learning Temple of the Flourishing Law, with the complex serving as both a seminary and monastery."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "607 (Wiederaufbau um 711)"
+   ],
+   [
+    "Stil",
+    "Asuka-Stil"
+   ],
+   [
+    "Ort",
+    "Nara, Japan"
+   ],
+   [
+    "Typ",
+    "Tempel"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Horyu-ji45s2s4500.jpg/1280px-Horyu-ji45s2s4500.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Horyu-ji45s2s4500.jpg",
+   "author": "663highland",
+   "license": "CC BY 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+   "width": 4500,
+   "height": 3000,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Hōryū-ji",
+    "https://en.wikipedia.org/wiki/H%C5%8Dry%C5%AB-ji"
+   ],
+   [
+    "Wikidata: Q261932",
+    "https://www.wikidata.org/wiki/Q261932"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Horyu-ji45s2s4500.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "himmelstempel",
+  "qid": "Q125445",
+  "name": "Himmelstempel",
+  "kind": "Tempelanlage",
+  "tone": "ink",
+  "year": "1406–1420",
+  "styles": [
+   "Frühe Neuzeit"
+  ],
+  "styleLabel": "Ming-Architektur",
+  "addr": "Peking, China",
+  "teaser": "Tempel in der Volksrepublik China",
+  "story": [
+   "The Temple of Heaven is a complex of imperial religious Confucian buildings situated in the southeastern part of central Beijing. The complex was visited by the Emperors of the Ming and then later restored by the Qing dynasties for annual ceremonies of prayer to Heaven for a good harvest and other seasonal rites. The Temple of Heaven was inscribed as a World Heritage site in 1998 and was described as \"a masterpiece of architecture and landscape design which simply and graphically illustrates a cosmogony of great importance for the evolution of one of the world's great civilizations...\" as the \"symbolic layout and design of the Temple of Heaven had a profound influence on architecture and planning in the Far East over many centuries.\""
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1406–1420"
+   ],
+   [
+    "Stil",
+    "Ming-Architektur"
+   ],
+   [
+    "Ort",
+    "Peking, China"
+   ],
+   [
+    "Typ",
+    "Tempelanlage"
+   ],
+   [
+    "Welterbe",
+    "UNESCO-Welterbe"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Temple_of_Heaven_20160323_01.jpg/1280px-Temple_of_Heaven_20160323_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Heaven_20160323_01.jpg",
+   "author": "Shujianyang",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 2400,
+   "height": 1597,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Temple of Heaven",
+    "https://en.wikipedia.org/wiki/Temple_of_Heaven"
+   ],
+   [
+    "Wikidata: Q125445",
+    "https://www.wikidata.org/wiki/Q125445"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Temple_of_Heaven_20160323_01.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "suleymaniye-moschee",
+  "qid": "Q178643",
+  "name": "Süleymaniye-Moschee",
+  "kind": "Moschee",
+  "tone": "brick",
+  "year": "1550–1557",
+  "styles": [
+   "Frühe Neuzeit"
+  ],
+  "styleLabel": "Osmanisch",
+  "addr": "Istanbul, Türkei",
+  "teaser": "Moschee in Istanbul, Türkei",
+  "story": [
+   "The Süleymaniye Mosque is an Ottoman imperial mosque located on the Third Hill of Istanbul, Turkey. The mosque was commissioned by Suleiman the Magnificent and designed by the imperial architect Mimar Sinan. An inscription specifies the foundation date as 1550 and the inauguration date as 1557, although work on the complex probably continued for a few years after this."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1550–1557"
+   ],
+   [
+    "Architekt",
+    "Sinan",
+    "q-Q5600"
+   ],
+   [
+    "Stil",
+    "Osmanisch"
+   ],
+   [
+    "Ort",
+    "Istanbul, Türkei"
+   ],
+   [
+    "Typ",
+    "Moschee"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/S%C3%BCleymaniyeMosqueIstanbul_%28cropped%29.jpg/1280px-S%C3%BCleymaniyeMosqueIstanbul_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:S%C3%BCleymaniyeMosqueIstanbul_(cropped).jpg",
+   "author": "Hunanuk",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "width": 4063,
+   "height": 3039,
+   "attributionRequired": false
+  },
+  "src": [
+   [
+    "Wikipedia (en): Süleymaniye Mosque",
+    "https://en.wikipedia.org/wiki/S%C3%BCleymaniye_Mosque"
+   ],
+   [
+    "Wikidata: Q178643",
+    "https://www.wikidata.org/wiki/Q178643"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:S%C3%BCleymaniyeMosqueIstanbul_(cropped).jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "registan",
+  "qid": "Q1373583",
+  "name": "Registan",
+  "kind": "Medresenplatz",
+  "tone": "patina",
+  "year": "1417–1660",
+  "styles": [
+   "Frühe Neuzeit"
+  ],
+  "styleLabel": "Timuridisch",
+  "addr": "Samarkand, Usbekistan",
+  "teaser": "historical center of Samarkand, Uzbekistan",
+  "story": [
+   "Registan, officially the Registan Square is a historic public square in the city of Samarkand, Uzbekistan. It served as the heart of the Timurid Empire and later as the city's commercial, educational, and ceremonial center. The square is famed for its ensemble of three madrasas : the Ulugh Beg Madrasa of the Timurid period, the Sherdar Madrasa and the Tilakari Madrasa, built later under the Uzbek Janid dynasty—which together represent some of the finest achievements of Islamic architecture in Central Asia."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1417–1660"
+   ],
+   [
+    "Stil",
+    "Timuridisch"
+   ],
+   [
+    "Ort",
+    "Samarkand, Usbekistan"
+   ],
+   [
+    "Typ",
+    "Medresenplatz"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Registan_01.jpg/1280px-Registan_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Registan_01.jpg",
+   "author": "Bernard Gagnon",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "width": 4812,
+   "height": 2144,
+   "attributionRequired": false
+  },
+  "src": [
+   [
+    "Wikipedia (en): Registan",
+    "https://en.wikipedia.org/wiki/Registan"
+   ],
+   [
+    "Wikidata: Q1373583",
+    "https://www.wikidata.org/wiki/Q1373583"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Registan_01.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "st-pauls-cathedral",
+  "qid": "Q173882",
+  "name": "St Paul’s Cathedral",
+  "kind": "Kathedrale",
+  "tone": "gold",
+  "year": "1675–1710",
+  "styles": [
+   "Frühe Neuzeit"
+  ],
+  "styleLabel": "Englischer Barock",
+  "addr": "London, England",
+  "teaser": "Kathedrale in London",
+  "story": [
+   "St Paul's Cathedral, formally the Cathedral Church of St Paul in London, is an Anglican cathedral in London, England, the seat of the bishop of London. The cathedral serves as the mother church of the Diocese of London in the Church of England. It is on Ludgate Hill at the highest point of the City of London. Its dedication in honour of Paul the Apostle dates back to the original cathedral church on this site, founded in AD 604. The high-domed present structure, which was completed in 1710, is a Grade I listed building that was designed in the English Baroque style by Sir Christopher Wren. The cathedral's reconstruction was part of a major rebuilding programme initiated in the aftermath of the Great Fire of London. The earlier Gothic cathedral, largely destroyed in the Great Fire, was a central focus for medieval and early modern London, including Paul's walk and St Paul's Churchyard, being the site of St Paul's Cross."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1675–1710"
+   ],
+   [
+    "Architekt",
+    "Christopher Wren",
+    "q-Q170373"
+   ],
+   [
+    "Stil",
+    "Englischer Barock"
+   ],
+   [
+    "Ort",
+    "London, England"
+   ],
+   [
+    "Typ",
+    "Kathedrale"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/St_Pauls_aerial_%28cropped%29.jpg/1280px-St_Pauls_aerial_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:St_Pauls_aerial_(cropped).jpg",
+   "author": "Mark Fosh",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "width": 1833,
+   "height": 1259,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): St Paul's Cathedral",
+    "https://en.wikipedia.org/wiki/St_Paul's_Cathedral"
+   ],
+   [
+    "Wikidata: Q173882",
+    "https://www.wikidata.org/wiki/Q173882"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:St_Pauls_aerial_(cropped).jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "wuerzburger-residenz",
+  "qid": "Q156316",
+  "name": "Würzburger Residenz",
+  "kind": "Residenzschloss",
+  "tone": "stone",
+  "year": "1720–1744",
+  "styles": [
+   "Frühe Neuzeit"
+  ],
+  "styleLabel": "Barock",
+  "addr": "Würzburg, Deutschland",
+  "teaser": "ehemaliger Sitz der Fürstbischöfe von Würzburg, UNESCO-Welterbe seit 1981",
+  "story": [
+   "The Würzburg Residence is a palace in Würzburg, Germany. Johann Lukas von Hildebrandt and Maximilian von Welsch, representatives of the Austrian/Southern German Baroque style, were involved in the construction, as well as Robert de Cotte and Germain Boffrand, who were followers of the French style. Balthasar Neumann, court architect of the Bishop of Würzburg, was the principal architect of the Residence, which was commissioned by the Prince-Bishop of Würzburg Johann Philipp Franz von Schönborn and his brother Friedrich Carl von Schönborn in 1720, and completed in 1744. The Venetian painter Giovanni Battista Tiepolo, assisted by his son, Domenico, painted frescoes in the building."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1720–1744"
+   ],
+   [
+    "Architekt",
+    "Balthasar Neumann",
+    "q-Q61349"
+   ],
+   [
+    "Architekt",
+    "Johann Lucas von Hildebrandt"
+   ],
+   [
+    "Architekt",
+    "Johann Maximilian von Welsch",
+    "q-Q88651"
+   ],
+   [
+    "Stil",
+    "Barock"
+   ],
+   [
+    "Ort",
+    "Würzburg, Deutschland"
+   ],
+   [
+    "Typ",
+    "Residenzschloss"
+   ],
+   [
+    "Welterbe",
+    "UNESCO-Welterbe"
+   ]
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Wuerzburger_Residenz_vom_Hofgarten.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Wuerzburger_Residenz_vom_Hofgarten.jpg",
+   "author": "Wolfram Esser",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "width": 900,
+   "height": 675,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Würzburg Residence",
+    "https://en.wikipedia.org/wiki/W%C3%BCrzburg_Residence"
+   ],
+   [
+    "Wikidata: Q156316",
+    "https://www.wikidata.org/wiki/Q156316"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Wuerzburger_Residenz_vom_Hofgarten.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "zwinger-dresden",
+  "qid": "Q155107",
+  "name": "Zwinger",
+  "kind": "Schlossanlage",
+  "tone": "ink",
+  "year": "1710–1728",
+  "styles": [
+   "Frühe Neuzeit"
+  ],
+  "styleLabel": "Barock",
+  "addr": "Dresden, Deutschland",
+  "teaser": "barocker Profanbau in Dresden, Sachsen",
+  "story": [
+   "The Zwinger is a palatial complex with gardens in Dresden, Germany. Designed by architect Matthäus Daniel Pöppelmann, it is one of the most important buildings of the Baroque period in Germany. Along with the Frauenkirche, the Zwinger is the most famous architectural monument of Dresden."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1710–1728"
+   ],
+   [
+    "Architekt",
+    "Matthäus Daniel Pöppelmann",
+    "q-Q62637"
+   ],
+   [
+    "Stil",
+    "Barock"
+   ],
+   [
+    "Ort",
+    "Dresden, Deutschland"
+   ],
+   [
+    "Typ",
+    "Schlossanlage"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Zwinger_Dresden_Innenhof.jpg/1280px-Zwinger_Dresden_Innenhof.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Zwinger_Dresden_Innenhof.jpg",
+   "author": "--Immanuel Giel 11:54, 22 September 2005 (UTC)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "width": 1800,
+   "height": 2261,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Zwinger (Dresden)",
+    "https://en.wikipedia.org/wiki/Zwinger_(Dresden)"
+   ],
+   [
+    "Wikidata: Q155107",
+    "https://www.wikidata.org/wiki/Q155107"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Zwinger_Dresden_Innenhof.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "us-capitol",
+  "qid": "Q54109",
+  "name": "Kapitol der Vereinigten Staaten",
+  "kind": "Parlamentsgebäude",
+  "tone": "brick",
+  "year": "1793–1866",
+  "styles": [
+   "19. Jahrhundert"
+  ],
+  "styleLabel": "Klassizismus",
+  "addr": "Washington, D.C., USA",
+  "teaser": "Sitz des Kongresses der Vereinigten Staaten von Amerika",
+  "story": [
+   "The United States Capitol, often called the Capitol or the Capitol Building, is the seat of the United States Congress, the legislative branch of the federal government. It is located on Capitol Hill at the eastern end of the National Mall in Washington, D.C. Although no longer at the geographic center of the national capital, the U.S. Capitol forms the origin point for the street-numbering system of the district as well as its four quadrants. Like the principal buildings of the executive and judicial branches, the Capitol is built in a neoclassical style and has a white exterior."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1793–1866"
+   ],
+   [
+    "Architekt",
+    "William Thornton",
+    "q-Q1347934"
+   ],
+   [
+    "Architekt",
+    "Benjamin Latrobe",
+    "q-Q726082"
+   ],
+   [
+    "Architekt",
+    "Thomas U. Walter"
+   ],
+   [
+    "Architekt",
+    "Charles Bulfinch"
+   ],
+   [
+    "Architekt",
+    "Étienne Sulpice Hallet",
+    "q-Q8078495"
+   ],
+   [
+    "Stil",
+    "Klassizismus"
+   ],
+   [
+    "Ort",
+    "Washington, D.C., USA"
+   ],
+   [
+    "Typ",
+    "Parlamentsgebäude"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg",
+   "author": "United_States_Capitol_-_west_front.jpg: Architect of the Capitol derivative work",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "width": 2953,
+   "height": 1529,
+   "attributionRequired": false
+  },
+  "src": [
+   [
+    "Wikipedia (en): United States Capitol",
+    "https://en.wikipedia.org/wiki/United_States_Capitol"
+   ],
+   [
+    "Wikidata: Q54109",
+    "https://www.wikidata.org/wiki/Q54109"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "altes-museum-berlin",
+  "qid": "Q156722",
+  "name": "Altes Museum",
+  "kind": "Museum",
+  "tone": "patina",
+  "year": "1825–1830",
+  "styles": [
+   "19. Jahrhundert"
+  ],
+  "styleLabel": "Klassizismus",
+  "addr": "Berlin, Deutschland",
+  "teaser": "Teil der Museumsinsel in Berlin",
+  "story": [
+   "The Altes Museum is a listed building on the Museum Island in the historic centre of Berlin, Germany. Built between 1825 and 1830 by order of King Frederick William III of Prussia according to plans by Karl Friedrich Schinkel, it is considered a major work of German Neoclassical architecture. It is surrounded by the Berlin Cathedral to the east, the Berlin Palace to the south and the Zeughaus to the west. Currently, the Altes Museum houses the Antikensammlung and parts of the Münzkabinett. As part of the Museum Island complex, the Altes Museum was listed as a UNESCO World Heritage Site in 1999, in recognition of its testimony to the development of the museum as a social and architectural phenomenon."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1825–1830"
+   ],
+   [
+    "Architekt",
+    "Karl Friedrich Schinkel",
+    "q-Q151759"
+   ],
+   [
+    "Stil",
+    "Klassizismus"
+   ],
+   [
+    "Ort",
+    "Berlin, Deutschland"
+   ],
+   [
+    "Typ",
+    "Museum"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Berl%C3%ADn_Star%C3%A9_muzeum_4.jpg/1280px-Berl%C3%ADn_Star%C3%A9_muzeum_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Berl%C3%ADn_Star%C3%A9_muzeum_4.jpg",
+   "author": "VitVit",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 2000,
+   "height": 1256,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Altes Museum",
+    "https://en.wikipedia.org/wiki/Altes_Museum"
+   ],
+   [
+    "Wikidata: Q156722",
+    "https://www.wikidata.org/wiki/Q156722"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Berl%C3%ADn_Star%C3%A9_muzeum_4.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "tower-bridge",
+  "qid": "Q83125",
+  "name": "Tower Bridge",
+  "kind": "Klappbrücke",
+  "tone": "gold",
+  "year": "1886–1894",
+  "styles": [
+   "19. Jahrhundert"
+  ],
+  "styleLabel": "Neugotik",
+  "addr": "London, England",
+  "teaser": "Brücke in London, England, Vereinigtes Königreich",
+  "story": [
+   "Tower Bridge is a Grade I listed combined bascule, suspension, and, until 1960, cantilever bridge in London, built between 1886 and 1894, designed by Horace Jones and engineered by John Wolfe Barry with the help of Henry Marc Brunel. It crosses the River Thames close to the Tower of London and is one of five London bridges owned and maintained by the City Bridge Foundation, a charitable trust founded in 1282."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1886–1894"
+   ],
+   [
+    "Architekt",
+    "Horace Jones",
+    "q-Q3140459"
+   ],
+   [
+    "Stil",
+    "Neugotik"
+   ],
+   [
+    "Ort",
+    "London, England"
+   ],
+   [
+    "Typ",
+    "Klappbrücke"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/London_-_London_Tower_Bridge_-_140806_171049.jpg/1280px-London_-_London_Tower_Bridge_-_140806_171049.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:London_-_London_Tower_Bridge_-_140806_171049.jpg",
+   "author": "Barcex",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 4828,
+   "height": 2716,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Tower Bridge",
+    "https://en.wikipedia.org/wiki/Tower_Bridge"
+   ],
+   [
+    "Wikidata: Q83125",
+    "https://www.wikidata.org/wiki/Q83125"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:London_-_London_Tower_Bridge_-_140806_171049.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "palais-garnier",
+  "qid": "Q187840",
+  "name": "Opéra Garnier",
+  "kind": "Opernhaus",
+  "tone": "stone",
+  "year": "1861–1875",
+  "styles": [
+   "19. Jahrhundert"
+  ],
+  "styleLabel": "Neobarock",
+  "addr": "Paris, Frankreich",
+  "teaser": "Opernhaus in Paris",
+  "story": [
+   "The Palais Garnier, also known as Opéra Garnier, is a historic 1,979-seat opera house at the Place de l'Opéra in the 9th arrondissement of Paris, France. It was built for the Paris Opera from 1861 to 1875 at the behest of Emperor Napoleon III. Initially referred to as le nouvel Opéra de Paris, it soon became known as the Palais Garnier, \"in acknowledgment of its extraordinary opulence\" and the architect Charles Garnier's plans and designs, which are representative of the Napoleon III style. It was the primary theatre of the Paris Opera and its associated Paris Opera Ballet until 1989, when a new opera house, the Opéra Bastille, opened at the Place de la Bastille. The company now uses the Palais Garnier mainly for ballet. The theatre has been a monument historique of France since 1923."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1861–1875"
+   ],
+   [
+    "Architekt",
+    "Charles Garnier",
+    "q-Q313556"
+   ],
+   [
+    "Stil",
+    "Neobarock"
+   ],
+   [
+    "Ort",
+    "Paris, Frankreich"
+   ],
+   [
+    "Typ",
+    "Opernhaus"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Paris_Palais_Garnier_2010-04-06_16.55.07.jpg/1280px-Paris_Palais_Garnier_2010-04-06_16.55.07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Paris_Palais_Garnier_2010-04-06_16.55.07.jpg",
+   "author": "Alexander Hoernigk",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "width": 4085,
+   "height": 2310,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Palais Garnier",
+    "https://en.wikipedia.org/wiki/Palais_Garnier"
+   ],
+   [
+    "Wikidata: Q187840",
+    "https://www.wikidata.org/wiki/Q187840"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Paris_Palais_Garnier_2010-04-06_16.55.07.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "sacre-coeur",
+  "qid": "Q28785",
+  "name": "Sacré-Cœur de Montmartre",
+  "kind": "Basilika",
+  "tone": "ink",
+  "year": "1875–1914",
+  "styles": [
+   "19. Jahrhundert"
+  ],
+  "styleLabel": "Romanisch-byzantinischer Historismus",
+  "addr": "Paris, Frankreich",
+  "teaser": "neobyzantinisches Kirchengebäude in Paris",
+  "story": [
+   "The Basilica of the Sacred Heart of Montmartre, commonly known as Sacré-Cœur Basilica or simply Sacré-Cœur, is a Catholic church and minor basilica in Paris dedicated to the Sacred Heart of Jesus."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1875–1914"
+   ],
+   [
+    "Architekt",
+    "Paul Abadie",
+    "q-Q367627"
+   ],
+   [
+    "Stil",
+    "Romanisch-byzantinischer Historismus"
+   ],
+   [
+    "Ort",
+    "Paris, Frankreich"
+   ],
+   [
+    "Typ",
+    "Basilika"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Le_sacre_coeur.jpg/1280px-Le_sacre_coeur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Le_sacre_coeur.jpg",
+   "author": "Tonchino",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 2304,
+   "height": 2598,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Sacré-Cœur, Paris",
+    "https://en.wikipedia.org/wiki/Sacr%C3%A9-C%C5%93ur%2C_Paris"
+   ],
+   [
+    "Wikidata: Q28785",
+    "https://www.wikidata.org/wiki/Q28785"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Le_sacre_coeur.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "casa-mila",
+  "qid": "Q207870",
+  "name": "Casa Milà",
+  "kind": "Wohnhaus",
+  "tone": "brick",
+  "year": "1906–1912",
+  "styles": [
+   "Moderne"
+  ],
+  "styleLabel": "Modernisme",
+  "addr": "Barcelona, Spanien",
+  "teaser": "von Gaudí errichtetes Haus in Barcelona",
+  "story": [
+   "Casa Milà, popularly known as La Pedrera in reference to its unconventional rough-hewn appearance, is a Modernista building in Barcelona, Catalonia, Spain. It was the last private residence designed by architect Antoni Gaudí and was built between 1906 and 1912."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1906–1912"
+   ],
+   [
+    "Architekt",
+    "Antoni Gaudí",
+    "q-Q25328"
+   ],
+   [
+    "Stil",
+    "Modernisme"
+   ],
+   [
+    "Ort",
+    "Barcelona, Spanien"
+   ],
+   [
+    "Typ",
+    "Wohnhaus"
+   ],
+   [
+    "Welterbe",
+    "UNESCO-Welterbe"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Casa_Mil%C3%A0%2C_general_view.jpg/1280px-Casa_Mil%C3%A0%2C_general_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Casa_Mil%C3%A0,_general_view.jpg",
+   "author": "Thomas Ledl",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 4299,
+   "height": 3348,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): La Pedrera, Barcelona",
+    "https://en.wikipedia.org/wiki/La_Pedrera%2C_Barcelona"
+   ],
+   [
+    "Wikidata: Q207870",
+    "https://www.wikidata.org/wiki/Q207870"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Casa_Mil%C3%A0,_general_view.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "villa-tugendhat",
+  "qid": "Q457453",
+  "name": "Villa Tugendhat",
+  "kind": "Villa",
+  "tone": "patina",
+  "year": "1928–1930",
+  "styles": [
+   "Moderne"
+  ],
+  "styleLabel": "Moderne",
+  "addr": "Brünn, Tschechien",
+  "teaser": "Museum und Villa in Brünn in Tschechien, Denkmalschutzobjekt",
+  "story": [
+   "Villa Tugendhat is an architecturally significant building in Brno, Czech Republic. It is one of the pioneering prototypes of modern architecture in Europe, and was designed by the German architects Ludwig Mies van der Rohe and Lilly Reich. It was built between 1928 and 1930 for Fritz Tugendhat and his wife Greta, of the wealthy and influential Jewish Czech Tugendhat family. Of reinforced concrete, the villa soon became an icon of modernism. Famous for its revolutionary use of space and industrial building materials, the building was added to the UNESCO World Heritage List in 2001."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1928–1930"
+   ],
+   [
+    "Architekt",
+    "Ludwig Mies van der Rohe",
+    "q-Q41508"
+   ],
+   [
+    "Architekt",
+    "Lilly Reich",
+    "q-Q64648"
+   ],
+   [
+    "Stil",
+    "Moderne"
+   ],
+   [
+    "Ort",
+    "Brünn, Tschechien"
+   ],
+   [
+    "Typ",
+    "Villa"
+   ],
+   [
+    "Welterbe",
+    "UNESCO-Welterbe"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Villa_Tugendhat%2C_Brno.jpg/1280px-Villa_Tugendhat%2C_Brno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Villa_Tugendhat,_Brno.jpg",
+   "author": "Thomas Ledl",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "width": 4700,
+   "height": 3133,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Villa Tugendhat",
+    "https://en.wikipedia.org/wiki/Villa_Tugendhat"
+   ],
+   [
+    "Wikidata: Q457453",
+    "https://www.wikidata.org/wiki/Q457453"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Villa_Tugendhat,_Brno.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "barcelona-pavillon",
+  "qid": "Q807915",
+  "name": "Barcelona-Pavillon",
+  "kind": "Ausstellungspavillon",
+  "tone": "gold",
+  "year": "1928",
+  "styles": [
+   "Moderne"
+  ],
+  "styleLabel": "Moderne",
+  "addr": "Barcelona, Spanien",
+  "teaser": "Pavillon des deutschen Architekten Ludwig Mies van der Rohe in Barcelona",
+  "story": [
+   "The Barcelona Pavilion is a structure designed by Ludwig Mies van der Rohe and Lilly Reich. It was originally built as the German Pavilion for the 1929 International Exposition in Barcelona, Catalonia, Spain. This building was used for the official opening of the German section of the exhibition. It is an important building in the history of modern architecture, known for its simple form and its use of expensive materials, such as marble, red onyx, and travertine. The original structure was demolished in 1930, and it was reconstructed in 1986. Furnishings specifically designed for the building, including the Barcelona chair, are still in production, and the structure has inspired many important modernist buildings."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1928"
+   ],
+   [
+    "Architekt",
+    "Ludwig Mies van der Rohe",
+    "q-Q41508"
+   ],
+   [
+    "Stil",
+    "Moderne"
+   ],
+   [
+    "Ort",
+    "Barcelona, Spanien"
+   ],
+   [
+    "Typ",
+    "Ausstellungspavillon"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/The_Barcelona_Pavilion%2C_Barcelona%2C_2010.jpg/1280px-The_Barcelona_Pavilion%2C_Barcelona%2C_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Barcelona_Pavilion,_Barcelona,_2010.jpg",
+   "author": "Ashley Pomeroy at English Wikipedia",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "width": 5466,
+   "height": 3658,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Barcelona Pavilion",
+    "https://en.wikipedia.org/wiki/Barcelona_Pavilion"
+   ],
+   [
+    "Wikidata: Q807915",
+    "https://www.wikidata.org/wiki/Q807915"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:The_Barcelona_Pavilion,_Barcelona,_2010.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "unite-d-habitation",
+  "qid": "Q1412364",
+  "name": "Unité d’Habitation",
+  "kind": "Wohnhochhaus",
+  "tone": "stone",
+  "year": "1952",
+  "styles": [
+   "Moderne"
+  ],
+  "styleLabel": "Brutalismus",
+  "addr": "Marseille, Frankreich",
+  "teaser": "Wohngebäudetyp, entwickelt von dem Architekten Le Corbusier",
+  "story": [
+   "The Unité d'habitation is a modernist residential housing typology developed by Le Corbusier, with the collaboration of painter-architect Nadir Afonso. It formed the basis of several housing developments throughout Europe designed by Le Corbusier and sharing the same name and reached prominence in the 1950s and 60s."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1952"
+   ],
+   [
+    "Architekt",
+    "Le Corbusier",
+    "q-Q4724"
+   ],
+   [
+    "Stil",
+    "Brutalismus"
+   ],
+   [
+    "Ort",
+    "Marseille, Frankreich"
+   ],
+   [
+    "Typ",
+    "Wohnhochhaus"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/France%2C_Bouches-du-Rh%C3%B4ne_%2813%29%2C_Marseille%2C_8%C3%A8me_arr._jardin_de_la_Magalone.jpg/1280px-France%2C_Bouches-du-Rh%C3%B4ne_%2813%29%2C_Marseille%2C_8%C3%A8me_arr._jardin_de_la_Magalone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:France,_Bouches-du-Rh%C3%B4ne_(13),_Marseille,_8%C3%A8me_arr._jardin_de_la_Magalone.jpg",
+   "author": "vincent desjardins",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "width": 4368,
+   "height": 2912,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Unité d'habitation",
+    "https://en.wikipedia.org/wiki/Unit%C3%A9_d'habitation"
+   ],
+   [
+    "Wikidata: Q1412364",
+    "https://www.wikidata.org/wiki/Q1412364"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:France,_Bouches-du-Rh%C3%B4ne_(13),_Marseille,_8%C3%A8me_arr._jardin_de_la_Magalone.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "salk-institute",
+  "qid": "Q1351061",
+  "name": "Salk Institute for Biological Studies",
+  "kind": "Forschungsinstitut",
+  "tone": "ink",
+  "year": "1960–1965",
+  "styles": [
+   "Moderne"
+  ],
+  "styleLabel": "Moderne",
+  "addr": "La Jolla, USA",
+  "teaser": "Forschungseinrichtung für Biowissenschaften in San Diego, USA",
+  "story": [
+   "The Salk Institute for Biological Studies is a scientific research institute in the La Jolla community of San Diego, California. The independent, non-profit institute was founded in 1960 by Jonas Salk, the developer of the polio vaccine; among the founding consultants were Jacob Bronowski and Francis Crick. Construction of the research facilities began in spring of 1962. The Salk Institute consistently ranks among the top institutions in the US in terms of research output and quality in the life sciences."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1960–1965"
+   ],
+   [
+    "Architekt",
+    "Louis Kahn"
+   ],
+   [
+    "Stil",
+    "Moderne"
+   ],
+   [
+    "Ort",
+    "La Jolla, USA"
+   ],
+   [
+    "Typ",
+    "Forschungsinstitut"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Salk_Institute_%284%29.jpg/1280px-Salk_Institute_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Salk_Institute_(4).jpg",
+   "author": "Jason Taellious from Olympia, USA",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "width": 2304,
+   "height": 3072,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Salk Institute for Biological Studies",
+    "https://en.wikipedia.org/wiki/Salk_Institute_for_Biological_Studies"
+   ],
+   [
+    "Wikidata: Q1351061",
+    "https://www.wikidata.org/wiki/Q1351061"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Salk_Institute_(4).jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "louvre-pyramide",
+  "qid": "Q13397",
+  "name": "Glaspyramide im Innenhof des Louvre",
+  "kind": "Eingangspyramide",
+  "tone": "brick",
+  "year": "1989",
+  "styles": [
+   "Moderne"
+  ],
+  "styleLabel": "Moderne",
+  "addr": "Paris, Frankreich",
+  "teaser": "zentraler Eingang zum Musée du Louvre, Paris",
+  "story": [
+   "The Louvre Pyramid is a large glass-and-metal entrance way and skylight designed by the Chinese-American architect I. M. Pei. The pyramid is in the main courtyard of the Louvre Palace in Paris, surrounded by three smaller pyramids of the same style which also serve as lightwells. A companion Inverted Pyramid also provides light to underground passageways of the Louvre. The large pyramid serves as the main entrance way to the Louvre Museum, allowing light to the below ground visitors hall, while also allowing sight lines of the palace to visitors in the hall, and through access galleries to the different wings of the palace. On three sides are low modernist triangular reflecting pools with fountains. Completed in 1989 as part of the broader Grand Louvre project, it has become a landmark of Paris and a symbol of the museum."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1989"
+   ],
+   [
+    "Architekt",
+    "Ieoh Ming Pei",
+    "q-Q46868"
+   ],
+   [
+    "Stil",
+    "Moderne"
+   ],
+   [
+    "Ort",
+    "Paris, Frankreich"
+   ],
+   [
+    "Typ",
+    "Eingangspyramide"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Louvre_Museum_Wikimedia_Commons.jpg/1280px-Louvre_Museum_Wikimedia_Commons.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Louvre_Museum_Wikimedia_Commons.jpg",
+   "author": "Benh LIEU SONG (Flickr)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 6740,
+   "height": 2832,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Louvre Pyramid",
+    "https://en.wikipedia.org/wiki/Louvre_Pyramid"
+   ],
+   [
+    "Wikidata: Q13397",
+    "https://www.wikidata.org/wiki/Q13397"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Louvre_Museum_Wikimedia_Commons.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "petronas-towers",
+  "qid": "Q83063",
+  "name": "Petronas Towers",
+  "kind": "Zwillingshochhaus",
+  "tone": "patina",
+  "year": "1993–1996",
+  "styles": [
+   "Gegenwart"
+  ],
+  "styleLabel": "Postmoderne",
+  "addr": "Kuala Lumpur, Malaysia",
+  "teaser": "Wolkenkratzerpaar in Kuala Lumpur, Malaysia",
+  "story": [
+   "The Petronas Towers, also known as the Petronas Twin Towers and colloquially the KLCC Twin Towers, are an interlinked pair of 88-storey supertall skyscrapers in Kuala Lumpur, Malaysia, standing at 451.9 m (1,483 ft). From 1998 to 2004, they were the tallest buildings in the world until they were surpassed by the Taipei 101 skyscraper in Taiwan. The Petronas Towers remain the world's tallest twin skyscrapers, surpassing the original World Trade Center towers in New York City, and were the tallest buildings in Malaysia until 2019, when they were surpassed by The Exchange 106. The Petronas Towers are a major landmark of Kuala Lumpur, along with the nearby Kuala Lumpur Tower and Merdeka 118, and are visible in many places across the city."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "1993–1996"
+   ],
+   [
+    "Architekt",
+    "César Pelli",
+    "q-Q309483"
+   ],
+   [
+    "Architekt",
+    "Adamson Associates",
+    "q-Q29561372"
+   ],
+   [
+    "Stil",
+    "Postmoderne"
+   ],
+   [
+    "Ort",
+    "Kuala Lumpur, Malaysia"
+   ],
+   [
+    "Typ",
+    "Zwillingshochhaus"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Kuala_Lumpur_-_panoramio_%2818%29.jpg/1280px-Kuala_Lumpur_-_panoramio_%2818%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_-_panoramio_(18).jpg",
+   "author": "AwOiSoAk KaOsIoWa",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 2432,
+   "height": 3648,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Petronas Towers",
+    "https://en.wikipedia.org/wiki/Petronas_Towers"
+   ],
+   [
+    "Wikidata: Q83063",
+    "https://www.wikidata.org/wiki/Q83063"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_-_panoramio_(18).jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "gherkin",
+  "qid": "Q191161",
+  "name": "30 St Mary Axe",
+  "kind": "Hochhaus",
+  "tone": "gold",
+  "year": "2001–2004",
+  "styles": [
+   "Gegenwart"
+  ],
+  "styleLabel": "High-Tech-Architektur",
+  "addr": "London, England",
+  "teaser": "Hochhaus in London",
+  "story": [
+   "30 St Mary Axe, previously known as the Swiss Re Building, is a commercial skyscraper in London's primary financial district, the City of London. It is nicknamed The Gherkin after the vegetable of the same name due to its shape. It was completed in December 2003 and opened in April 2004. With 41 floors, it is 180 metres (591 ft) tall and stands on the sites of the former Baltic Exchange and Chamber of Shipping, which were extensively damaged in 1992 in the Baltic Exchange bombing by a device placed by the Provisional IRA in St Mary Axe, a narrow street leading north from Leadenhall Street."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "2001–2004"
+   ],
+   [
+    "Architekt",
+    "Norman Foster",
+    "q-Q104898"
+   ],
+   [
+    "Architekt",
+    "Ken Shuttleworth",
+    "q-Q6388488"
+   ],
+   [
+    "Stil",
+    "High-Tech-Architektur"
+   ],
+   [
+    "Ort",
+    "London, England"
+   ],
+   [
+    "Typ",
+    "Hochhaus"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/30_St_Mary_Axe_from_Leadenhall_Street.jpg/1280px-30_St_Mary_Axe_from_Leadenhall_Street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:30_St_Mary_Axe_from_Leadenhall_Street.jpg",
+   "author": "Aurelien Guichard from London, United Kingdom",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "width": 2631,
+   "height": 3607,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): The Gherkin",
+    "https://en.wikipedia.org/wiki/The_Gherkin"
+   ],
+   [
+    "Wikidata: Q191161",
+    "https://www.wikidata.org/wiki/Q191161"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:30_St_Mary_Axe_from_Leadenhall_Street.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "walt-disney-concert-hall",
+  "qid": "Q474326",
+  "name": "Walt Disney Concert Hall",
+  "kind": "Konzerthaus",
+  "tone": "stone",
+  "year": "2003",
+  "styles": [
+   "Gegenwart"
+  ],
+  "styleLabel": "Dekonstruktivismus",
+  "addr": "Los Angeles, USA",
+  "teaser": "Konzerthaus in Los Angeles",
+  "story": [
+   "The Walt Disney Concert Hall in downtown Los Angeles, California, is the fourth hall of the Los Angeles Music Center and was designed by Frank Gehry. It was opened on October 23, 2003. Bounded by Hope Street, Grand Avenue, and 1st and 2nd streets, it seats 2,265 people and serves, among other purposes, as the home of the Los Angeles Philharmonic orchestra and the Los Angeles Master Chorale. The hall is a compromise between a vineyard-style seating configuration, like the Berliner Philharmonie by Hans Scharoun, and a classical shoebox design like the Vienna Musikverein or the Boston Symphony Hall."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "2003"
+   ],
+   [
+    "Architekt",
+    "Frank Gehry",
+    "q-Q180374"
+   ],
+   [
+    "Stil",
+    "Dekonstruktivismus"
+   ],
+   [
+    "Ort",
+    "Los Angeles, USA"
+   ],
+   [
+    "Typ",
+    "Konzerthaus"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Image-Disney_Concert_Hall_by_Carol_Highsmith_edit.jpg/1280px-Image-Disney_Concert_Hall_by_Carol_Highsmith_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Image-Disney_Concert_Hall_by_Carol_Highsmith_edit.jpg",
+   "author": "Carol M. Highsmith",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "width": 4500,
+   "height": 3516,
+   "attributionRequired": false
+  },
+  "src": [
+   [
+    "Wikipedia (en): Walt Disney Concert Hall",
+    "https://en.wikipedia.org/wiki/Walt_Disney_Concert_Hall"
+   ],
+   [
+    "Wikidata: Q474326",
+    "https://www.wikidata.org/wiki/Q474326"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Image-Disney_Concert_Hall_by_Carol_Highsmith_edit.jpg"
+   ]
+  ],
+  "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
+ },
+ {
+  "id": "heydar-aliyev-zentrum",
+  "qid": "Q43928",
+  "name": "Heydər Əliyev Merkezi",
+  "kind": "Kulturzentrum",
+  "tone": "ink",
+  "year": "2012",
+  "styles": [
+   "Gegenwart"
+  ],
+  "styleLabel": "Neofuturismus",
+  "addr": "Baku, Aserbaidschan",
+  "teaser": "Kulturzentrum in Baku, Aserbaidschan",
+  "story": [
+   "The Heydar Aliyev Center is a 57,500 m2 (619,000 sq ft) building complex in Baku, Azerbaijan, designed by Zaha Hadid and noted for its distinctive architecture and flowing, curved style that eschews sharp angles. The main contractor, Dia Holdings, is owned by actors that are linked to Azerbaijan's ruling Aliyev family's network of offshore companies."
+  ],
+  "storyLang": "en",
+  "facts": [
+   [
+    "Baujahr",
+    "2012"
+   ],
+   [
+    "Architekt",
+    "Zaha Hadid",
+    "q-Q47780"
+   ],
+   [
+    "Stil",
+    "Neofuturismus"
+   ],
+   [
+    "Ort",
+    "Baku, Aserbaidschan"
+   ],
+   [
+    "Typ",
+    "Kulturzentrum"
+   ]
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Baku_15_06_14_216000.jpeg/1280px-Baku_15_06_14_216000.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Baku_15_06_14_216000.jpeg",
+   "author": "Robot8A",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 4032,
+   "height": 3024,
+   "attributionRequired": true
+  },
+  "src": [
+   [
+    "Wikipedia (en): Heydar Aliyev Center",
+    "https://en.wikipedia.org/wiki/Heydar_Aliyev_Center"
+   ],
+   [
+    "Wikidata: Q43928",
+    "https://www.wikidata.org/wiki/Q43928"
+   ],
+   [
+    "Foto auf Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/File:Baku_15_06_14_216000.jpeg"
    ]
   ],
   "textLicense": "Text: Wikipedia, CC BY-SA 4.0"
