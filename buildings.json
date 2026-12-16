@@ -5,6 +5,9 @@
   "name": "Parthenon",
   "kind": "Griechischer Tempel",
   "tone": "brick",
+  "lat": 37.9715,
+  "lon": 23.7266,
+  "yn": -447,
   "year": "447–432 v. Chr.",
   "styles": [
    "Antike"
@@ -85,6 +88,9 @@
   "name": "Pantheon",
   "kind": "römischer Tempel",
   "tone": "patina",
+  "lat": 41.8986,
+  "lon": 12.4769,
+  "yn": 126,
   "year": "um 126–128",
   "styles": [
    "Antike"
@@ -151,6 +157,9 @@
   "name": "Hagia Sophia",
   "kind": "Moschee",
   "tone": "gold",
+  "lat": 41.0083,
+  "lon": 28.98,
+  "yn": 532,
   "year": "532–537",
   "styles": [
    "Mittelalter"
@@ -236,6 +245,9 @@
   "name": "Alhambra",
   "kind": "Palast- und Festungsanlage",
   "tone": "stone",
+  "lat": 37.1763,
+  "lon": -3.5882,
+  "yn": 1239,
   "year": "1239",
   "styles": [
    "Mittelalter"
@@ -301,6 +313,9 @@
   "name": "Taj Mahal",
   "kind": "Mausoleum",
   "tone": "ink",
+  "lat": 27.175,
+  "lon": 78.0419,
+  "yn": 1631,
   "year": "1631",
   "styles": [
    "Frühe Neuzeit"
@@ -371,6 +386,9 @@
   "name": "Angkor Wat",
   "kind": "buddhistischer Tempel",
   "tone": "brick",
+  "lat": 13.4125,
+  "lon": 103.8667,
+  "yn": 1200,
   "year": "1200",
   "styles": [
    "Mittelalter"
@@ -436,6 +454,9 @@
   "name": "Kathedrale von Chartres",
   "kind": "katholische Kathedrale",
   "tone": "patina",
+  "lat": 48.4478,
+  "lon": 1.4878,
+  "yn": 1194,
   "year": "1194–1220",
   "styles": [
    "Mittelalter"
@@ -501,6 +522,9 @@
   "name": "Notre-Dame de Paris",
   "kind": "katholische Kathedrale",
   "tone": "gold",
+  "lat": 48.853,
+  "lon": 2.3498,
+  "yn": 1163,
   "year": "1163",
   "styles": [
    "Mittelalter"
@@ -577,6 +601,9 @@
   "name": "Kölner Dom",
   "kind": "katholische Kathedrale",
   "tone": "stone",
+  "lat": 50.9414,
+  "lon": 6.9583,
+  "yn": 1248,
   "year": "1248–1880",
   "styles": [
    "Mittelalter"
@@ -642,6 +669,9 @@
   "name": "Kathedrale von Florenz",
   "kind": "Kathedrale",
   "tone": "ink",
+  "lat": 43.7731,
+  "lon": 11.2569,
+  "yn": 1296,
   "year": "1296",
   "styles": [
    "Mittelalter"
@@ -718,6 +748,9 @@
   "name": "Petersdom",
   "kind": "Basilika",
   "tone": "brick",
+  "lat": 41.9022,
+  "lon": 12.4534,
+  "yn": 1506,
   "year": "1506–1626",
   "styles": [
    "Frühe Neuzeit"
@@ -794,6 +827,9 @@
   "name": "Schloss Versailles",
   "kind": "Schloss",
   "tone": "patina",
+  "lat": 48.8047,
+  "lon": 2.1203,
+  "yn": 1661,
   "year": "1661",
   "styles": [
    "Frühe Neuzeit"
@@ -874,6 +910,9 @@
   "name": "Eiffelturm",
   "kind": "Aussichtsturm",
   "tone": "gold",
+  "lat": 48.8583,
+  "lon": 2.2945,
+  "yn": 1887,
   "year": "1887–1889",
   "styles": [
    "19. Jahrhundert"
@@ -940,6 +979,9 @@
   "name": "Schloss Neuschwanstein",
   "kind": "Palast",
   "tone": "stone",
+  "lat": 47.5575,
+  "lon": 10.7494,
+  "yn": 1869,
   "year": "1869–1892",
   "styles": [
    "19. Jahrhundert"
@@ -1020,6 +1062,9 @@
   "name": "Sagrada Família",
   "kind": "Basilika",
   "tone": "ink",
+  "lat": 41.4037,
+  "lon": 2.1743,
+  "yn": 1882,
   "year": "1882",
   "styles": [
    "19. Jahrhundert"
@@ -1086,6 +1131,9 @@
   "name": "Bauhausgebäude Dessau",
   "kind": "Gebäudekomplex",
   "tone": "brick",
+  "lat": 51.8392,
+  "lon": 12.2267,
+  "yn": 1925,
   "year": "1925–1926",
   "styles": [
    "Moderne"
@@ -1156,6 +1204,9 @@
   "name": "Villa Savoye",
   "kind": "Villa",
   "tone": "patina",
+  "lat": 48.9244,
+  "lon": 2.0283,
+  "yn": 1928,
   "year": "1928–1931",
   "styles": [
    "Moderne"
@@ -1213,6 +1264,9 @@
   "name": "Fallingwater",
   "kind": "Einfamilienwohnhaus",
   "tone": "gold",
+  "lat": 39.9064,
+  "lon": -79.4681,
+  "yn": 1936,
   "year": "1936–1939",
   "styles": [
    "Moderne"
@@ -1283,6 +1337,9 @@
   "name": "Farnsworth House",
   "kind": "Einfamilienwohnhaus",
   "tone": "stone",
+  "lat": 41.635,
+  "lon": -88.5357,
+  "yn": 1951,
   "year": "1951",
   "styles": [
    "Moderne"
@@ -1349,6 +1406,9 @@
   "name": "Seagram Building",
   "kind": "Wolkenkratzer",
   "tone": "ink",
+  "lat": 40.7584,
+  "lon": -73.9721,
+  "yn": 1958,
   "year": "1958",
   "styles": [
    "Moderne"
@@ -1420,6 +1480,9 @@
   "name": "Sydney Opera House",
   "kind": "Opernhaus",
   "tone": "brick",
+  "lat": -33.8571,
+  "lon": 151.2149,
+  "yn": 1973,
   "year": "1973",
   "styles": [
    "Moderne"
@@ -1495,6 +1558,9 @@
   "name": "Guggenheim-Museum Bilbao",
   "kind": "Museumsgebäude",
   "tone": "patina",
+  "lat": 43.2688,
+  "lon": -2.9341,
+  "yn": 1997,
   "year": "1997",
   "styles": [
    "Gegenwart"
@@ -1561,6 +1627,9 @@
   "name": "Elbphilharmonie",
   "kind": "Konzerthaus",
   "tone": "gold",
+  "lat": 53.5414,
+  "lon": 9.9842,
+  "yn": 2007,
   "year": "2007–2016",
   "styles": [
    "Gegenwart"
@@ -1627,6 +1696,9 @@
   "name": "Burj Khalifa",
   "kind": "Wolkenkratzer",
   "tone": "stone",
+  "lat": 25.1972,
+  "lon": 55.2742,
+  "yn": 2004,
   "year": "2004–2010",
   "styles": [
    "Gegenwart"
@@ -1703,6 +1775,9 @@
   "name": "Kolosseum",
   "kind": "Amphitheater",
   "tone": "ink",
+  "lat": 41.8903,
+  "lon": 12.4922,
+  "yn": 72,
   "year": "72–80 n. Chr.",
   "styles": [
    "Antike"
@@ -1764,6 +1839,9 @@
   "name": "Basilius-Kathedrale",
   "kind": "Kathedrale",
   "tone": "brick",
+  "lat": 55.7525,
+  "lon": 37.6231,
+  "yn": 1555,
   "year": "1555–1561",
   "styles": [
    "Frühe Neuzeit"
@@ -1830,6 +1908,9 @@
   "name": "Schiefer Turm von Pisa",
   "kind": "Glockenturm",
   "tone": "patina",
+  "lat": 43.723,
+  "lon": 10.3966,
+  "yn": 1173,
   "year": "1173–1372",
   "styles": [
    "Mittelalter"
@@ -1891,6 +1972,9 @@
   "name": "Markusdom",
   "kind": "Basilika",
   "tone": "gold",
+  "lat": 45.4344,
+  "lon": 12.3397,
+  "yn": 1063,
   "year": "ab 1063",
   "styles": [
    "Mittelalter"
@@ -1952,6 +2036,9 @@
   "name": "Westminster Abbey",
   "kind": "Abteikirche",
   "tone": "stone",
+  "lat": 51.4994,
+  "lon": -0.1274,
+  "yn": 1245,
   "year": "ab 1245",
   "styles": [
    "Mittelalter"
@@ -2013,6 +2100,9 @@
   "name": "Palace of Westminster",
   "kind": "Parlamentsgebäude",
   "tone": "ink",
+  "lat": 51.4994,
+  "lon": -0.1242,
+  "yn": 1840,
   "year": "1840–1870",
   "styles": [
    "19. Jahrhundert"
@@ -2084,6 +2174,9 @@
   "name": "Brandenburger Tor",
   "kind": "Stadttor",
   "tone": "brick",
+  "lat": 52.5163,
+  "lon": 13.3777,
+  "yn": 1788,
   "year": "1788–1791",
   "styles": [
    "Frühe Neuzeit"
@@ -2155,6 +2248,9 @@
   "name": "Schloss Sanssouci",
   "kind": "Schloss",
   "tone": "patina",
+  "lat": 52.4033,
+  "lon": 13.0386,
+  "yn": 1745,
   "year": "1745–1747",
   "styles": [
    "Frühe Neuzeit"
@@ -2221,6 +2317,9 @@
   "name": "Reichstagsgebäude",
   "kind": "Parlamentsgebäude",
   "tone": "gold",
+  "lat": 52.5186,
+  "lon": 13.3761,
+  "yn": 1884,
   "year": "1884–1894",
   "styles": [
    "19. Jahrhundert"
@@ -2297,6 +2396,9 @@
   "name": "Pont du Gard",
   "kind": "Aquädukt",
   "tone": "stone",
+  "lat": 43.9473,
+  "lon": 4.5355,
+  "yn": 50,
   "year": "um 50 n. Chr.",
   "styles": [
    "Antike"
@@ -2362,6 +2464,9 @@
   "name": "Verbotene Stadt",
   "kind": "Kaiserpalast",
   "tone": "ink",
+  "lat": 39.9158,
+  "lon": 116.3908,
+  "yn": 1406,
   "year": "1406–1420",
   "styles": [
    "Frühe Neuzeit"
@@ -2432,6 +2537,9 @@
   "name": "Burg Himeji",
   "kind": "Burg",
   "tone": "brick",
+  "lat": 34.8394,
+  "lon": 134.6936,
+  "yn": 1601,
   "year": "1601–1609",
   "styles": [
    "Frühe Neuzeit"
@@ -2497,6 +2605,9 @@
   "name": "Al-Khazneh (Petra)",
   "kind": "Felsengrab",
   "tone": "patina",
+  "lat": 30.3221,
+  "lon": 35.4515,
+  "yn": 50,
   "year": "1. Jh. n. Chr.",
   "styles": [
    "Antike"
@@ -2558,6 +2669,9 @@
   "name": "El Castillo (Chichén Itzá)",
   "kind": "Stufenpyramide",
   "tone": "gold",
+  "lat": 20.6829,
+  "lon": -88.5686,
+  "yn": 850,
   "year": "9.–12. Jh.",
   "styles": [
    "Mittelalter"
@@ -2619,6 +2733,9 @@
   "name": "Machu Picchu",
   "kind": "Inka-Stadt",
   "tone": "stone",
+  "lat": -13.1633,
+  "lon": -72.5456,
+  "yn": 1450,
   "year": "um 1450",
   "styles": [
    "Frühe Neuzeit"
@@ -2680,6 +2797,9 @@
   "name": "Empire State Building",
   "kind": "Wolkenkratzer",
   "tone": "ink",
+  "lat": 40.7483,
+  "lon": -73.9856,
+  "yn": 1930,
   "year": "1930–1931",
   "styles": [
    "Moderne"
@@ -2746,6 +2866,9 @@
   "name": "Chrysler Building",
   "kind": "Wolkenkratzer",
   "tone": "brick",
+  "lat": 40.7514,
+  "lon": -73.9757,
+  "yn": 1928,
   "year": "1928–1930",
   "styles": [
    "Moderne"
@@ -2812,6 +2935,9 @@
   "name": "Centre Pompidou",
   "kind": "Kulturzentrum",
   "tone": "patina",
+  "lat": 48.8606,
+  "lon": 2.3522,
+  "yn": 1971,
   "year": "1971–1977",
   "styles": [
    "Moderne"
@@ -2883,6 +3009,9 @@
   "name": "Villa Rotonda",
   "kind": "Villa",
   "tone": "gold",
+  "lat": 45.5315,
+  "lon": 11.5603,
+  "yn": 1566,
   "year": "ab 1566",
   "styles": [
    "Renaissance"
@@ -2958,6 +3087,9 @@
   "name": "Berliner Philharmonie",
   "kind": "Konzerthaus",
   "tone": "stone",
+  "lat": 52.51,
+  "lon": 13.37,
+  "yn": 1960,
   "year": "1960–1963",
   "styles": [
    "Moderne"
@@ -3024,6 +3156,9 @@
   "name": "Veitsdom",
   "kind": "Kathedrale",
   "tone": "ink",
+  "lat": 50.0908,
+  "lon": 14.4006,
+  "yn": 1344,
   "year": "1344–1929",
   "styles": [
    "Mittelalter"
@@ -3100,6 +3235,9 @@
   "name": "Karlsbrücke",
   "kind": "Steinbrücke",
   "tone": "brick",
+  "lat": 50.0864,
+  "lon": 14.4119,
+  "yn": 1357,
   "year": "1357–1402",
   "styles": [
    "Mittelalter"
@@ -3166,6 +3304,9 @@
   "name": "Prager Astronomische Uhr",
   "kind": "Astronomische Uhr",
   "tone": "patina",
+  "lat": 50.087,
+  "lon": 14.4207,
+  "yn": 1410,
   "year": "ab 1410",
   "styles": [
    "Mittelalter"
@@ -3227,6 +3368,9 @@
   "name": "Teynkirche",
   "kind": "Pfarrkirche",
   "tone": "gold",
+  "lat": 50.0877,
+  "lon": 14.4227,
+  "yn": 1350,
   "year": "14. Jh.–1511",
   "styles": [
    "Mittelalter"
@@ -3288,6 +3432,9 @@
   "name": "Tanzendes Haus",
   "kind": "Bürogebäude",
   "tone": "stone",
+  "lat": 50.0756,
+  "lon": 14.4142,
+  "yn": 1992,
   "year": "1992–1996",
   "styles": [
    "Gegenwart"
@@ -3359,6 +3506,9 @@
   "name": "Villa Müller",
   "kind": "Villa",
   "tone": "ink",
+  "lat": 50.0926,
+  "lon": 14.3784,
+  "yn": 1930,
   "year": "1930",
   "styles": [
    "Moderne"
@@ -3430,6 +3580,9 @@
   "name": "Nationaltheater Prag",
   "kind": "Theater",
   "tone": "brick",
+  "lat": 50.0811,
+  "lon": 14.4136,
+  "yn": 1868,
   "year": "1868–1883",
   "styles": [
    "19. Jahrhundert"
@@ -3499,6 +3652,9 @@
   "name": "Repräsentationshaus Prag",
   "kind": "Gesellschaftshaus",
   "tone": "patina",
+  "lat": 50.0876,
+  "lon": 14.4282,
+  "yn": 1905,
   "year": "1905–1912",
   "styles": [
    "Moderne"
@@ -3570,6 +3726,9 @@
   "name": "Stephansdom",
   "kind": "Kathedrale",
   "tone": "gold",
+  "lat": 48.2084,
+  "lon": 16.3733,
+  "yn": 1137,
   "year": "ab 1137",
   "styles": [
    "Mittelalter"
@@ -3631,6 +3790,9 @@
   "name": "Schloss Schönbrunn",
   "kind": "Schloss",
   "tone": "stone",
+  "lat": 48.1848,
+  "lon": 16.3123,
+  "yn": 1638,
   "year": "ab 1638",
   "styles": [
    "Frühe Neuzeit"
@@ -3702,6 +3864,9 @@
   "name": "Hundertwasserhaus",
   "kind": "Wohnhaus",
   "tone": "ink",
+  "lat": 48.2075,
+  "lon": 16.3939,
+  "yn": 1983,
   "year": "1983–1985",
   "styles": [
    "Moderne"
@@ -3778,6 +3943,9 @@
   "name": "Ungarisches Parlament",
   "kind": "Parlamentsgebäude",
   "tone": "brick",
+  "lat": 47.5069,
+  "lon": 19.0456,
+  "yn": 1885,
   "year": "1885–1904",
   "styles": [
    "19. Jahrhundert"
@@ -3844,6 +4012,9 @@
   "name": "Frauenkirche Dresden",
   "kind": "Kirche",
   "tone": "patina",
+  "lat": 51.0519,
+  "lon": 13.7417,
+  "yn": 1726,
   "year": "1726–1743",
   "styles": [
    "Frühe Neuzeit"
@@ -3910,6 +4081,9 @@
   "name": "Krakauer Tuchhallen",
   "kind": "Handelshalle",
   "tone": "gold",
+  "lat": 50.0617,
+  "lon": 19.9374,
+  "yn": 1358,
   "year": "um 1358",
   "styles": [
    "Mittelalter"
@@ -3971,6 +4145,9 @@
   "name": "Le Mont-Saint-Michel",
   "kind": "Klosterberg",
   "tone": "stone",
+  "lat": 48.6358,
+  "lon": -1.5103,
+  "yn": 750,
   "year": "ab dem 8. Jh.",
   "styles": [
    "Mittelalter"
@@ -4032,6 +4209,9 @@
   "name": "Sainte-Chapelle",
   "kind": "Palastkapelle",
   "tone": "ink",
+  "lat": 48.8554,
+  "lon": 2.345,
+  "yn": 1248,
   "year": "1248 geweiht",
   "styles": [
    "Mittelalter"
@@ -4093,6 +4273,9 @@
   "name": "Casa Batlló",
   "kind": "Wohnhaus",
   "tone": "brick",
+  "lat": 41.3916,
+  "lon": 2.1649,
+  "yn": 1904,
   "year": "1904–1906",
   "styles": [
    "Moderne"
@@ -4163,6 +4346,9 @@
   "name": "Aachener Dom",
   "kind": "Dom",
   "tone": "patina",
+  "lat": 50.7748,
+  "lon": 6.0839,
+  "yn": 796,
   "year": "ab 796",
   "styles": [
    "Mittelalter"
@@ -4232,6 +4418,9 @@
   "name": "Speyerer Dom",
   "kind": "Dom",
   "tone": "gold",
+  "lat": 49.3172,
+  "lon": 8.4425,
+  "yn": 1030,
   "year": "1030–1106",
   "styles": [
    "Mittelalter"
@@ -4297,6 +4486,9 @@
   "name": "Heidelberger Schloss",
   "kind": "Schlossruine",
   "tone": "stone",
+  "lat": 49.4106,
+  "lon": 8.7158,
+  "yn": 1214,
   "year": "ab 1214",
   "styles": [
    "Frühe Neuzeit"
@@ -4358,6 +4550,9 @@
   "name": "Wartburg",
   "kind": "Burg",
   "tone": "ink",
+  "lat": 50.9661,
+  "lon": 10.3064,
+  "yn": 1067,
   "year": "ab 1067",
   "styles": [
    "Mittelalter"
@@ -4423,6 +4618,9 @@
   "name": "Notre-Dame-du-Haut (Ronchamp)",
   "kind": "Wallfahrtskapelle",
   "tone": "brick",
+  "lat": 47.7045,
+  "lon": 6.6206,
+  "yn": 1953,
   "year": "1953–1955",
   "styles": [
    "Moderne"
@@ -4493,6 +4691,9 @@
   "name": "Kathedrale von Santiago de Compostela",
   "kind": "Kathedrale",
   "tone": "patina",
+  "lat": 42.8806,
+  "lon": -8.5444,
+  "yn": 1075,
   "year": "ab 1075",
   "styles": [
    "Mittelalter"
@@ -4558,6 +4759,9 @@
   "name": "Solomon R. Guggenheim Museum",
   "kind": "Museum",
   "tone": "gold",
+  "lat": 40.7831,
+  "lon": -73.9589,
+  "yn": 1956,
   "year": "1956–1959",
   "styles": [
    "Moderne"
@@ -4628,6 +4832,9 @@
   "name": "Cheops-Pyramide",
   "kind": "Pyramide",
   "tone": "stone",
+  "lat": 29.9792,
+  "lon": 31.1342,
+  "yn": -2600,
   "year": "um 2600 v. Chr.",
   "styles": [
    "Antike"
@@ -4689,6 +4896,9 @@
   "name": "Stonehenge",
   "kind": "Steinkreis",
   "tone": "ink",
+  "lat": 51.1789,
+  "lon": -1.8261,
+  "yn": -3100,
   "year": "3100–1600 v. Chr.",
   "styles": [
    "Antike"
@@ -4754,6 +4964,9 @@
   "name": "Karnak-Tempel",
   "kind": "Tempelanlage",
   "tone": "brick",
+  "lat": 25.7183,
+  "lon": 32.6583,
+  "yn": -1970,
   "year": "ab 1970 v. Chr.",
   "styles": [
    "Antike"
@@ -4819,6 +5032,9 @@
   "name": "Persepolis",
   "kind": "Palaststadt",
   "tone": "patina",
+  "lat": 29.935,
+  "lon": 52.89,
+  "yn": -515,
   "year": "ab 515 v. Chr.",
   "styles": [
    "Antike"
@@ -4884,6 +5100,9 @@
   "name": "Chinesische Mauer",
   "kind": "Befestigungsanlage",
   "tone": "gold",
+  "lat": 40.4314,
+  "lon": 116.5644,
+  "yn": -650,
   "year": "ab 7. Jh. v. Chr.",
   "styles": [
    "Antike"
@@ -4945,6 +5164,9 @@
   "name": "Borobudur",
   "kind": "Stupa-Tempel",
   "tone": "stone",
+  "lat": -7.6079,
+  "lon": 110.2038,
+  "yn": 750,
   "year": "8./9. Jh.",
   "styles": [
    "Mittelalter"
@@ -5010,6 +5232,9 @@
   "name": "Felsendom",
   "kind": "Schrein",
   "tone": "ink",
+  "lat": 31.7781,
+  "lon": 35.2353,
+  "yn": 691,
   "year": "691/692",
   "styles": [
    "Mittelalter"
@@ -5071,6 +5296,9 @@
   "name": "Mezquita-Catedral",
   "kind": "Moschee-Kathedrale",
   "tone": "brick",
+  "lat": 37.8789,
+  "lon": -4.7793,
+  "yn": 785,
   "year": "ab 785",
   "styles": [
    "Mittelalter"
@@ -5132,6 +5360,9 @@
   "name": "Durham Cathedral",
   "kind": "Kathedrale",
   "tone": "patina",
+  "lat": 54.7735,
+  "lon": -1.5762,
+  "yn": 1093,
   "year": "1093–1133",
   "styles": [
    "Mittelalter"
@@ -5193,6 +5424,9 @@
   "name": "San Vitale",
   "kind": "Basilika",
   "tone": "gold",
+  "lat": 44.4206,
+  "lon": 12.1964,
+  "yn": 526,
   "year": "526–547",
   "styles": [
    "Mittelalter"
@@ -5258,6 +5492,9 @@
   "name": "Hōryū-ji",
   "kind": "Tempel",
   "tone": "stone",
+  "lat": 34.6144,
+  "lon": 135.7342,
+  "yn": 607,
   "year": "607 (Wiederaufbau um 711)",
   "styles": [
    "Mittelalter"
@@ -5319,6 +5556,9 @@
   "name": "Himmelstempel",
   "kind": "Tempelanlage",
   "tone": "ink",
+  "lat": 39.8822,
+  "lon": 116.4066,
+  "yn": 1406,
   "year": "1406–1420",
   "styles": [
    "Frühe Neuzeit"
@@ -5384,6 +5624,9 @@
   "name": "Süleymaniye-Moschee",
   "kind": "Moschee",
   "tone": "brick",
+  "lat": 41.0161,
+  "lon": 28.9639,
+  "yn": 1550,
   "year": "1550–1557",
   "styles": [
    "Frühe Neuzeit"
@@ -5450,6 +5693,9 @@
   "name": "Registan",
   "kind": "Medresenplatz",
   "tone": "patina",
+  "lat": 39.6547,
+  "lon": 66.9756,
+  "yn": 1417,
   "year": "1417–1660",
   "styles": [
    "Frühe Neuzeit"
@@ -5511,6 +5757,9 @@
   "name": "St Paul’s Cathedral",
   "kind": "Kathedrale",
   "tone": "gold",
+  "lat": 51.5138,
+  "lon": -0.0983,
+  "yn": 1675,
   "year": "1675–1710",
   "styles": [
    "Frühe Neuzeit"
@@ -5577,6 +5826,9 @@
   "name": "Würzburger Residenz",
   "kind": "Residenzschloss",
   "tone": "stone",
+  "lat": 49.7928,
+  "lon": 9.9389,
+  "yn": 1720,
   "year": "1720–1744",
   "styles": [
    "Frühe Neuzeit"
@@ -5656,6 +5908,9 @@
   "name": "Zwinger",
   "kind": "Schlossanlage",
   "tone": "ink",
+  "lat": 51.0531,
+  "lon": 13.7339,
+  "yn": 1710,
   "year": "1710–1728",
   "styles": [
    "Frühe Neuzeit"
@@ -5722,6 +5977,9 @@
   "name": "Kapitol der Vereinigten Staaten",
   "kind": "Parlamentsgebäude",
   "tone": "brick",
+  "lat": 38.8897,
+  "lon": -77.0092,
+  "yn": 1793,
   "year": "1793–1866",
   "styles": [
    "19. Jahrhundert"
@@ -5806,6 +6064,9 @@
   "name": "Altes Museum",
   "kind": "Museum",
   "tone": "patina",
+  "lat": 52.5194,
+  "lon": 13.3989,
+  "yn": 1825,
   "year": "1825–1830",
   "styles": [
    "19. Jahrhundert"
@@ -5872,6 +6133,9 @@
   "name": "Tower Bridge",
   "kind": "Klappbrücke",
   "tone": "gold",
+  "lat": 51.5056,
+  "lon": -0.0753,
+  "yn": 1886,
   "year": "1886–1894",
   "styles": [
    "19. Jahrhundert"
@@ -5938,6 +6202,9 @@
   "name": "Opéra Garnier",
   "kind": "Opernhaus",
   "tone": "stone",
+  "lat": 48.8719,
+  "lon": 2.3317,
+  "yn": 1861,
   "year": "1861–1875",
   "styles": [
    "19. Jahrhundert"
@@ -6004,6 +6271,9 @@
   "name": "Sacré-Cœur de Montmartre",
   "kind": "Basilika",
   "tone": "ink",
+  "lat": 48.8867,
+  "lon": 2.343,
+  "yn": 1875,
   "year": "1875–1914",
   "styles": [
    "19. Jahrhundert"
@@ -6070,6 +6340,9 @@
   "name": "Casa Milà",
   "kind": "Wohnhaus",
   "tone": "brick",
+  "lat": 41.3953,
+  "lon": 2.1617,
+  "yn": 1906,
   "year": "1906–1912",
   "styles": [
    "Moderne"
@@ -6140,6 +6413,9 @@
   "name": "Villa Tugendhat",
   "kind": "Villa",
   "tone": "patina",
+  "lat": 49.2072,
+  "lon": 16.6158,
+  "yn": 1928,
   "year": "1928–1930",
   "styles": [
    "Moderne"
@@ -6215,6 +6491,9 @@
   "name": "Barcelona-Pavillon",
   "kind": "Ausstellungspavillon",
   "tone": "gold",
+  "lat": 41.3706,
+  "lon": 2.15,
+  "yn": 1928,
   "year": "1928",
   "styles": [
    "Moderne"
@@ -6281,6 +6560,9 @@
   "name": "Unité d’Habitation",
   "kind": "Wohnhochhaus",
   "tone": "stone",
+  "lat": 43.2613,
+  "lon": 5.3963,
+  "yn": 1952,
   "year": "1952",
   "styles": [
    "Moderne"
@@ -6347,6 +6629,9 @@
   "name": "Salk Institute for Biological Studies",
   "kind": "Forschungsinstitut",
   "tone": "ink",
+  "lat": 32.8875,
+  "lon": -117.2464,
+  "yn": 1960,
   "year": "1960–1965",
   "styles": [
    "Moderne"
@@ -6412,6 +6697,9 @@
   "name": "Glaspyramide im Innenhof des Louvre",
   "kind": "Eingangspyramide",
   "tone": "brick",
+  "lat": 48.861,
+  "lon": 2.3359,
+  "yn": 1989,
   "year": "1989",
   "styles": [
    "Moderne"
@@ -6478,6 +6766,9 @@
   "name": "Petronas Towers",
   "kind": "Zwillingshochhaus",
   "tone": "patina",
+  "lat": 3.1578,
+  "lon": 101.7117,
+  "yn": 1993,
   "year": "1993–1996",
   "styles": [
    "Gegenwart"
@@ -6549,6 +6840,9 @@
   "name": "30 St Mary Axe",
   "kind": "Hochhaus",
   "tone": "gold",
+  "lat": 51.5144,
+  "lon": -0.0803,
+  "yn": 2001,
   "year": "2001–2004",
   "styles": [
    "Gegenwart"
@@ -6620,6 +6914,9 @@
   "name": "Walt Disney Concert Hall",
   "kind": "Konzerthaus",
   "tone": "stone",
+  "lat": 34.0553,
+  "lon": -118.25,
+  "yn": 2003,
   "year": "2003",
   "styles": [
    "Gegenwart"
@@ -6686,6 +6983,9 @@
   "name": "Heydər Əliyev Merkezi",
   "kind": "Kulturzentrum",
   "tone": "ink",
+  "lat": 40.3953,
+  "lon": 49.8669,
+  "yn": 2012,
   "year": "2012",
   "styles": [
    "Gegenwart"
