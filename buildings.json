@@ -666,7 +666,7 @@
  {
   "id": "dom-florenz",
   "qid": "Q191739",
-  "name": "Kathedrale von Florenz",
+  "name": "Dom von Florenz",
   "kind": "Kathedrale",
   "tone": "ink",
   "lat": 43.7731,
@@ -6694,7 +6694,7 @@
  {
   "id": "louvre-pyramide",
   "qid": "Q13397",
-  "name": "Glaspyramide im Innenhof des Louvre",
+  "name": "Louvre-Pyramide",
   "kind": "Eingangspyramide",
   "tone": "brick",
   "lat": 48.861,
@@ -6980,7 +6980,7 @@
  {
   "id": "heydar-aliyev-zentrum",
   "qid": "Q43928",
-  "name": "Heydər Əliyev Merkezi",
+  "name": "Heydar-Aliyev-Zentrum",
   "kind": "Kulturzentrum",
   "tone": "ink",
   "lat": 40.3953,
