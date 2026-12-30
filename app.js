@@ -1,4 +1,4 @@
-var APP_VERSION='0.9.4';
+var APP_VERSION='0.9.8';
 var DP='';
 function detectLang(){var l='de';try{var s=JSON.parse(localStorage.getItem('baukunst-v2')||'{}');if(s.lang){return s.lang;}var n=((navigator.languages&&navigator.languages[0])||navigator.language||'de').slice(0,2).toLowerCase();if(['de','en','es','fr'].indexOf(n)>=0){l=n;}}catch(e){}return l;}
 function start(GEN,GENA,MOD,TXT,TXL,LANG){
@@ -798,7 +798,7 @@ function geoBuild(st){
  st.sources['bk-b']={type:'geojson',data:geoData(),cluster:true,clusterRadius:42,clusterMaxZoom:9};
  st.sources['bk-f']={type:'geojson',data:geoData()};
  st.projection={type:'globe'};
- st.sky={'atmosphere-blend':['interpolate',['linear'],['zoom'],0,1,5,1,7,0]};
+ st.sky={'atmosphere-blend':0,'sky-color':'rgba(0,0,0,0)','horizon-color':'rgba(0,0,0,0)','fog-color':'rgba(0,0,0,0)','sky-horizon-blend':0,'horizon-fog-blend':0,'fog-ground-blend':1};
  L.push({id:'bk-glow',type:'circle',source:'bk-f',paint:{'circle-radius':11,'circle-color':['get','c'],'circle-opacity':0.32,'circle-blur':0.9}});
  L.push({id:'bk-dot',type:'circle',source:'bk-f',paint:{'circle-radius':3.6,'circle-color':['get','c'],'circle-stroke-color':'#ffffff','circle-stroke-width':1.2}});
  L.push({id:'bk-cl',type:'circle',source:'bk-b',filter:['has','point_count'],paint:{'circle-radius':['step',['get','point_count'],15,10,19,30,23],'circle-color':'#f4f1ea','circle-stroke-color':'#1c2434','circle-stroke-width':2}});
@@ -916,6 +916,10 @@ function geoOpen(host){
   }catch(e){GEO.map=null;GEO.host=null;el.remove();GEO.fail++;var t0=host.querySelector('.gml');if(t0)t0.remove();host.classList.remove('gmon');return;}
   GEO.map=m;GEO.el=el;GEO.loaded=false;GEO.idle=Date.now()+1500;GEO.drag=false;GEO.seen=true;
   m.addControl(new maplibregl.AttributionControl({compact:true}),'top-left');
+  (function(){var at=host.querySelector('.maplibregl-ctrl-attrib'),done=false;if(!at||!window.MutationObserver)return;
+   at.addEventListener('click',function(){done=true;},true);
+   var mo=new MutationObserver(function(){if(done){mo.disconnect();return;}if(at.classList.contains('maplibregl-compact-show')){at.classList.remove('maplibregl-compact-show');at.removeAttribute('open');}});
+   mo.observe(at,{attributes:true,attributeFilter:['class','open']});})();
   var to=setTimeout(function(){if(!GEO.loaded&&GEO.map===m){geoFall();}},14000);
   m.on('load',function(){
    if(GEO.map!==m)return;

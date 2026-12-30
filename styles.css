@@ -352,3 +352,6 @@ img.ill.photo{object-fit:cover;object-position:center;width:100%;height:100%;dis
 /* 0.9.3: Container muss die ganze Karte abdecken, sonst erreichen Touch-Gesten MapLibre nicht */
 .gm .maplibregl-canvas-container{position:absolute;inset:0;width:100%;height:100%}
 .exmap.mini .gm .maplibregl-canvas-container,.exmap.mini .gm .maplibregl-canvas{touch-action:none}
+/* 0.9.5: Quellenhinweis am kleinen Globus nie als Streifen aufklappen */
+.exmap.mini .gm .maplibregl-ctrl-attrib-inner{display:none}
+.exmap.mini .gm .maplibregl-ctrl-attrib{padding:0;width:20px;min-width:0}
