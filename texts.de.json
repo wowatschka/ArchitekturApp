@@ -79,8 +79,8 @@
     "Die Vorhalle hat sechzehn Säulen aus Granit. Jede ist fast zwölf Meter hoch und wiegt etwa 60 Tonnen. Sie stammen aus Ägypten. Erst schleppte man sie zum Nil, dann reisten sie mit Schiffen über das Meer und den Tiber hinauf."
    ],
    "besonderes": [
-    "Vermutlich sollten die Säulen fast drei Meter höher werden. Eine Erklärung ist, dass man nicht genug Stein beschaffen konnte. Zur selben Zeit wurde nämlich auch ein Tempel für Trajan gebaut. Gebaut wurden sie mit vierzig statt fünfzig römischen Fuß.",
-    "Die Türflügel aus Bronze sind siebeneinhalb Meter hoch. Untersuchungen haben bestätigt, dass sie aus der Römerzeit stammen.",
+    "Vermutlich sollten die Säulen fast drei Meter höher werden. Eine Erklärung ist, dass die größeren Stücke nie auf der Baustelle ankamen. Gebaut wurden sie mit vierzig statt fünfzig römischen Fuß.",
+    "Die Türflügel aus Bronze sind siebeneinhalb Meter hoch und zusammen fast viereinhalb Meter breit. Untersuchungen haben bestätigt, dass sie aus der Römerzeit stammen. Sie gelten als die ältesten der Stadt.",
     "Zu Pfingsten lassen Feuerwehrleute rote Rosenblätter durch das Loch in der Kuppel regnen.",
     "Neben Raffael fanden hier auch der Maler Annibale Carracci und der Komponist Arcangelo Corelli ihre letzte Ruhe. An den Gräbern der Könige hält eine Ehrengarde Wache.",
     "Das Pantheon gilt als das am besten erhaltene Bauwerk des alten Rom.",
@@ -328,18 +328,18 @@
   "teaser": "632 Jahre lang war er im Bau. Dazwischen stand über drei Jahrhunderte ein vergessener Kran auf dem Stumpf.",
   "story": [
    "1164 brachte Erzbischof Rainald von Dassel einen Schatz von Mailand nach Köln: die Gebeine der Heiligen Drei Könige. Von nun an strömten Pilger in die Stadt. Der alte Dom wurde zu klein. Als man ihn 1248 teilweise abreißen wollte, brannte er fast ganz nieder. Noch im selben Jahr, am 15. August, legte Erzbischof Konrad von Hochstaden den Grundstein für einen neuen.",
-   "Meister Gerhard, der erste Baumeister, plante eine Kathedrale im gotischen Stil. 1322 wurde der Chor geweiht. Danach ging es immer langsamer weiter. Im 16. Jahrhundert fehlte das Geld, 1560 war endgültig Schluss. Der Südturm war erst 58 Meter hoch. Oben stand ein hölzerner Kran, und dort blieb er stehen. Jahrhundertelang war er das Wahrzeichen der Stadt. Auch Langhaus und Querhaus blieben unvollendet.",
+   "Meister Gerhard, der erste Baumeister, plante eine Kathedrale im gotischen Stil. 1322 wurde der Chor geweiht. Danach ging es immer langsamer weiter. Im 16. Jahrhundert fehlte das Geld, 1560 war endgültig Schluss. Der Südturm war erst knapp 60 Meter hoch. Oben stand ein hölzerner Kran, und dort blieb er stehen. Jahrhundertelang war er das Wahrzeichen der Stadt. Auch Langhaus und Querhaus blieben unvollendet.",
    "Anfang des 19. Jahrhunderts fand man die mittelalterlichen Baupläne wieder. 1842 legte der preußische König Friedrich Wilhelm IV. einen zweiten Grundstein. Man baute nach den alten Plänen weiter, aber mit modernen Mitteln. Bis zu 500 Steinmetze arbeiteten mit. Am 15. Oktober 1880 feierte man die Vollendung. Mit 157 Metern war der Dom damals das höchste Gebäude der Welt. Erst vier Jahre später wurde er übertroffen.",
-   "Im Zweiten Weltkrieg trafen ihn vierzehn schwere Bomben. Gewölbe stürzten ein, doch der Dom blieb stehen, mitten in einer Stadt aus Trümmern. 1948 waren Chor und Querhaus wieder benutzbar, 1956 der ganze Dom.",
+   "Im Zweiten Weltkrieg trafen ihn vierzehn schwere Bomben. Gewölbe stürzten ein, doch der Dom blieb stehen, mitten in einer Stadt aus Trümmern. 1948 war der Chor wieder benutzbar, 1956 der ganze Dom.",
    "Bis heute kümmert sich die Dombauhütte um seinen Erhalt. Unterstützt wird sie von einem Verein, dem mehr als 11.000 Menschen angehören. Seit 1996 gehört der Dom zum Welterbe. Er zählt zu den meistbesuchten Sehenswürdigkeiten Deutschlands."
   ],
   "fun": "Auf den Südturm führen 533 Stufen. Unterwegs kommt man an der Petersglocke vorbei, die 24 Tonnen wiegt und „dicker Pitter“ genannt wird.",
   "more": {
    "geschichte": [
-    "An dieser Stelle gab es schon lange vorher Kirchen. Seit dem 6. Jahrhundert sind große Bauten nachgewiesen. Der Vorgänger, der Alte Dom, wurde 873 geweiht. Schon das Taufbecken einer Kirche aus der Zeit um 500 hat man gefunden.",
+    "An dieser Stelle gab es schon lange vorher Kirchen. Seit dem 6. Jahrhundert sind große Bauten nachgewiesen. Der Vorgänger, der Alte Dom, wurde um 870 geweiht. Schon das Taufbecken einer Kirche aus der Zeit um 500 hat man gefunden.",
     "Um 1520 kam der Bau weitgehend zum Erliegen. Neben den unfertigen Türmen stand nur der Chor in voller Höhe, das Langhaus blieb unvollendet.",
     "Der Weiterbau kostete 6,6 Millionen Taler. Der Dom galt als nationales Denkmal. Er sollte auch die Katholiken mit dem protestantischen Preußen versöhnen.",
-    "Im Krieg stürzten neun von 22 Gewölben ein. Ein großes Loch im Nordturm stopfte man eilig zu. Es war im November 1943 entstanden. Die Kölner nannten die Stelle „Domplombe“.",
+    "Im Krieg stürzten neun von 22 Gewölben ein. Ein großes Loch im Nordturm stopfte man eilig mit Ziegeln zu. Es war im November 1943 entstanden. Die Kölner nannten die Stelle „Domplombe“.",
     "2004 kam der Dom auf die Rote Liste der UNESCO. 2006 wurde er wieder gestrichen."
    ],
    "bauweise": [
@@ -399,7 +399,7 @@
    ],
    "bauweise": [
     "Die Kuppel ist nicht rund, sondern hat acht Seiten. Das macht die Sache schwieriger, denn ein runder Ring aus Steinen hält sich von selbst, ein eckiger nicht ohne Weiteres.",
-    "Brunelleschi ließ an den acht Ecken kräftige Rippen aufsteigen. Ringe aus Stein und Eisen und einer aus Holz umschließen die Kuppel wie Reifen ein Fass. Sie fangen den Druck nach außen ab.",
+    "Brunelleschi ließ an den acht Ecken kräftige Rippen aufsteigen. Ringe aus Stein und Eisen und einer aus Holz umschließen die Kuppel wie Reifen ein Fass. Sie fangen den Druck nach außen ab. Ob darin wirklich Eisen steckt, ist offen. Eine Messung in den 1970er-Jahren fand keines.",
     "Die äußere Schale ist unten 60 Zentimeter dick und oben nur noch halb so viel. So wird die Kuppel nach oben hin immer leichter. Verbunden sind die Schalen durch neun gemauerte Ringe.",
     "Das Gewicht wird auf rund 37.000 Tonnen geschätzt. Risse gibt es seit Langem, 1984 zählte man 493. Seit 1987 überwachen 166 Messgeräte jede Bewegung. Die größten Risse wachsen um etwa drei Millimeter in hundert Jahren."
    ],
@@ -408,7 +408,7 @@
     "In der Kuppel ist auf 3600 Quadratmetern das Jüngste Gericht gemalt. Giorgio Vasari begann damit 1572. Nach seinem Tod führte Federico Zuccari das Werk bis 1579 zu Ende.",
     "Der junge Leonardo da Vinci arbeitete in Verrocchios Werkstatt. Er zeichnete die Maschinen Brunelleschis. Deshalb hielt man sie später oft für seine eigenen Erfindungen.",
     "Über dem Eingang malte Paolo Uccello 1443 eine Uhr.",
-    "Die Kuppel ist auch ein Messinstrument. 1475 ließ der Gelehrte Toscanelli ein Loch in neunzig Metern Höhe anbringen. Durch dieses Loch fällt ein Sonnenstrahl auf den Boden. Damit konnte man den Lauf der Sonne verfolgen.",
+    "Die Kuppel ist auch ein Messinstrument. 1475 ließ der Gelehrte Toscanelli ein Loch in 91 Metern Höhe anbringen. Durch dieses Loch fällt ein Sonnenstrahl auf den Boden. Damit konnte man den Lauf der Sonne verfolgen.",
     "Der volle Name des Doms lautet Santa Maria del Fiore, heilige Maria von der Blume. Gemeint ist die Lilie, das Zeichen der Stadt Florenz."
    ]
   },
@@ -565,7 +565,7 @@
     "Seit 1964 steht er unter Denkmalschutz, seit 1991 gehört er mit dem Seineufer zum Welterbe."
    ],
    "bauweise": [
-    "Eiffels Firma kannte sich mit Brücken aus. Der Turm ist nichts anderes als ein riesiger Brückenpfeiler. Vier Beine aus Gitterwerk stehen unten weit auseinander und vereinigen sich nach oben. Dieses Prinzip übertrugen sie kühn auf 300 Meter Höhe.",
+    "Eiffels Firma kannte sich mit Brücken aus. Der Turm ist nichts anderes als ein riesiger Brückenpfeiler. Vier Beine aus Gitterwerk stehen unten weit auseinander und vereinigen sich nach oben. Dieses Prinzip übertrugen die Ingenieure kühn auf 300 Meter Höhe.",
     "Jedes Teil wurde vorher genau gezeichnet und in der Fabrik gebohrt. Auf den zehntel Millimeter musste es passen, denn auf der Baustelle wurde nichts mehr geändert. Zuerst verschraubte man die Stücke, dann ersetzte man die Schrauben durch glühende Nieten. Beim Abkühlen ziehen sie sich zusammen und pressen die Teile aufeinander.",
     "Schwierig war es, die vier schrägen Beine in der ersten Etage exakt zusammenzuführen. Dazu ließen sie sich mit hydraulischen Pressen anheben und senken.",
     "Verwendet wurde Schmiedeeisen, kein Stahl, rund 7300 Tonnen. Für einen Turm dieser Höhe ist das wenig. Im Wind schwankt er höchstens neun Zentimeter. Wenn die Sonne eine Seite erwärmt, wandert die Spitze um bis zu 18 Zentimeter."
@@ -662,7 +662,7 @@
   "teaser": "Ein Feuer zerstörte fast alles. Dann entstand in nur einer Generation ein Meisterwerk der Gotik.",
   "story": [
    "Im Juni 1194 brannte die Kathedrale von Chartres. Übrig blieben die Krypta, die beiden Türme und die Westfassade. Für die Stadt war das eine Katastrophe, denn hier wurde ein Tuch verehrt, das Maria getragen haben soll. Man bewahrt es bis heute auf. Karl der Kahle soll es der Kirche geschenkt haben.",
-   "Der Wiederaufbau begann sofort, und er ging erstaunlich schnell. Nach etwa 26 Jahren stand das meiste. Deshalb wirkt die Kirche wie aus einem Guss. Nur die beiden Türme passen nicht zusammen. Der südliche ist schlicht und stammt aus dem 12. Jahrhundert. Der nördliche bekam nach einem Blitzschlag von 1506 eine neue, reich verzierte Spitze. Entworfen hat sie Jean Texier, sie ist acht Meter höher als ihr Gegenstück.",
+   "Der Wiederaufbau begann sofort, und er ging erstaunlich schnell. Nach rund 25 Jahren stand das meiste. Deshalb wirkt die Kirche wie aus einem Guss. Nur die beiden Türme passen nicht zusammen. Der südliche ist schlicht und stammt aus dem 12. Jahrhundert. Der nördliche bekam nach einem Blitzschlag von 1506 eine neue, reich verzierte Spitze. Entworfen hat sie Jean Texier, sie ist acht Meter höher als ihr Gegenstück.",
    "Die Baumeister nutzten Strebebögen, die den Druck der Gewölbe von außen abfangen. So konnten sie die Wände für riesige Fenster öffnen. Etwa 2600 Quadratmeter Glas füllen sie. Berühmt ist das leuchtende Blau. Rund 5700 Figuren sind darauf zu sehen, darunter viele Gestalten aus der Bibel. Es kommt von Kobalt, das man dem geschmolzenen Glas beigab.",
    "Dieses Glas hat auch den Zweiten Weltkrieg überstanden. 1939, bei Kriegsbeginn, baute man die Fenster aus und brachte sie in Sicherheit. Im August 1944 sollten amerikanische Truppen die Kathedrale beschießen. Oberst Welborn Griffith zweifelte an dem Befehl. Er sah selbst nach, fand niemanden und ließ als Zeichen die Glocken läuten. Am selben Tag wurde er im Nachbarort getötet.",
    "1979 kam Chartres als erste Kathedrale Frankreichs auf die Liste des Welterbes. Zuletzt hat man das Innere gründlich gereinigt und hell gestrichen. Dafür gab es auch Kritik."
@@ -687,7 +687,7 @@
     "Von ursprünglich 176 Fenstern sind rund 150 erhalten. Keine andere Kathedrale des Mittelalters hat so viele.",
     "Die drei großen Rosen haben zwischen zehn und zwölf Meter Durchmesser. Im Westen sieht man das Jüngste Gericht, im Süden Christus in seiner Herrlichkeit, im Norden Maria mit dem Kind.",
     "Am Königsportal stehen lange, schmale Figuren vor den Säulen, als wären sie selbst welche. Sie wurden um die Mitte des 12. Jahrhunderts geschaffen.",
-    "Um den Chor zieht sich eine steinerne Schranke mit vierzig Szenen. Erst 1716 war sie vollendet.",
+    "Um den Chor zieht sich eine steinerne Schranke mit rund vierzig Szenen. Erst im 18. Jahrhundert war sie vollendet.",
     "An den Freitagen zwischen Fastenzeit und Allerheiligen räumt man die Stühle weg. Dann kann man das Labyrinth begehen."
    ]
   },
@@ -785,7 +785,7 @@
     "Die Geburtsfassade und die Krypta gehören seit 2005 zum Welterbe der UNESCO."
    ],
    "bauweise": [
-    "Die Kirche ist 90 Meter lang und im Querschiff 60 Meter breit. Sie hat fünf Schiffe. Das Gewölbe in der Mitte ist 45 Meter hoch, über der Vierung sind es 60 und in der Apsis sogar 75.",
+    "Die Kirche ist 90 Meter lang und insgesamt 60 Meter breit. Sie hat fünf Schiffe. Das Gewölbe in der Mitte ist 45 Meter hoch, über der Vierung sind es 60 und in der Apsis sogar 75.",
     "Der Grundriss folgt einem festen Raster. Die Säulen stehen in einem Netz von 7,5 Metern.",
     "An der Passionsfassade stehen sechs schräge Säulen.",
     "Die Türme sind verschieden hoch. Die der Geburtsfassade messen rund 100 Meter, der Turm der Maria 138 Meter. In der Mitte ragt der Turm Jesu Christi auf. Ihn krönt ein Kreuz mit vier Armen, das bei der Einweihung leuchtete.",
@@ -833,7 +833,7 @@
   "fun": "Eine Hauptfassade gibt es nicht. Wer das Gebäude verstehen will, muss einmal ganz herumgehen.",
   "more": {
    "geschichte": [
-    "Dessau hatte damals rund 70.000 Einwohner. Auch Frankfurt am Main und Mannheim hatten Interesse gezeigt. Die Stadt bezahlte das Grundstück, die Schule und die Wohnhäuser für die Meister. Das Gebäude gehört ihr bis heute.",
+    "Dessau hatte damals rund 70.000 Einwohner. Auch Frankfurt am Main und Mannheim hatten Interesse gezeigt. Die Stadt bezahlte das Grundstück, die Schule und die Wohnhäuser für die Meister. Heute gehört das Gebäude der Stiftung Bauhaus Dessau.",
     "Im Büro von Gropius arbeiteten vor allem Carl Fieger und Ernst Neufert an dem Projekt. Einen Teil des Hauses nutzte von Anfang an eine zweite Schule, die Handwerker ausbildete.",
     "1927 kam eine Abteilung für Architektur dazu, geleitet von Hannes Meyer. Gropius verließ das Bauhaus 1928. Bei der Wahl 1931 gewann die NSDAP in Dessau 15 von 36 Sitzen im Stadtrat. Im August 1932 wurde die Schließung beschlossen.",
     "Danach zog eine Schule der NSDAP ein, später nutzten die Junkers-Werke das Haus. Gegen Luftangriffe bekam es einen Tarnanstrich. In der DDR war es lange eine Berufsschule. In den 1970er-Jahren wurde es unter Denkmalschutz gestellt. Die Sanierung bis 2006 kostete rund 17 Millionen Euro."
@@ -841,7 +841,7 @@
    "bauweise": [
     "Das Gebäude hat ein Gerüst aus Stahlbeton. Dazwischen ist gemauert, außen ist es glatt verputzt. Weil das Gerüst trägt, brauchen die Außenwände kein Gewicht aufzunehmen.",
     "Deshalb konnte Gropius vor die Werkstätten eine Wand aus Glas hängen. Man nennt das eine Vorhangfassade. Schon beim Fagus-Werk in Alfeld hatte er mit Adolf Meyer etwas Ähnliches gebaut.",
-    "Von oben gleicht das Haus einem Windrad mit drei Flügeln. Im ersten sind die Werkstätten, im zweiten die Klassenräume der Berufsschule. Den dritten bildet das Atelierhaus mit 28 Zimmern. Ein flacher Trakt mit Aula, Bühne und Kantine verbindet Werkstätten und Wohnen. In der zweistöckigen Brücke saß die Verwaltung, auch Gropius hatte dort sein Büro.",
+    "Von oben gleicht das Haus einem Windrad mit drei Flügeln. Im ersten sind die Werkstätten, im zweiten die Klassenräume der Berufsschule. Den dritten bildet das Atelierhaus mit 28 Wohnateliers. Ein flacher Trakt mit Aula, Bühne und Kantine verbindet Werkstätten und Wohnen. In der zweistöckigen Brücke saß die Verwaltung, auch Gropius hatte dort sein Büro.",
     "1976 baute man die Glaswand nach einem erhaltenen Rest nach. Die Rahmen sind nun aus Aluminium statt aus Stahl."
    ],
    "besonderes": [
@@ -1005,14 +1005,14 @@
     "2006 wurde es zum nationalen Denkmal erklärt. Heute gehört es der Stiftung National Trust for Historic Preservation."
    ],
    "bauweise": [
-    "Das Haus schwebt 1,60 Meter über der Wiese. Die Bodenplatte ist rund 24 mal 9 Meter groß. Acht Stützen aus Stahl, vier auf jeder Längsseite, tragen Boden und Dach. An den Schmalseiten ragen die Platten gut anderthalb Meter über die letzten Stützen hinaus.",
+    "Das Haus schwebt 1,60 Meter über der Wiese. Die Bodenplatte ist rund 24 mal 9 Meter groß. Acht Stützen aus Stahl, vier auf jeder Längsseite, tragen Boden und Dach. An den Schmalseiten ragt das Dach rund 1,70 Meter über die letzten Stützen hinaus.",
     "Der Innenraum misst etwa 150 Quadratmeter. Tragende Wände gibt es nicht. Der Kern aus hellem Primavera-Holz teilt den Raum in Bereiche zum Schlafen, Wohnen und Kochen, ohne bis an die Glaswand zu reichen.",
     "Vor dem Eingang liegt eine zweite, niedrigere Plattform. Breite Stufen führen zu ihr hinauf und weiter ins Haus. Böden und Treppen sind mit Travertin belegt, einem hellen Kalkstein. 600 Platten wurden verlegt, 46 weitere hatte Mies aussortiert.",
     "Geheizt wird über den Fußboden. Das Glas ist einfach und nur gut sechs Millimeter dick."
    ],
    "besonderes": [
     "Das Haus ist berühmt für das, was fehlt. Von Mies stammt das Motto „weniger ist mehr“. Hier ist daraus ein Haus geworden.",
-    "Nicht alle waren begeistert. Die Zeitschrift House Beautiful nannte es 1953 kalt und öde. Frank Lloyd Wright verglich den Stil gar mit Diktaturen.",
+    "Nicht alle waren begeistert. Die Zeitschrift House Beautiful nannte es 1953 kalt und öde. Frank Lloyd Wright verglich den Stil gar mit totalitären Systemen.",
     "In Amerika hat Mies nur drei private Häuser entworfen. Dieses war das erste.",
     "Ein schwarzer Ahorn vor der Südseite spendete Schatten. 2013 musste er gefällt werden.",
     "2020 richtete man das Haus vorübergehend so ein wie um 1955. Damals standen dort Möbel von Gestaltern wie Alvar Aalto und Florence Knoll. Fotos dienten als Vorlage.",
@@ -1379,10 +1379,10 @@
   "teaser": "Neun Kirchen auf einem Sockel, neun Kuppeln wie Flammen – und eine grausame Legende, die nicht stimmt.",
   "story": [
    "1552 eroberte Zar Iwan IV., den man später den Schrecklichen nannte, die Stadt Kasan. Für das Moskauer Reich war das ein gewaltiger Sieg über die Tataren. Der Zar ließ ein Denkmal errichten, wie es noch keines gab: eine Kirche, die aus lauter Kirchen besteht.",
-   "Von 1555 bis 1561 wuchs sie am Rand des Roten Platzes empor, außerhalb der Kremlmauern, wo alle sie sehen konnten. In der Mitte steht eine hohe Kirche mit einem Dach wie ein Zelt. Um ihn scharen sich acht kleinere Türme, und jeder ist eine eigene Kapelle mit einer eigenen Kuppel. Manche erinnert das Ganze an ein Feuer, dessen Flammen in den Himmel schlagen.",
+   "Von 1555 bis 1561 wuchs sie am Rand des Roten Platzes empor, außerhalb der Kremlmauern, wo alle sie sehen konnten. In der Mitte steht eine hohe Kirche mit einem Dach wie ein Zelt. Um sie scharen sich acht kleinere Türme, und jeder ist eine eigene Kapelle mit einer eigenen Kuppel. Manche erinnert das Ganze an ein Feuer, dessen Flammen in den Himmel schlagen.",
    "Zwei Baumeister sind überliefert, Barma und Postnik. Vielleicht war es auch nur einer mit zwei Namen. Der Zar soll ihn geblendet haben, damit er nie wieder etwas so Schönes bauen könne. Die Geschichte erzählt man sich bis heute. Historiker glauben nicht daran, denn Postnik arbeitete danach noch an anderen Bauten.",
    "Eigentlich heißt die Kirche Mariä-Schutz-und-Fürbitte-Kathedrale am Graben. Basilius war ein Mann aus dem Volk, der als heiliger Narr verehrt wurde und dem man die Gabe der Prophezeiung nachsagte. Er wurde neben der Kirche begraben. 1588 bekam er eine Kapelle, und bald nannten alle den ganzen Bau nach ihm.",
-   "Mehrmals stand er kurz vor dem Ende. Napoleon wollte ihn 1812 beim Abzug sprengen lassen, doch dazu kam es nicht. In den 1930er-Jahren planten Stalins Stadtplaner den Abriss. Pjotr Baranowski, der sich für alte Bauten einsetzte, wurde verhaftet. Die Kirche blieb stehen. Seit 1990 ist sie Welterbe, heute dient sie als Museum und an Sonntagen auch wieder als Kirche."
+   "Mehrmals stand die Kathedrale kurz vor dem Ende. Napoleon wollte sie 1812 beim Abzug sprengen lassen, doch dazu kam es nicht. In den 1930er-Jahren planten Stalins Stadtplaner den Abriss. Pjotr Baranowski, der sich für alte Bauten einsetzte, wurde verhaftet. Die Kirche blieb stehen. Seit 1990 ist sie Welterbe, heute dient sie als Museum und an Sonntagen auch wieder als Kirche."
   ],
   "fun": "Ganz so bunt war sie am Anfang nicht. Im 16. Jahrhundert war sie vor allem weiß und rot. Die vielen Farben kamen erst ab den 1680er-Jahren dazu.",
   "more": {
@@ -1545,7 +1545,7 @@
    "Wer in England König wird, wird es hier. Weihnachten 1066 ließ sich Wilhelm der Eroberer in Westminster Abbey krönen, und dabei ist es bis heute geblieben. Karl III. war 2023 der vierzigste.",
    "Die Kirche, die Wilhelm kannte, war damals gerade ein Jahr alt. Eduard der Bekenner hatte sie bauen lassen. Er starb wenige Tage nach der Weihe und wurde in seiner Kirche begraben. Bald verehrte man ihn als Heiligen.",
    "Zweihundert Jahre danach wollte König Heinrich III. seinem Vorbild Eduard ein prächtigeres Haus geben. 1245 ließ er die alte Kirche abreißen. Der Neubau folgte der Gotik, dem modernsten Stil der Zeit. Billig war das nicht. Am Ende könnten es fast 50.000 Pfund gewesen sein. 1269 konnte Eduard in den neuen Chor umziehen. Das Langhaus blieb liegen und wurde erst mehr als hundert Jahre später fortgesetzt, und zwar im gleichen Stil. Die beiden Türme an der Front sind sogar noch jünger, sie stammen aus dem 18. Jahrhundert.",
-   "Heinrich ließ sich nahe bei seinem Heiligen bestatten, viele Könige taten es ihm nach. Später kamen Dichter, Forscher und Staatsmänner hinzu. Mehr als 3300 Menschen sind hier begraben oder verewigt. Es ist so eng geworden, dass manche Särge aufrecht stehen.",
+   "Heinrich ließ sich nahe bei seinem Heiligen bestatten, viele Könige taten es ihm nach. Später kamen Dichter, Forscher und Staatsmänner hinzu. Mehr als 3300 Menschen sind hier begraben oder verewigt. Der Dichter Ben Jonson wurde sogar aufrecht stehend begraben.",
    "Das vielleicht berührendste Grab trägt keinen Namen. 1920 wurde hier ein unbekannter Soldat aus dem Ersten Weltkrieg beigesetzt. In der ersten Woche zogen mehr als eine Million Menschen an ihm vorbei. Seit 1987 gehört die Abtei zusammen mit dem benachbarten Parlament zum Welterbe. Und noch immer ist sie vor allem eine Kirche, in der gebetet und Gottesdienst gefeiert wird."
   ],
   "fun": "1914 explodierte in der Abtei eine Bombe, die Suffragetten zugeschrieben wird. Sie beschädigte den Krönungsstuhl und ließ den Stein darunter reißen.",
@@ -1653,7 +1653,7 @@
   "teaser": "Gebaut als Tor des Friedens, entführt von Napoleon, eingesperrt hinter der Mauer: das Tor, an dem sich Deutschland erkennt.",
   "story": [
    "Berlin war im 18. Jahrhundert von einer Zollmauer umgeben. In die Stadt gelangte man nur durch ihre Tore. König Friedrich Wilhelm II. fand, am Ende der Prachtstraße Unter den Linden dürfe es ruhig etwas Würdigeres sein als der schlichte alte Durchgang.",
-   "Er beauftragte Carl Gotthard Langhans. Der blickte nach Athen und nahm sich das Eingangstor zur Akropolis zum Vorbild. So entstand zwischen 1788 und 1791 ein Bau, der Berlin mit dem klassischen Griechenland verbinden sollte. 1793 kam eine kupferne Quadriga hinzu, ein Wagen mit vier Pferden, gelenkt von einer geflügelten Göttin. Johann Gottfried Schadow hatte sie entworfen. Sie sollte den Frieden in die Stadt bringen. Zwei Reihen mächtiger dorischer Säulen tragen ihn.",
+   "Er beauftragte Carl Gotthard Langhans. Der blickte nach Athen und nahm sich das Eingangstor zur Akropolis zum Vorbild. So entstand zwischen 1788 und 1791 ein Bau, der Berlin mit dem klassischen Griechenland verbinden sollte. 1793 kam eine kupferne Quadriga hinzu, ein Wagen mit vier Pferden, gelenkt von einer geflügelten Göttin. Johann Gottfried Schadow hatte sie entworfen. Sie sollte den Frieden in die Stadt bringen. Zwei Reihen mächtiger dorischer Säulen tragen das Tor.",
    "Doch dann kam Napoleon. 1806 zog er durch das Tor in das besiegte Berlin ein und nahm die Quadriga als Beute mit nach Paris. Acht Jahre später war er geschlagen, und die Göttin kehrte zurück. Nun gab man ihr Eisernes Kreuz und Adler, und aus der Friedensbotin wurde eine Siegesgöttin.",
    "Das Tor sah auch die dunkelsten Stunden. Am 30. Januar 1933 marschierten die Nationalsozialisten mit Fackeln hindurch. Am Ende des Krieges stand es schwer beschädigt in einer zerstörten Stadt. Ab 1961 lag es im Sperrgebiet gleich hinter der Berliner Mauer. Niemand durfte mehr hindurch.",
    "„Mr. Gorbachev, tear down this wall!“, rief der amerikanische Präsident Ronald Reagan 1987 vor dem Tor. Zwei Jahre später war es so weit. Am 22. Dezember 1989 wurde es wieder geöffnet, und an Silvester wurde hier ausgelassen gefeiert. Seither steht es nicht mehr für die Teilung, sondern für die Einheit."
@@ -1765,7 +1765,7 @@
   "story": [
    "Kaum ein Haus spiegelt so viel deutsche Geschichte wie dieses. Als 1871 das Kaiserreich entstand, hatte das neue Parlament keinen eigenen Sitz. 23 Jahre tagte es in einem Provisorium. Erst 1894 war der Bau des Architekten Paul Wallot fertig, mit einer Kuppel aus Stahl und Glas. Kaiser Wilhelm II. mochte ihn nicht. Er nannte ihn den „Gipfel der Geschmacklosigkeit“.",
    "Am 9. November 1918 endete die Monarchie. Von einem Balkon des Reichstags rief Philipp Scheidemann die Republik aus. In der Nacht zum 28. Februar 1933 brannte der Plenarsaal. Die Nationalsozialisten nutzten das sofort aus und setzten schon am nächsten Tag wichtige Grundrechte außer Kraft. Die späteren Sitzungen fanden in der Krolloper statt.",
-   "Im Frühjahr 1945 kämpfte sich die Rote Armee bis zu dem Gebäude vor. Das Bild von der sowjetischen Fahne auf dem Dach ging um die Welt, wurde für die Kamera allerdings nachgestellt. Man baute sie wieder aus, aber ohne Kuppel und ohne Parlament.",
+   "Im Frühjahr 1945 kämpfte sich die Rote Armee bis zu dem Gebäude vor. Das Bild von der sowjetischen Fahne auf dem Dach ging um die Welt, wurde für die Kamera allerdings nachgestellt. Man baute das Haus wieder auf, aber ohne Kuppel und ohne Parlament.",
    "Nach der Wiedervereinigung entschied sich der Bundestag mit 338 zu 320 Stimmen für Berlin. Bevor der Umbau begann, verhüllten Christo und Jeanne-Claude 1995 das ganze Haus mit Stoff. Die Idee dazu hatten sie schon 1971 gehabt. Fünf Millionen Menschen kamen in zwei Wochen, um es zu sehen.",
    "Dann war der britische Architekt Norman Foster an der Reihe. Er ließ die alten Mauern stehen und setzte eine gläserne Kuppel darauf. Seit 1999 tagt der Bundestag darunter. Auf zwei Rampen gehen Besucher hinauf und schauen dabei in den Plenarsaal hinein. So können die Bürger ihren Abgeordneten von oben zusehen."
   ],
@@ -1780,7 +1780,7 @@
    "bauweise": [
     "Wallots Bau ist 138 Meter lang und 96 Meter breit. Außen zeigt er schlesischen Sandstein, dahinter stecken mehr als 32 Millionen Ziegel. Ganz modern war seine Kuppel. Der Ingenieur Hermann Zimmermann hatte dafür ein leichtes räumliches Gerüst aus Stahl entwickelt. Sie war 75 Meter hoch und ließ Tageslicht in den Sitzungssaal.",
     "Foster räumte das Innere weitgehend aus. 45.000 Tonnen Schutt wurden abtransportiert. Der neue Plenarsaal liegt wieder genau unter der Kuppel.",
-    "Diese ist 23,5 Meter hoch und etwa 40 Meter breit. Sie besteht aus 24 senkrechten Rippen und 17 Ringen aus Stahl, der Stahl allein wiegt 800 Tonnen. 3000 Quadratmeter Glas füllen die Zwischenräume. Jede Rampe ist 230 Meter lang. Die beiden sind gegeneinander versetzt, die eine führt hinauf, die andere wieder hinunter. Oben liegt eine Plattform in 40 Metern Höhe.",
+    "Diese ist 23,5 Meter hoch und knapp 40 Meter breit. Sie besteht aus 24 senkrechten Rippen und 17 Ringen aus Stahl, der Stahl allein wiegt 800 Tonnen. 3000 Quadratmeter Glas füllen die Zwischenräume. Jede Rampe ist 230 Meter lang. Die beiden sind gegeneinander versetzt, die eine führt hinauf, die andere wieder hinunter. Oben liegt eine Plattform in 40 Metern Höhe.",
     "In der Mitte sitzen 360 Spiegel. Sie lenken Tageslicht nach unten in den Saal."
    ],
    "besonderes": [
@@ -1819,7 +1819,7 @@
   "story": [
    "Nemausus, das heutige Nîmes in Südfrankreich, war eine Stadt der Römer und brauchte viel Wasser. Eine gute Quelle lag bei Uzès, in der Luftlinie zwanzig Kilometer entfernt. Dazwischen erhoben sich felsige Hügel, und ein Fluss hatte ein tiefes Tal gegraben: der Gardon.",
    "Um das Jahr 50 entstand trotzdem eine Leitung. Weil sie den Hügeln ausweichen musste, wurde sie fünfzig Kilometer lang. Das Wasser sollte von allein fließen, die ganze Strecke lang immer ein klein wenig bergab. Zwischen Anfang und Ende liegt aber nur ein Höhenunterschied von rund zwölf Metern. Im Schnitt fällt der Kanal auf einem Kilometer um 25 Zentimeter.",
-   "Am Gardon half kein Umweg mehr. Hier bauten sie eine Brücke mit drei Reihen von Bögen übereinander, fast 49 Meter hoch. Das ist Rekord unter allen Brücken, die uns die Römer hinterlassen haben. Ganz oben, für niemanden sichtbar, lief das Wasser durch einen gedeckten Kanal. Etwa 800 bis 1000 Menschen sollen an der Leitung gearbeitet haben, rund fünfzehn Jahre lang. Der Stein dafür kam aus einem Bruch gleich nebenan.",
+   "Am Gardon half kein Umweg mehr. Hier bauten die Römer eine Brücke mit drei Reihen von Bögen übereinander, fast 49 Meter hoch. Das ist Rekord unter allen Brücken, die uns die Römer hinterlassen haben. Ganz oben, für niemanden sichtbar, lief das Wasser durch einen gedeckten Kanal. Etwa 800 bis 1000 Menschen sollen an der Leitung gearbeitet haben, rund fünfzehn Jahre lang. Der Stein dafür kam aus einem Bruch gleich nebenan.",
    "Täglich kamen bis zu 40.000 Kubikmeter in Nîmes an. Etwa fünf Jahrhunderte lang ging das gut. Dann kümmerte sich keiner mehr, Kalk verstopfte den Kanal, und das Wasser blieb aus.",
    "Die Brücke überlebte, weil man sie weiter gebrauchen konnte. Sie wurde zum Übergang für Reisende, die dafür Zoll zahlten. Im 18. Jahrhundert stellte man eine Straßenbrücke direkt daneben. Der Philosoph Rousseau und viele Könige kamen, um das Wunderwerk zu bestaunen. Seit 1985 ist es Welterbe, und keine antike Stätte in Frankreich wird häufiger besucht."
   ],
@@ -1889,7 +1889,7 @@
    ],
    "besonderes": [
     "Farben und Zahlen haben eine Bedeutung. Gelbe Dächer gehörten dem Kaiser, unter grünen wohnte der Kronprinz. Die Bibliothek ist schwarz gedeckt. Schwarz steht für Wasser und sollte vor Feuer schützen.",
-    "An den Toren sitzen neun Reihen mit je neun goldenen Nägeln. Kleine Tierfiguren sitzen auf den Dächern der Hallen. Nur die Halle der Höchsten Harmonie besitzt zehn davon.",
+    "An fast allen Toren sitzen neun Reihen mit je neun goldenen Nägeln. Kleine Tierfiguren sitzen auf den Dächern der Hallen. Nur die Halle der Höchsten Harmonie besitzt zehn davon.",
     "In der Halle der Wahrung der Harmonie fand die letzte Stufe der Prüfungen statt, mit denen die höchsten Beamten des Reichs ausgewählt wurden.",
     "Das Palastmuseum besitzt mehr als 1,8 Millionen Objekte. Darunter sind Porzellan, Bilder, Bronzen und mehr als tausend mechanische Uhren.",
     "Für den Film „Der letzte Kaiser“ durfte 1987 zum ersten Mal ein westliches Team im Palast drehen.",
@@ -1924,7 +1924,7 @@
   "story": [
    "Auf einem Hügel in der japanischen Stadt Himeji sitzt eine Burg, so weiß und leicht, dass man sie mit einem Vogel vergleicht. „Shirasagi-jō“ nennen die Japaner sie, Burg des Weißen Reihers. Hinter der Schönheit steckt allerdings eine Festung, die bis ins Letzte durchdacht ist.",
    "1333 wurde der Hügel zum ersten Mal befestigt. Später baute Toyotomi Hideyoshi hier einen Turm. Ihre heutige Gestalt verdankt die Burg einer Belohnung. Im Jahr 1600 hatte Tokugawa Ieyasu die große Schlacht von Sekigahara gewonnen und war der mächtigste Mann Japans geworden. Er schenkte Himeji seinem Schwiegersohn Ikeda Terumasa. Der riss den alten Turm ab und ließ von 1601 bis 1609 einen viel größeren errichten.",
-   "Wer die Burg stürmen wollte, geriet in ein Labyrinth. Vom ersten Tor zum Hauptturm sind es in gerader Linie nur 130 Meter. Der Weg dorthin windet sich aber über 325 Meter, durch Tore und enge Gänge. Aus fast tausend Schießscharten in den Mauern konnten Verteidiger auf ihn zielen, und aus Luken ließen sich Steine werfen.",
+   "Wer die Burg stürmen wollte, geriet in ein Labyrinth. Vom ersten Tor zum Hauptturm sind es in gerader Linie nur 130 Meter. Der Weg dorthin windet sich aber über 325 Meter, durch Tore und enge Gänge. Aus fast tausend Schießscharten in den Mauern konnten Verteidiger auf die Angreifer zielen, und aus Luken ließen sich Steine werfen.",
    "Erprobt wurde das alles nie. In Himeji gab es keine große Schlacht. Gefährlicher war der Frieden. Nach dem Ende der Samurai-Zeit wollte man die Burg abreißen. Ein Offizier namens Nakamura setzte sich für sie ein.",
    "1945 legten Bomben die Stadt in Trümmer. Eine Brandbombe schlug auch im obersten Stock des Turms ein, aber sie zündete nicht. Auch das schwere Erdbeben von 1995 überstand die Burg fast ohne Schaden. 1993 war sie als eine der ersten Stätten Japans in die Welterbeliste gekommen. Seit einer Restaurierung strahlt sie wieder so weiß wie am Anfang."
   ],
@@ -1943,7 +1943,7 @@
     "Drei Ringe von Gräben umgaben früher die Anlage. Der äußere ist heute verschwunden. Drei kleinere Türme sind durch überdachte Gänge mit dem Hauptturm verbunden."
    ],
    "besonderes": [
-    "Auch auf eine Belagerung war man vorbereitet. Es gab 33 Brunnen und Speicher für Reis. Allein der Salzturm fasste bis zu 3000 Säcke. Einer davon reicht dreißig Meter tief.",
+    "Auch auf eine Belagerung war man vorbereitet. Es gab 33 Brunnen, der tiefste reicht dreißig Meter hinab. Dazu kamen Speicher für Reis und Salz. Allein der Salzturm fasste bis zu 3000 Säcke.",
     "In den oberen Stockwerken sind kleine Kammern versteckt, in denen Krieger auf eingedrungene Feinde lauern konnten. Im ersten Geschoss lagerten 280 Gewehre und 90 Speere.",
     "Auf den Dächern sitzen Fabelwesen halb Fisch, halb Tiger, die Shachi. Sie sollten das Gebäude vor Feuer bewahren.",
     "Um die Burg ranken sich Gespenstergeschichten. In einem der Brunnen soll der Geist der Dienerin Okiku umgehen. Im Hauptturm wohnt der Sage nach das Wesen Osakabehime.",
@@ -1986,7 +1986,7 @@
   "more": {
    "geschichte": [
     "Die Nabatäer ließen sich schon im 4. Jahrhundert v. Chr. in der Gegend nieder. Im 2. Jahrhundert v. Chr. machten sie Petra zu ihrer Hauptstadt. In ihrer eigenen Sprache hieß sie Raqmu.",
-    "Wann genau sie entstand, ist nicht sicher. Meist nimmt man den Beginn des 1. Jahrhunderts n. Chr. an. Von den Funden des Jahres 2024 erhoffen sich die Archäologen genauere Hinweise.",
+    "Wann genau die Khazneh entstand, ist nicht sicher. Meist nimmt man den Beginn des 1. Jahrhunderts n. Chr. an. Von den Funden des Jahres 2024 erhoffen sich die Archäologen genauere Hinweise.",
     "Nach der Eroberung durch Rom hieß das Gebiet Arabia Petraea. 363 zerstörte ein Erdbeben viele Gebäude und die Wasserleitungen.",
     "Als Burckhardt 1812 hierherkam, lag die Blütezeit der Stadt weit mehr als tausend Jahre zurück. In den 1920er-Jahren eröffnete das erste kleine Hotel. 2019 zählte Petra mehr als eine Million Besucher.",
     "2007 wurde die Stadt in einer weltweiten Abstimmung zu einem der „Neuen Sieben Weltwunder“ gewählt."
@@ -2087,15 +2087,15 @@
   "story": [
    "Auf einem Bergrücken in den Anden von Peru steht eine Stadt aus Granit. Sie liegt auf 2430 Metern. Warum baut jemand ausgerechnet hier? Lange wusste das niemand.",
    "Heute halten die meisten Forscher Machu Picchu für einen Landsitz. Er gehörte wohl dem Inka-Herrscher Pachacuti, der im 15. Jahrhundert das Inkareich aufbaute. Für einen Teil des Jahres zog er sich mit seinem Hof hierher zurück. Bis zu 750 Menschen lebten dann in der Stadt. Die meisten von ihnen waren Bedienstete, die aus vielen Gegenden des Reichs stammten.",
-   "Die Inka kannten weder Eisen noch Rad und keine Schrift. Trotzdem fügten sie Steine so genau aneinander, dass keine Messerklinge dazwischenpasst. Mörtel brauchten sie dafür nicht. Rund 200 Gebäude stehen auf Terrassen um einen großen Platz. Kanäle leiteten frisches Wasser von einer Quelle zu sechzehn Brunnen.",
-   "Nur etwa hundert Jahre war Machu Picchu bewohnt. Im 16. Jahrhundert eroberten die Spanier das Inkareich, und der Ort verlor seinen Zweck. In den Berichten der Eroberer kommt er nicht vor. Sie haben ihn offenbar nie gefunden. Auch die Forschung wusste lange nicht, wozu sie gedient hatte.",
+   "Die Inka kannten weder Eisen noch Rad und keine Schrift. Trotzdem fügten sie Steine so genau aneinander, dass keine Messerklinge dazwischenpasst. Mörtel brauchten sie dafür nicht. Rund 200 Gebäude stehen auf Terrassen um einen großen Platz. Die Terrassen bedecken fast fünf Hektar. Kanäle leiteten frisches Wasser von einer Quelle zu sechzehn Brunnen.",
+   "Nur etwa hundert Jahre war Machu Picchu bewohnt. Im 16. Jahrhundert eroberten die Spanier das Inkareich, und der Ort verlor seinen Zweck. In den Berichten der Eroberer spielt er kaum eine Rolle. Auch die Forschung wusste lange nicht, wozu die Stadt gedient hatte.",
    "Ganz vergessen war er nicht. Bauern lebten in der Nähe, und 1902 schrieb der Peruaner Agustín Lizárraga seinen Namen mit Kohle an eine Wand. Weltberühmt machte die Stadt aber erst der Amerikaner Hiram Bingham. Am 24. Juli 1911 führte ihn ein Junge zu den Ruinen. Bingham hielt sie für die letzte Zuflucht der Inka, doch da irrte er sich. Seit 1983 ist Machu Picchu Welterbe. Heute kommen mehr als anderthalb Millionen Besucher im Jahr."
   ],
-  "fun": "Vielleicht hieß die Stadt bei den Inka ganz anders. Forscher vermuten seit 2022, dass ihr Name Huayna Picchu lautete.",
+  "fun": "Vielleicht hieß die Stadt bei den Inka ganz anders. Forscher vermuten, dass ihr Name Huayna Picchu lautete.",
   "more": {
    "geschichte": [
     "Lange stützte man sich beim Alter auf spanische Berichte. Danach kam Pachacuti 1438 an die Macht, und der Bau begann um 1450. 2021 untersuchte ein Team um Richard Burger von der Universität Yale Proben mit der Radiokarbonmethode. Das Ergebnis war eine Überraschung. Die Stadt war schon um 1420 bewohnt, also Jahrzehnte früher.",
-    "Um 1530 bis 1540 endete der normale Betrieb. Spätestens 1572 war Machu Picchu endgültig verlassen.",
+    "Um 1530 bis 1540 endete der normale Betrieb. Noch im 16. Jahrhundert wurde Machu Picchu verlassen.",
     "Bingham kehrte 1912 und 1915 mit Expeditionen zurück. Er ließ Tausende Fundstücke in die USA bringen. Peru forderte sie zurück, und nach langem Streit gab die Universität Yale sie bis 2012 heraus. Sie sind heute in einem Museum in Cusco ausgestellt.",
     "1981 stellte Peru die ganze Umgebung unter Schutz. Weil der Andrang groß ist, gibt es Tageskontingente. Seit 2024 dürfen an gewöhnlichen Tagen 4500 Menschen hinein, in der Hochsaison bis zu 5600."
    ],
@@ -2143,7 +2143,7 @@
    "Im New York der 1920er-Jahre ging es um die Frage, wer das höchste Haus baut. Der Unternehmer John J. Raskob wollte das Chrysler Building übertrumpfen. Ursprünglich war von fünfzig Stockwerken die Rede, dann von sechzig, dann von achtzig. Am Ende kam obendrauf noch eine Spitze. So wurden es 102 Etagen und 381 Meter bis zum Dach.",
    "Den Platz an der Fifth Avenue nahm bis dahin das Waldorf-Astoria ein, das größte Hotel der Welt. Im Oktober 1929 begann der Abriss. Dann kam die Weltwirtschaftskrise. Gebaut wurde trotzdem, und zwar in einem Tempo, das bis heute verblüfft. Bis zu 3400 Menschen arbeiteten gleichzeitig. Das Stahlgerüst wuchs um viereinhalb Stockwerke pro Woche. Zeitweise waren es sogar vierzehn Etagen in zehn Arbeitstagen.",
    "Am 1. Mai 1931 drückte Präsident Hoover in Washington auf einen Knopf, und in New York gingen die Lichter an. Nur 410 Tage hatte der Bau gedauert. Er war billiger geworden als geplant, denn in der Krise waren Material und Arbeitskraft günstig.",
-   "Dieselbe Krise machte aus dem Triumph erst einmal ein Problem. Kaum jemand brauchte Büros. Drei Viertel der Flächen standen anfangs leer, und die New Yorker tauften es „Empty State Building“. Geld brachten vor allem die Besucher, die für einen Dollar die Aussicht genossen. Gewinn machte das Haus erst im Zweiten Weltkrieg.",
+   "Dieselbe Krise machte aus dem Triumph erst einmal ein Problem. Kaum jemand brauchte Büros. Drei Viertel der Flächen standen anfangs leer, und die New Yorker tauften es „Empty State Building“. Geld brachten vor allem die Besucher, die für einen Dollar die Aussicht genossen. Gewinn machte das Haus erst viele Jahre später.",
    "Fast vierzig Jahre blieb es das höchste Gebäude der Erde, bis 1970 das World Trade Center vorbeizog. Berühmt war es da längst, nicht zuletzt durch einen Riesenaffen, der 1933 im Film „King Kong“ an ihm hochkletterte. Rund vier Millionen Menschen fahren jedes Jahr hinauf."
   ],
   "fun": "Die Spitze sollte ein Ankermast für Luftschiffe sein. Passagiere wären dann in sieben Minuten auf der Straße gewesen. Der Wind machte den Plan zunichte.",
@@ -2198,7 +2198,7 @@
    "Als Severance seine Pläne auf 927 Fuß aufstockt, glaubt er sich am Ziel. Doch Van Alen hat eine List vorbereitet. In seinem Turm lässt er heimlich eine Nadel aus Stahl zusammensetzen, 27 Tonnen schwer und 56 Meter lang. Am 23. Oktober 1929 schiebt sie sich durch das Dach nach oben. Nach rund neunzig Minuten sitzt sie fest. Das Chrysler Building misst nun 319 Meter. Kein von Menschen errichtetes Bauwerk ist höher. Es ist das erste überhaupt, das mehr als 1000 Fuß misst.",
    "Lange währte der Triumph nicht. Elf Monate nach der Eröffnung im Mai 1930 zog das Empire State Building vorbei. Der schönere von beiden ist für viele trotzdem der Turm mit der silbernen Krone. Sieben Bögen staffeln sich dort übereinander wie Sonnenstrahlen.",
    "Das Haus feiert das Auto. An den Ecken im 31. Stock sitzen riesige Nachbildungen von Kühlerdeckeln, ein Fries zeigt Räder. Weiter oben recken Adler aus Stahl ihre Köpfe über die Straße.",
-   "Chrysler bezahlte alles aus eigener Tasche, als Erbe für seine Kinder. Mit seinem Architekten zerstritt er sich dabei. Van Alen musste sein Honorar einklagen und seiner Karriere schadete das sehr. Auch die Kritiken waren am Anfang gemischt. Heute gilt er als Inbegriff des Art déco. Als amerikanische Architekten 2007 nach den Lieblingsbauten des Landes fragten, landete er unter den ersten zehn."
+   "Chrysler bezahlte alles aus eigener Tasche, als Erbe für seine Kinder. Mit seinem Architekten zerstritt er sich dabei. Van Alen musste sein Honorar einklagen und seiner Karriere schadete das sehr. Auch die Kritiken waren am Anfang gemischt. Heute gilt das Hochhaus als Inbegriff des Art déco. Als amerikanische Architekten 2007 nach den Lieblingsbauten des Landes fragten, landete es unter den ersten zehn."
   ],
   "fun": "Bis heute ist es das höchste Gebäude der Welt aus Ziegeln, allerdings mit einem Skelett aus Stahl. Rund 3,8 Millionen Stück wurden vermauert.",
   "more": {
@@ -2370,7 +2370,7 @@
     "Die Berliner Philharmoniker wurden 1882 gegründet. Sechs Jahre später baute Franz Schwechten die Rollschuhbahn an der Bernburger Straße zum Konzertsaal um. Am 30. Januar 1944 ging er unter.",
     "Schon 1920 hatte Scharoun einen Theaterraum beschrieben, in dem die Zuschauer im Kreis um die Bühne sitzen. Rund 35 Jahre später konnte er den Gedanken verwirklichen. Ein Verein von Freunden der Philharmonie hatte sich für den Neubau starkgemacht.",
     "Im September 1960 legten Scharoun, Karajan und der Bürgermeister Willy Brandt den Grundstein. Die Bauzeit betrug 37 Monate, die Kosten lagen bei rund 17 Millionen Mark. Es war das erste Gebäude des neuen Kulturforums.",
-    "Von 1984 bis 1987 kam nebenan der Kammermusiksaal mit 1180 Plätzen hinzu. Edgar Wisniewski baute ihn nach dessen Skizze.",
+    "Von 1984 bis 1987 kam nebenan der Kammermusiksaal mit 1180 Plätzen hinzu. Edgar Wisniewski baute ihn nach einer Skizze Scharouns.",
     "Am 20. Mai 2008 brannte es nach Schweißarbeiten unter dem Dach. Schon Anfang Juni gab es wieder Konzerte."
    ],
    "bauweise": [
@@ -2384,7 +2384,7 @@
     "Farbige Fenster tauchen das Foyer je nach Wetter in anderes Licht. Auf dem Dach steht die Figur eines Phönix von Hans Uhlmann. Eine weitere Skulptur von Gerhard Marcks stellt den Sänger Orpheus dar.",
     "Die Orgel stammt von 1965 und wurde zuletzt 2012 erweitert.",
     "Weil das Publikum rund um das Orchester sitzt statt davor, hat man den Saal auch demokratisch genannt. Sogar hinter den Musikern gibt es Plätze.",
-    "Die Philharmonie gilt vielen als sein Lebenswerk. Die Form war so ungewöhnlich, dass sie lange umstritten blieb. Heute ist sie eines der Wahrzeichen Berlins."
+    "Die Philharmonie gilt vielen als Scharouns Lebenswerk. Die Form war so ungewöhnlich, dass sie lange umstritten blieb. Heute ist sie eines der Wahrzeichen Berlins."
    ]
   },
   "sources": [
@@ -2414,7 +2414,7 @@
   "teaser": "1344 begonnen, 1929 vollendet: Der Prager Dom brauchte fast 600 Jahre – und man sieht ihm die Naht kaum an.",
   "story": [
    "1344 wurde Prag Erzbistum. Dafür sollte eine neue, große Kathedrale entstehen. Der böhmische König Johann legte den Grundstein, sein Sohn Karl trieb das Werk voran. Der neue Dom entstand mitten in der Burg, hoch über der Stadt.",
-   "Er holte Matthias von Arras aus Avignon. Der Franzose begann den Chor im Stil seiner Heimat, starb aber schon 1352. Sein Nachfolger war erst 23 Jahre alt und kam aus Schwaben: Peter Parler. Er hielt sich nicht an die Regeln. Über dem Chor spannte er ein Gewölbe, dessen Rippen sich kreuzen wie ein Netz. Das war etwas ganz Neues.",
+   "Karl holte Matthias von Arras aus Avignon. Der Franzose begann den Chor im Stil seiner Heimat, starb aber schon 1352. Sein Nachfolger war erst 23 Jahre alt und kam aus Schwaben: Peter Parler. Er hielt sich nicht an die Regeln. Über dem Chor spannte er ein Gewölbe, dessen Rippen sich kreuzen wie ein Netz. Das war etwas ganz Neues.",
    "Parlers Schatzkammer ist die Wenzelskapelle. Dort liegt der heilige Wenzel begraben, der wichtigste Patron des Landes. Er hatte im 10. Jahrhundert an dieser Stelle die erste Kirche gegründet. Mehr als 1300 geschliffene Halbedelsteine funkeln an den Wänden. Die Kapelle gilt als das Herz des ganzen Doms.",
    "Als Parler Ende des 14. Jahrhunderts starb, stand nur der östliche Teil. Dann kamen die Hussitenkriege, später Brände und Geldnot. Jahrhundertelang blieb der Dom unvollendet. Erst im 19. Jahrhundert wurde weitergebaut. 1873 übernahm Josef Mocker die Leitung und orientierte sich an Parlers Ideen. Zum tausendsten Todestag des heiligen Wenzel, 1929, war der Dom vollendet. Am Ende arbeiteten auch moderne Künstler wie Alfons Mucha an den Fenstern mit.",
    "Hier wurden Könige gekrönt und begraben, hier liegen die böhmischen Kronjuwelen. Eine Tür mit sieben Schlössern schützt sie. Bis heute ist der Veitsdom die wichtigste Kirche des Landes und ein Zeichen für die ganze Nation. Der Dom selbst ist 124 Meter lang."
@@ -2430,7 +2430,7 @@
    "bauweise": [
     "Der Dom ist 124 Meter lang und 60 Meter breit, sein Gewölbe erreicht gut 33 Meter. Der Südturm misst fast 103 Meter, die beiden Türme an der Westseite 82 Meter.",
     "Wer genau hinsieht, erkennt zwei Handschriften. Matthias von Arras baute den Chor mit einem Kranz von Kapellen, wie in Frankreich üblich. Parler ging eigene Wege. Bei seinen Netzgewölben laufen die Rippen doppelt und schräg über die Decke.",
-    "Von Parlers Zeit stammen auch die Goldene Pforte auf der Südseite und der untere Teil des großen Turms.",
+    "Aus Parlers Zeit stammen auch die Goldene Pforte auf der Südseite und der untere Teil des großen Turms.",
     "Das Langhaus und die Westfassade wirken mittelalterlich, sind aber kaum mehr als hundert Jahre alt. Mocker führte weiter, was Parler begonnen hatte. Die Figuren und die Ausstattung stammen zum Teil sogar erst aus den 1920er-Jahren. An der Fassade arbeitete damals Vojtěch Sucharda, der später auch die Apostel der Prager Rathausuhr schnitzte."
    ],
    "besonderes": [
@@ -2572,7 +2572,7 @@
  "teynkirche": {
   "teaser": "Zwei Türme wie aus dem Märchen – und ein Dach, dessen Holz zuerst zum Galgen wurde.",
   "story": [
-   "Hinter dem Altstädter Ring in Prag lag im Mittelalter ein Hof, in dem fremde Kaufleute ihre Waren verzollten, der Teyn. Für sie gab es dort schon im 11. Jahrhundert eine Kirche. Mitte des 14. Jahrhunderts begannen reiche Bürger und Händler mit einem Neubau, so groß, dass er zur Hauptkirche der Altstadt wurde.",
+   "Hinter dem Altstädter Ring in Prag lag im Mittelalter ein Hof, in dem fremde Kaufleute ihre Waren verzollten, der Teyn. Für sie gab es dort schon im 11. oder 12. Jahrhundert eine Kirche. Mitte des 14. Jahrhunderts begannen reiche Bürger und Händler mit einem Neubau, so groß, dass er zur Hauptkirche der Altstadt wurde.",
    "Bald predigten hier Männer, die der Kirche Korruption vorwarfen. In den Hussitenkriegen wurde die Teynkirche zu einem Zentrum der Anhänger von Jan Hus. Jan Rokycana war hier Pfarrer. Er war der gewählte Erzbischof der Hussiten.",
    "Zu dieser Zeit fehlte der Kirche noch das Dach. Das Holz lag bereit, doch König Sigismund ließ daraus Galgen bauen. Auf dem Altstädter Ring wurden der hussitische Hauptmann Jan Roháč und rund fünfzig seiner Leute hingerichtet. Etwa zwanzig Jahre später kam neues Holz. Es war für die Tribünen einer Königshochzeit gedacht, aber der junge König Ladislaus starb vorher.",
    "Unter König Georg von Podiebrad wurden der Giebel und der nördliche Turm vollendet. Am Giebel prangten sein Bild und ein großer vergoldeter Kelch, das Zeichen der Hussiten. Nach deren Niederlage kam er 1626 weg. An seine Stelle trat eine Madonna. Ihr Strahlenkranz wurde aus dem Gold des Kelchs gemacht.",
@@ -2589,7 +2589,7 @@
    "bauweise": [
     "Die Kirche ist eine Basilika mit drei Schiffen. Sie ist 52 Meter lang und 28 Meter breit. Für das Mittelschiff werden 44 Meter Höhe angegeben, für die Seitenschiffe 24. Vorn erheben sich zwei Türme, hinten schließen drei Chöre an.",
     "Am Bau beteiligt war die Werkstatt von Peter Parler, der den Bau stark prägte. Aus ihr stammt das Nordportal mit Szenen aus der Leidensgeschichte Jesu. Das Original des Bogenfelds hängt heute in der Prager Nationalgalerie, an der Kirche ist eine Kopie zu sehen.",
-    "Das große Westfenster zwischen den Türmen ist 38 Meter hoch. Die Mauern bestehen überwiegend aus Schiefer, die Säulen, Bögen und Verzierungen aus Sandstein.",
+    "Das große Westfenster zwischen den Türmen ist 28 Meter hoch. Die Mauern bestehen überwiegend aus Schiefer, die Säulen, Bögen und Verzierungen aus Sandstein.",
     "Jeder Turm trägt einen achteckigen Helm. Um ihn stehen acht kleinere Türmchen in zwei Reihen übereinander.",
     "Während außen die Gotik herrscht, ist der Innenraum vor allem barock. Neunzehn Altäre stehen in der Kirche. Die Bilder am Hochaltar von 1649 malte Karel Škréta."
    ],
@@ -2891,7 +2891,7 @@
   "story": [
    "Kaiser Matthias soll auf der Jagd eine Quelle entdeckt und ausgerufen haben: „Welch schöner Brunn!“ Ob die Geschichte stimmt, weiß niemand. Der Name Schönbrunn ist jedenfalls seit 1642 belegt. Damals stand hier ein Lustschloss, das im Türkenkrieg von 1683 schwer beschädigt wurde.",
    "Für den Neubau zeichnete Johann Bernhard Fischer von Erlach zunächst einen Traum. Seine Anlage auf dem Hügel hätte sogar Versailles in den Schatten gestellt. Sie war unbezahlbar. Gebaut wurde ab 1696 eine kleinere Fassung unten in der Ebene, ein Jagdschloss für den Thronfolger Joseph. Im Jahr des Baubeginns wurde der Architekt in den Adelsstand erhoben.",
-   "Zu dem Schönbrunn, das wir kennen, machte es eine Frau. Maria Theresia bekam das Anwesen von ihrem Vater und erklärte es 1743 zu ihrer Sommerresidenz. Der Architekt Nikolaus Pacassi baute es für die Kaiserin um, setzte ein Geschoss auf und stattete die Räume im heiteren Stil des Rokoko aus. Hier wurde regiert, gefeiert und Musik gemacht. Im Spiegelsaal spielte der sechsjährige Mozart für die Kaiserin. Auf dem Hügel hinter dem Park erinnert seit 1775 die Gloriette an einen Sieg ihrer Truppen.",
+   "Zu dem Schönbrunn, das wir kennen, machte es eine Frau. Maria Theresia bekam das Anwesen von ihrem Vater und erklärte es 1743 zu ihrer Sommerresidenz. Der Architekt Nikolaus Pacassi baute es für die Kaiserin um, setzte ein Geschoss auf und stattete die Räume im heiteren Stil des Rokoko aus. Hier wurde regiert, gefeiert und Musik gemacht. Vermutlich im Spiegelsaal spielte der sechsjährige Mozart für die Kaiserin. Auf dem Hügel hinter dem Park erinnert seit 1775 die Gloriette an einen Sieg ihrer Truppen.",
    "Danach schrieb das Schloss weiter Weltgeschichte. Napoleon wohnte zweimal darin, 1805 und 1809. Kaiser Franz Joseph wurde 1830 in Schönbrunn geboren und starb dort 1916. Zwei Jahre später unterschrieb sein Nachfolger Karl hier den Verzicht auf die Regierung. Die Monarchie war zu Ende. 1961 trafen sich hier John F. Kennedy und Nikita Chruschtschow.",
    "Heute gehört das Schloss mit seinen 1441 Räumen zu den beliebtesten Zielen in Wien. Zusammen mit dem Park wurde es 1996 in die Liste des Welterbes der UNESCO aufgenommen."
   ],
@@ -3066,8 +3066,8 @@
    "bauweise": [
     "Bähr baute für eine evangelische Gemeinde in einer rasch wachsenden Stadt, und das auf einem vergleichsweise kleinen Grundstück. Er ging deshalb in die Höhe. Mit ihrer Anlage drückte die Kirche auch das neue Selbstverständnis des protestantischen Gottesdienstes aus.",
     "Die Kuppel leitet ihr gewaltiges Gewicht auf acht Pfeiler ab. Für die Zeit war das ein Wagnis, und das Projekt wurde von Anfang an heftig diskutiert. Beim Wiederaufbau hätte man sie einfacher in Beton gießen können. Baudirektor Eberhard Burger lehnte das ab. Sie sollte wieder ganz aus Stein sein.",
-    "Vor dem Neubau stand Detektivarbeit. Die geborgenen Steine wurden untersucht, nummeriert und in Regalen gelagert. Mithilfe von Computern und alten Fotos suchte man seinen ursprünglichen Platz. Tausende konnten wieder eingesetzt werden. Als Grundlage dienten auch genaue Zeichnungen, die ein Architekt Ende der 1950er-Jahre angefertigt hatte.",
-    "Seit dem Jahr 2000 schloss sich die innere Kuppel wieder, 2004 war das Äußere fertig."
+    "Vor dem Neubau stand Detektivarbeit. Die geborgenen Steine wurden untersucht, nummeriert und in Regalen gelagert. Mithilfe von Computern und alten Fotos suchte man ihren ursprünglichen Platz. Tausende konnten wieder eingesetzt werden. Als Grundlage dienten auch genaue Zeichnungen, die ein Architekt Ende der 1950er-Jahre angefertigt hatte.",
+    "Im Jahr 2000 war die innere Kuppel wieder geschlossen, 2004 das Äußere fertig."
    ],
    "besonderes": [
     "Der Altar überstand den Einsturz erstaunlich gut. Rund 2000 Bruchstücke wurden gereinigt und wieder zusammengefügt. Er gehört damit zu den Teilen der Kirche, in denen besonders viel vom Original steckt.",
@@ -3163,7 +3163,7 @@
   "teaser": "Ein Schmuckkasten für eine Dornenkrone: Die Reliquie kostete dreimal so viel wie die Kapelle.",
   "story": [
    "Im 13. Jahrhundert brauchte der Kaiser von Konstantinopel dringend Geld. Er besaß etwas, das für die Christen unbezahlbar war: die Dornenkrone, die Jesus getragen haben soll. Sie lag als Pfand bei Kaufleuten in Venedig. König Ludwig IX. von Frankreich löste sie 1239 für 135.000 Livres aus. Das war mehr als die Hälfte dessen, was er in einem Jahr einnahm.",
-   "Für diesen Schatz wollte er einen würdigen Rahmen, mitten in seinem Palast auf der Pariser Île de la Cité. In nur etwa sieben Jahren entstand eine Kapelle auf zwei Stockwerken. Die untere war für die Bewohner des Palasts, die obere für den König, seine Familie und die Reliquien.",
+   "Für diesen Schatz wollte er einen würdigen Rahmen, mitten in seinem Palast auf der Pariser Île de la Cité. In weniger als zehn Jahren entstand eine Kapelle auf zwei Stockwerken. Die untere war für die Bewohner des Palasts, die obere für den König, seine Familie und die Reliquien.",
    "Wer aus dem niedrigen, dunkleren Raum unten hinaufsteigt, steht plötzlich in farbigem Licht. Die obere Kapelle scheint keine Wände zu haben. Fünfzehn Fenster, jedes rund fünfzehn Meter hoch, füllen fast die ganze Fläche. Dazwischen stehen nur schlanke Bündel von Säulen. In 1113 Szenen erzählt das Glas die biblische Geschichte von der Schöpfung an. Ganz am Ende kommen die Reliquien in Paris an. Kräftiges Blau und Rot bestimmen den Raum.",
    "Am 26. April 1248 wurde die Kapelle geweiht. Kurz darauf brach Ludwig zu einem Kreuzzug auf und geriet in Gefangenschaft. Später sprach ihn die Kirche heilig.",
    "In der Revolution wurde aus dem Heiligtum ein Getreidelager. Die Turmspitze wurde abgerissen, die Behälter der Reliquien schmolz man ein. Doch rund zwei Drittel der Fenster überlebten. Im 19. Jahrhundert wurde die Kapelle aufwendig restauriert. Die Dornenkrone gehört heute zum Schatz von Notre-Dame. Beim Brand der Kathedrale im Jahr 2019 wurde sie gerettet."
@@ -3267,7 +3267,7 @@
   "teaser": "Karl der Große holte Rom nach Aachen: ein Achteck, in dem sechs Jahrhunderte lang Könige gekrönt wurden.",
   "story": [
    "Um 795 machte Karl der Große Aachen zum Mittelpunkt seines Reichs. Zu einem Herrscher seines Rangs gehörte eine Kirche, die an die Kaiser der Antike erinnert. Er ließ sie dort errichten, wo die Römer ihre warmen Bäder gehabt hatten. Um 803 war sie fertig. Als Baumeister wird Odo von Metz genannt.",
-   "Ihr Kern ist ein Achteck mit einer Kuppel in 31 Metern Höhe. So etwas hatte nördlich der Alpen seit dem Ende der Antike niemand gewagt, und über zweihundert Jahre lang wurde es dort nicht übertroffen. Vorbilder waren Kirchen in Ravenna, Rom und Konstantinopel. Die kostbaren Säulen waren schon damals alt. Sie stammen aus antiken Gebäuden in Italien, Griechenland und Ägypten. Von außen umgibt es ein Kranz mit sechzehn Ecken.",
+   "Ihr Kern ist ein Achteck mit einer Kuppel in 31 Metern Höhe. So etwas hatte nördlich der Alpen seit dem Ende der Antike niemand gewagt, und über zweihundert Jahre lang wurde es dort nicht übertroffen. Vorbilder waren Kirchen in Ravenna, Rom und Konstantinopel. Die kostbaren Säulen waren schon damals alt. Sie stammen aus antiken Gebäuden in Italien, Griechenland und Ägypten. Von außen umgibt das Achteck ein Kranz mit sechzehn Ecken.",
    "814 starb Karl und wurde in seiner Kirche begraben. Von da an wollten andere in seiner Nähe sein. Zwischen 936 und 1531 wurden hier rund dreißig deutsche Könige gekrönt. Auf der Empore steht noch der schlichte Marmorthron, den man mit Karl verbindet.",
    "Dazu kamen die Pilger. Der Dom besitzt alte Stoffe, die als Reliquien verehrt werden, darunter ein Tuch, das Jesus getragen haben soll. Seit dem 14. Jahrhundert werden sie alle sieben Jahre gezeigt. Für die vielen Menschen wurde der alte Bau zu klein. So entstand bis 1414 die gotische Chorhalle, ein Raum fast ganz aus Glas, 32 Meter hoch. Der Bau dauerte fast sechzig Jahre.",
    "Im Goldenen Karlsschrein ruhen die Gebeine des Kaisers bis heute. 1978 nahm die UNESCO den Dom als erstes deutsches Denkmal in ihre neue Welterbeliste auf. Er war weltweit unter den ersten zwölf Stätten."
@@ -3386,7 +3386,7 @@
   "more": {
    "geschichte": [
     "Ursprünglich gab es zwei Burgen am Berg. Die obere ist verschwunden, aus der unteren wurde das Schloss. Um 1400 ließ König Ruprecht sie zur Residenz ausbauen. Kurfürst Ludwig V. verstärkte im 16. Jahrhundert die Befestigungen, unter ihm entstand der Dicke Turm mit sieben Meter starken Mauern.",
-    "1518 war Martin Luther zu Besuch und berichtete davon in einem Brief. Im Dreißigjährigen Krieg wurde sie mehrfach erobert, zuerst 1622 von Tilly.",
+    "1518 war Martin Luther zu Besuch und berichtete davon in einem Brief. Im Dreißigjährigen Krieg wurde das Schloss mehrfach erobert, zuerst 1622 von Tilly.",
     "Am 2. März 1689 brannten die Franzosen Schloss und Stadt an, am 6. September 1693 folgte die Sprengung. 1720 verlegte Kurfürst Karl Philipp seinen Hof nach Mannheim. Als Karl Theodor 1764 zu Besuch war, schlug der Blitz ein.",
     "Im 19. Jahrhundert entbrannte ein Streit, der weit über Heidelberg hinaus wirkte: Soll man eine Ruine wieder aufbauen? 1897 bis 1900 stellte der Architekt Carl Schäfer den Friedrichsbau wieder her und erntete viel Kritik. Dabei blieb es dann."
    ],
@@ -3502,7 +3502,7 @@
    ],
    "bauweise": [
     "Schweres Gerät ließ sich kaum auf den Hügel bringen, deshalb nutzte man, was da war. Für die Wände verwendete man Steine der zerstörten Kapelle. Weil die Mauern gebogen sind, stehen sie stabil, ohne dass sie außen gestützt werden müssen. Zum Schluss wurden sie mit Spritzbeton überzogen und weiß gestrichen.",
-    "Anders ist die Südwand gebaut. Sie sieht am massivsten aus, ist aber weitgehend hohl. Am östlichen Ende läuft sie fast spitz zu, nach Westen wächst sie auf bis zu drei Meter Dicke. Das Dach liegt gar nicht auf ihr. In den Wänden verstecken sich Stützen aus Beton, die seine Last tragen.",
+    "Anders ist die Südwand gebaut. Sie sieht am massivsten aus, ist aber keine volle Mauer aus Beton. Am östlichen Ende läuft sie fast spitz zu, nach Westen wächst sie auf bis zu drei Meter Dicke. Das Dach liegt gar nicht auf ihr. In den Wänden verstecken sich Stützen aus Beton, die seine Last tragen.",
     "Auch das Dach selbst ist innen hohl. Es besteht aus zwei dünnen Schalen aus Beton, zwischen denen gut zwei Meter Luft liegen. Außen ist es mit Aluminium gedeckt. An der Unterseite sieht man noch den Abdruck der Bretter, in die der Beton gegossen wurde.",
     "Zwischen Dach und Mauer blieben einige Zentimeter frei. Dieser Lichtstreifen macht sichtbar, dass die Wand das Dach nicht trägt."
    ],
@@ -3866,7 +3866,7 @@
    "330 v. Chr. nahm Alexander der Große die Stadt ein. Seine Soldaten plünderten die Schätze, dann gingen die Paläste in Flammen auf. War es Rache für das von den Persern zerstörte Athen? Oder eine Tat im Rausch nach einem Festmahl? Schon in der Antike wurde darüber gestritten.",
    "Was nicht aus Holz war, blieb stehen. Jahrhundertelang rätselten Reisende über die Ruinen, bis man sie 1618 richtig zuordnete. Ab den 1930er-Jahren gruben Forscher aus Chicago systematisch. Seit 1979 gehört Persepolis zum Welterbe der UNESCO, und noch immer stehen einige der mächtigen Säulen des Apadana aufrecht."
   ],
-  "fun": "Das Feuer zerstörte nicht nur: Eine einstürzende Mauer begrub ein Archiv aus Tontafeln und bewahrte es so für die Nachwelt.",
+  "fun": "Das Feuer zerstörte nicht nur: Vermutlich begrub eine einstürzende Mauer ein Archiv aus Tontafeln und bewahrte es so für die Nachwelt.",
   "more": {
    "geschichte": [
     "Die frühesten Reste werden um 515 v. Chr. datiert. Vielleicht hatte schon Kyros der Große den Platz ausgesucht, gebaut hat ihn Dareios. Xerxes vollendete das Apadana und errichtete das Tor aller Länder. Die Halle der hundert Säulen begann er, fertig wurde sie unter Artaxerxes I.",
@@ -4035,7 +4035,7 @@
     "Die goldene Außenhaut hat sich mehrfach geändert. Lange war die Kuppel mit Blei gedeckt. Seit den Arbeiten um 1960 liegen darauf vergoldete Metallplatten."
    ],
    "besonderes": [
-    "Die Mosaike bedecken etwa 1200 Quadratmeter. Ihre Motive verbinden zwei Welten: Ranken und Gefäße kommen aus der byzantinischen Kunst, andere Muster an die Kunst der persischen Sasaniden. Dargestellt sind auch hängende Kronen und Schmuck. Vieles davon stammt noch aus der Entstehungszeit oder folgt den alten Vorlagen.",
+    "Die Mosaike bedecken etwa 1200 Quadratmeter. Ihre Motive verbinden zwei Welten: Ranken und Gefäße kommen aus der byzantinischen Kunst, andere Muster aus der Kunst der persischen Sasaniden. Dargestellt sind auch hängende Kronen und Schmuck. Vieles davon stammt noch aus der Entstehungszeit oder folgt den alten Vorlagen.",
     "Über den Bögen läuft ein langes Schriftband. Es enthält Verse aus dem Koran, darunter solche, die sich mit Jesus befassen. Er wird darin als Prophet geachtet, aber nicht als Sohn Gottes. In einer Stadt voller Kirchen war das eine deutliche Aussage.",
     "Auch die Fassade war einmal mit Mosaiken bedeckt. Süleyman ließ sie ab etwa 1545 durch Kacheln ersetzen. Was man heute sieht, ist allerdings zum großen Teil jünger: Um 1960 wurden viele Stücke durch Kopien aus Italien ausgetauscht.",
     "In der Zeit der Kreuzfahrer betreuten Augustiner den Bau. Die Templer nannten ihn „Templum Domini“, Tempel des Herrn. Mit Saladin kam 1187 der Halbmond zurück auf die Kuppel, wo zuvor ein Kreuz gestanden hatte."
@@ -4662,7 +4662,7 @@
     "Preußen hatte ab 1815 große Kunstsammlungen gekauft, darunter 1815 Teile der Sammlung Giustiniani und 1821 die Bilder des Kaufmanns Edward Solly. Dafür brauchte es ein eigenes Haus. Schinkel sah sich Museen in Paris und London an und legte um 1823 seine Pläne vor.",
     "Was gezeigt werden durfte, entschied eine Kommission unter Wilhelm von Humboldt. Sie wollte nur hohe Kunst: antike Skulpturen und Gemälde. Völkerkundliche und vorgeschichtliche Funde kamen zunächst ins Schloss Monbijou.",
     "In der Zeit des Nationalsozialismus wurde der Lustgarten zum Aufmarschplatz, und die Säulenfront diente als Kulisse für Kundgebungen. Um 1942 lagerte man die Antiken aus. Bomben beschädigten den Bau 1941 und 1943, der Brand am 8. Mai 1945 zerstörte ihn schwer.",
-    "Der Wiederaufbau ab 1951 hielt sich weitgehend an das Original, verzichtete aber auf Reste der Wandbilder und auf den Übergang zum Neuen Museum. Eine umfassende Sanierung wurde 1998 beauftragt. Vorgezogen wurden bisher unter anderem die Freitreppe 2007 und die Kuppel der Rotunde 2009."
+    "Der Wiederaufbau ab 1951 hielt sich weitgehend an das Original, verzichtete aber auf Reste der Wandbilder und auf den Übergang zum Neuen Museum. Mit Plänen für eine umfassende Sanierung wurde 1998 ein Architekturbüro beauftragt. Vorgezogen wurden bisher unter anderem die Freitreppe 2007 und die Kuppel der Rotunde 2009."
    ],
    "bauweise": [
     "Der Baugrund war schwierig. Quer über das Gelände lief früher ein Kanal zwischen Spree und Kupfergraben. Rund 3000 Pfähle aus Kiefernholz wurden in die Erde getrieben, auf ihnen ruht das Museum. Im Berliner Kupferstichkabinett sind Schinkels Pläne für diese Pfahlgründung erhalten.",
@@ -4864,7 +4864,7 @@
    "Die Fassade wogt um die Straßenecke wie eine Klippe, die das Meer geformt hat. Vor den Fenstern ranken sich Gitter aus Eisen. Viele in der Stadt spotteten darüber. Sie nannten das Haus „La Pedrera“, den Steinbruch, und Karikaturisten zeichneten es als Garage für Luftschiffe. Auch auf dem Dach und im Inneren setzt sich die Bewegung fort.",
    "Auch die Stadt machte Ärger. Ein Pfeiler ragte zu weit auf den Gehweg, das Haus war zu hoch und zu groß. Eine hohe Strafe drohte, sogar vom Abriss des Dachgeschosses war die Rede. Am Ende erklärte die Verwaltung das Gebäude zu einem Monument, für das die üblichen Regeln nicht gelten.",
    "Mit den Bauherren kam es ebenfalls zum Bruch. Gaudí musste sein Honorar einklagen. Er gewann und gab das Geld für wohltätige Zwecke. Danach baute er kein Wohnhaus mehr und widmete sich ganz der Sagrada Família.",
-   "1912 war das Haus fertig. Seine wahre Schönheit zeigt sich auf dem Dach. Dort stehen Schornsteine und Treppentürme wie steinerne Wächter, manche mit Scherben verkleidet. Man geht zwischen ihnen auf und ab wie in einer hügeligen Landschaft. 1984 nahm die UNESCO das Haus in ihre Welterbeliste auf. Aus dem Spottnamen ist längst ein Ehrentitel geworden. Das Dachgeschoss darunter ruht auf 270 Bögen aus Ziegeln."
+   "1912 war das Haus auch offiziell fertig. Seine wahre Schönheit zeigt sich auf dem Dach. Dort stehen Schornsteine und Treppentürme wie steinerne Wächter, manche mit Scherben verkleidet. Man geht zwischen ihnen auf und ab wie in einer hügeligen Landschaft. 1984 nahm die UNESCO das Haus in ihre Welterbeliste auf. Aus dem Spottnamen ist längst ein Ehrentitel geworden. Das Dachgeschoss darunter ruht auf 270 Bögen aus Ziegeln."
   ],
   "fun": "Einer der Schornsteine auf dem Dach ist mit Scherben von Champagnerflaschen verkleidet.",
   "more": {

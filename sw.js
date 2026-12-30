@@ -2,7 +2,7 @@
    Fotos beim Ansehen oder über die Einstellung "Fotos laden". Version und Pfad stehen in der Adresse dieser Datei. */
 var Q=new URL(self.location.href).searchParams,V=Q.get('v')||'0',P=Q.get('p')||'';
 var CACHE='baukunst-'+V,IMG='baukunst-img',FONT='baukunst-fonts';
-var FILES=['./','index.html','styles.css?v='+V,'app.js?v='+V].concat(['buildings','architects','models','texts.de','texts.en','texts.es','texts.fr'].map(function(n){return P+n+'.json?v='+V;}),[P+'world.json?v='+V],['font-sans-latin','font-sans-latin-ext','font-serif-latin','font-serif-latin-ext'].map(function(n){return n+'.woff2';}));
+var FILES=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png','apple-touch-icon.png','styles.css?v='+V,'app.js?v='+V].concat(['buildings','architects','models','texts.de','texts.en','texts.es','texts.fr','photos','arch.de'].map(function(n){return P+n+'.json?v='+V;}),[P+'world.json?v='+V],['font-sans-latin','font-sans-latin-ext','font-serif-latin','font-serif-latin-ext'].map(function(n){return n+'.woff2';}));
 self.addEventListener('install',function(e){
  e.waitUntil(caches.open(CACHE).then(function(c){
   return Promise.all(FILES.map(function(u){return fetch(u,{cache:'reload'}).then(function(r){if(r.ok)return c.put(u,r);}).catch(function(){});}));
@@ -26,7 +26,7 @@ self.addEventListener('fetch',function(e){
   e.respondWith(fromCache(r,CACHE).then(function(m){return m||fetch(r).then(function(res){if(res.ok){var cp=res.clone();caches.open(CACHE).then(function(c){c.put(r,cp);});}return res;});}));
   return;
  }
- if(u.hostname==='upload.wikimedia.org'){
+ if(u.hostname==='upload.wikimedia.org'||u.hostname==='thumb.wikimedia.org'){
   e.respondWith(fromCache(r.url,IMG).then(function(m){
    if(m)return m;
    return fetch(r.url,{mode:'cors',credentials:'omit'}).then(function(res){if(res.ok){var cp=res.clone();caches.open(IMG).then(function(c){c.put(r.url,cp);});}return res;}).catch(function(){return fetch(r);});

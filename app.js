@@ -1,4 +1,4 @@
-var APP_VERSION='0.9.8';
+var APP_VERSION='0.12.0';
 var DP='';
 function detectLang(){var l='de';try{var s=JSON.parse(localStorage.getItem('baukunst-v2')||'{}');if(s.lang){return s.lang;}var n=((navigator.languages&&navigator.languages[0])||navigator.language||'de').slice(0,2).toLowerCase();if(['de','en','es','fr'].indexOf(n)>=0){l=n;}}catch(e){}return l;}
 function start(GEN,GENA,MOD,TXT,TXL,LANG){
@@ -38,7 +38,7 @@ ST=ST.concat([
  B.push(g);
 });
 (GENA||[]).forEach(function(a,i){
- P.push({id:a.id,name:a.name,role:a.role||'Architekt',epoch:a.epoch||'',years:a.years||'',bio:a.bio||'',works:a.works||[],b:a.works||[],
+ P.push({id:a.id,name:a.name,role:(a.info&&a.info.role)||a.role||'Architekt',info:a.info||null,epoch:a.epoch||'',years:(a.info&&a.info.years)||a.years||'',bio:a.bio||'',works:a.works||[],b:a.works||[],
   portrait:{tone:TONES[i%TONES.length]},img:a.img?a.img.url:null,imgInfo:a.img||null});
 });
 ST=ST.filter(function(s){return B.some(function(b){return b.styles.indexOf(s.k)>=0;});});
@@ -82,7 +82,7 @@ function heartI(){return '<svg viewBox="0 0 24 24" aria-hidden="true">'+I.favori
 var KEY='baukunst-v2',store={fav:{},seen:{},want:{},boards:{},notes:{},theme:'system',text:'std',gs:'a'};
 try{var raw=localStorage.getItem(KEY);if(raw){store=Object.assign(store,JSON.parse(raw));}}catch(e){}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(store));}catch(e){}}
-function applyPrefs(){var r=document.documentElement;if(store.theme==='system'){r.removeAttribute('data-theme');}else{r.setAttribute('data-theme',store.theme);}r.style.setProperty('--fs',store.text==='large'?'1.16':'1');}
+function applyPrefs(){var r=document.documentElement;if(store.theme==='system'){r.removeAttribute('data-theme');}else{r.setAttribute('data-theme',store.theme);}r.style.setProperty('--fs',({small:'.9',large:'1.16',xl:'1.36'})[store.text]||'1');}
 applyPrefs();
 var DICT=(TXL&&TXL._l)||{};
 
@@ -137,8 +137,13 @@ function initials(n){return n.split(' ').filter(function(w){return /^[A-ZÄÖÜ]
 function img(id,mode,fit){var pb=byId(id);if(pb&&pb.photo){return '<img class="ill photo" src="'+esc(pb.photo.url)+'" alt="" loading="lazy" decoding="async">';}if(!ILL[id]){return '<svg class="ill" viewBox="0 0 100 70" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M20 58V34l30-18 30 18v24zM44 58V44h12v14" fill="none" stroke="currentColor" stroke-opacity=".5" stroke-width="2.5" stroke-linejoin="round"/></svg>';}return ILL[id].replace('<svg ','<svg preserveAspectRatio="xMidY'+(fit||'Max')+' '+mode+'" ');}
 function pic(b,mode,fit){return '<div class="img tone-'+b.tone+'" style="position:absolute;inset:0">'+img(b.id,mode,fit)+'</div>';}
 function keys(o){return Object.keys(o).filter(function(k){return o[k];});}
-function todayB(){var d=new Date(),n=Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5);return B[((n%B.length)+B.length)%B.length];}
-function dayOf(off){var d=new Date();d.setDate(d.getDate()-off);var n=Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5);return {date:d,b:B[((n%B.length)+B.length)%B.length]};}
+/* Tagesplan: wird von tools/tagesplan.py geschrieben, nicht von Hand ändern */
+var TAG0=20811,TAGE='schloss-versailles eiffelturm neuschwanstein sagrada-familia bauhaus-dessau villa-savoye fallingwater karnak zwinger-dresden mont-saint-michel tanzendes-haus guggenheim-new-york tower-bridge aachener-dom villa-mueller schloss-schoenbrunn sainte-chapelle altes-museum-berlin oper-sydney borobudur parlament-budapest empire-state-building notre-dame-paris burj-khalifa basilius-kathedrale wartburg seagram-building palace-of-westminster kathedrale-chartres frauenkirche-dresden al-khazneh veitsdom ronchamp elbphilharmonie chichen-itza repraesentationshaus-prag registan schiefer-turm-pisa centre-pompidou suleymaniye-moschee felsendom kolosseum burg-himeji gherkin speyerer-dom hundertwasserhaus palais-garnier horyu-ji villa-tugendhat us-capitol stonehenge dom-florenz heidelberger-schloss casa-mila westminster-abbey verbotene-stadt sacre-coeur angkor-wat guggenheim-bilbao salk-institute wuerzburger-residenz karlsbruecke chinesische-mauer farnsworth-house kathedrale-santiago machu-picchu pont-du-gard berliner-philharmonie himmelstempel tuchhallen-krakau persepolis villa-rotonda hagia-sophia cheops-pyramide reichstagsgebaeude teynkirche pantheon-rom unite-d-habitation alhambra st-pauls-cathedral walt-disney-concert-hall koelner-dom casa-batllo heydar-aliyev-zentrum astronomische-uhr-prag louvre-pyramide schloss-sanssouci san-vitale petronas-towers parthenon mezquita-cordoba brandenburger-tor nationaltheater-prag chrysler-building durham-cathedral petersdom stephansdom barcelona-pavillon taj-mahal markusdom'.split(' ');
+function dayNum(d){return Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5);}
+function dayB(n){var k=n-TAG0,L=TAGE.length;return byId(TAGE[((k%L)+L)%L])||B[((n%B.length)+B.length)%B.length];}
+function todayB(){return dayB(dayNum(new Date()));}
+function dayOf(off){var d=new Date();d.setHours(12,0,0,0);d.setDate(d.getDate()-off);return {date:d,b:dayB(dayNum(d))};}
+function archN(){return Math.max(1,Math.min(100,dayNum(new Date())-TAG0+1));}
 var dfmt=new Intl.DateTimeFormat(LANG==='de'?'de-DE':LANG,{weekday:'long',day:'numeric',month:'long'});
 
 
@@ -223,7 +228,7 @@ function updateEdge(){var e=$('#edge');if(e){e.hidden=!canBack();}}
  var v=$('#view'),sx=0,sy=0,t0=0,mode='',id=-1,w=1;
  function curId(){var r=st.route;if(r.indexOf('b-')===0){return r.slice(2);}if(r==='heute'){return (st.shuf?byId(st.shuf):todayB()).id;}return null;}
  function idx(bid){for(var i=0;i<B.length;i++){if(B[i].id===bid){return i;}}return -1;}
- function blocked(t){return !t.closest||t.closest('.car,.rail,.gl,textarea,input,.sheet,.seg,.vt,.grab')||st.full||st.sheet;}
+ function blocked(t){return !t.closest||t.closest('.gal,.car,.rail,.gl,textarea,input,.sheet,.seg,.vt,.grab')||st.full||st.sheet||st.pv;}
  function go2(dir){
   var cur=curId(),i=idx(cur),j=i+dir;if(i<0||j<0||j>=B.length){return false;}
   var r='b-'+B[j].id;
@@ -268,8 +273,8 @@ function updateEdge(){var e=$('#edge');if(e){e.hidden=!canBack();}}
  v.addEventListener('pointercancel',function(ev){end(ev,true);});
  document.addEventListener('keydown',function(e){
   if(e.target&&/INPUT|TEXTAREA/.test(e.target.tagName))return;
-  if(e.key==='ArrowRight'&&curId()!==null&&!st.full&&!st.sheet){go2(1);}
-  else if(e.key==='ArrowLeft'&&curId()!==null&&!st.full&&!st.sheet){go2(-1);}
+  if(e.key==='ArrowRight'&&!st.pv&&!(e.target.closest&&e.target.closest('.gal'))&&curId()!==null&&!st.full&&!st.sheet){go2(1);}
+  else if(e.key==='ArrowLeft'&&!st.pv&&!(e.target.closest&&e.target.closest('.gal'))&&curId()!==null&&!st.full&&!st.sheet){go2(-1);}
  });
 })();
 /* Bausteine */
@@ -281,7 +286,29 @@ function rowP(p){return '<button class="row" data-act="go" data-id="a-'+p.id+'">
 function backBar(){return '<button class="back" data-act="back" aria-label="Zurück">'+ic('back')+'</button>';}
 function empty(t){return '<div class="empty">'+t+'</div>';}
 
-function credit(b){var f=b.photo;if(!f)return '';var t='Foto: '+(f.author||'unbekannt')+(f.license?' · '+f.license:'');return '<a class="credit" href="'+esc(f.page)+'" target="_blank" rel="noopener" aria-label="Bildnachweis: '+esc(t)+'">'+esc(t)+'</a>';}
+function credit(b,i){var f=(b.photos||[])[i||0]||b.photo;if(!f)return '';var t=(f.model?'Modell, Foto: ':'Foto: ')+(f.author||'unbekannt')+(f.license?' · '+f.license:'');return '<a class="credit" href="'+esc(f.page)+'" target="_blank" rel="noopener" aria-label="Bildnachweis: '+esc(t)+'">'+esc(t)+'</a>';}
+/* Fotogalerie: bis zu 5 Fotos, seitlich wischen. Weitere Fotos laden erst, wenn sie gebraucht werden. */
+var BLANK='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==';
+function capOf(b,f,i){return f.cap&&(LANG==='de'||DICT[f.cap]!==undefined)?f.cap:(i?'Weitere Ansicht':b.name);}
+function galImgs(b,cls){return b.photos.map(function(f,i){return '<div class="gs"><img class="'+cls+'"'+(i<2?' src="'+esc(f.url)+'"':' src="'+BLANK+'" data-src="'+esc(f.url)+'"')+' alt="'+esc(capOf(b,f,i))+'" decoding="async" draggable="false"></div>';}).join('');}
+function dots(n){var h='';for(var i=0;i<n;i++)h+='<i'+(i?'':' class="on"')+'></i>';return '<span class="gd" aria-hidden="true">'+h+'</span>';}
+function gallery(b){
+ var n=(b.photos||[]).length;if(n<2)return img(b.id,'slice','Max');
+ return '<div class="gal" tabindex="0" role="group" aria-label="Fotos">'+galImgs(b,'ill photo')+'</div><button class="ga ga-l" data-act="gal" data-id="-1" aria-label="Vorheriges Foto" hidden>'+ic('back')+'</button><button class="ga ga-r" data-act="gal" data-id="1" aria-label="Nächstes Foto">'+ic('back')+'</button>'+dots(n);
+}
+function galIdx(g){return Math.max(0,Math.min(g.children.length-1,Math.round(g.scrollLeft/Math.max(1,g.clientWidth))));}
+function galGo(g,i,quick){g.scrollTo({left:i*g.clientWidth,behavior:quick?'instant':'smooth'});}
+function galSync(g){
+ var box=g.parentNode,i=galIdx(g),b=byId(box.dataset.b);if(!b)return;
+ Array.prototype.forEach.call(g.querySelectorAll('img[data-src]'),function(m){var k=Array.prototype.indexOf.call(g.children,m.parentNode);if(k<=i+1){m.src=m.dataset.src;m.removeAttribute('data-src');}});
+ if(g._i===i)return;g._i=i;
+ Array.prototype.forEach.call(box.querySelectorAll('.gd i'),function(d,k){d.className=k===i?'on':'';});
+ var c=box.querySelector('.credit');if(c){var t=document.createElement('div');t.innerHTML=credit(b,i);var nc=t.firstChild;if(c.classList.contains('pvc'))nc.classList.add('pvc');c.parentNode.replaceChild(nc,c);trNode(nc);}
+ var cp=box.querySelector('.pvcap');if(cp){cp.textContent=(i||b.photos[i].cap)?capOf(b,b.photos[i],i):'';trNode(cp);}
+ var l=box.querySelector('.ga-l'),r=box.querySelector('.ga-r');if(l)l.hidden=i===0;if(r)r.hidden=i===g.children.length-1;
+}
+document.addEventListener('scroll',function(e){var g=e.target;if(g&&g.classList&&g.classList.contains('gal'))galSync(g);},true);
+window.addEventListener('resize',function(){Array.prototype.forEach.call(document.querySelectorAll('.gal'),function(g){if(g._i)galGo(g,g._i,true);});});
 function vDetail(b,isToday){
  var fav=!!store.fav[b.id],p=personOf(b),shuffled=isToday&&st.shuf,has3=!!M3[b.id],v3=st.v3&&has3;
  var left=isToday?'<button class="ico" style="left:14px" data-act="note" aria-label="Notiz schreiben">'+ic('note')+'</button>':'<button class="ico" style="left:14px" data-act="back" aria-label="Zurück">'+ic('back')+'</button>';
@@ -294,11 +321,11 @@ function vDetail(b,isToday){
  var who=p?'<button class="pill" data-act="go" data-id="a-'+p.id+'">'+avatar(p)+p.name+'</button>':'<button class="pill" data-act="go" data-id="s-'+b.styles[0]+'" style="padding:12px 20px">'+b.styleLabel+'</button>';
  var vt=!has3?'':'<div class="vt" role="group" aria-label="Ansicht"><button data-act="view" data-id="img" class="'+(v3?'':'on')+'" aria-pressed="'+!v3+'">Bild</button><button data-act="view" data-id="3d" class="'+(v3?'on':'')+'" aria-pressed="'+v3+'">3D</button>'+(v3?'<button data-act="fs" aria-label="Vollbild" class="fsb">'+ic('expand')+'</button>':'')+'</div>';
  var glh=v3?'<div class="gl" aria-label="3D-Modell, zum Drehen ziehen"></div><span class="gh">'+hintText()+'</span><button class="fsx" data-act="fsoff" aria-label="Vollbild verlassen">'+ic('close')+'</button><span class="fsn">'+b.name+'</span>'+m3credit(M3[b.id]):'';
- return (v3&&st.full?'<div class="hsp"></div>':'')+'<div class="hero img tone-'+b.tone+(v3?' v3':'')+(v3&&st.full?' full':'')+'" data-b="'+b.id+'">'+img(b.id,'slice','Max')+glh+(v3?'':credit(b))+left+right+vt+'</div>'+
+ return (v3&&st.full?'<div class="hsp"></div>':'')+'<div class="hero img tone-'+b.tone+(v3?' v3':'')+(v3&&st.full?' full':'')+'" data-b="'+b.id+'">'+(v3?img(b.id,'slice','Max'):gallery(b))+glh+(v3?'':credit(b))+left+right+vt+'</div>'+
  '<article class="dpanel"><div class="pills"><span class="pill clear" style="background:color-mix(in srgb,var(--ink) 16%,var(--bg));color:var(--ink);-webkit-backdrop-filter:none;backdrop-filter:none">'+lab+'</span><span class="sp"></span>'+
  '<button class="pill'+(fav?' on':'')+'" data-act="fav" data-id="'+b.id+'" aria-pressed="'+fav+'" aria-label="Favorit">'+ic('favoriten').replace('<svg ','<svg '+(fav?'style="fill:currentColor" ':''))+(fav?'Gemerkt':'Merken')+'</button>'+
  '<button class="circle" data-act="share" data-id="'+b.id+'" aria-label="Teilen">'+ic('share')+'</button></div>'+
- '<h1 class="dtitle">'+b.name+'</h1><p class="dsub">'+b.kind+' • '+b.addr+'</p>'+
+ (isToday?'<p class="dday">'+(shuffled?'<button data-act="today">Zurück zum Bauwerk des Tages</button>':'<span>Bauwerk des Tages</span><span class="dd">'+dfmt.format(new Date())+'</span>')+'</p>':'')+'<h1 class="dtitle">'+b.name+'</h1><p class="dsub">'+b.kind+' • '+b.addr+'</p>'+
  '<div class="who">'+who+'<span class="yr">'+b.year+'</span></div><hr>'+
  '<div class="story">'+(b.fb?'<p class="lic fb">Dieser Text ist noch nicht in deiner Sprache verfügbar.</p>':'')+b.story.map(function(t){return '<p>'+esc(t)+'</p>';}).join('')+(b.textLicense?'<p class="lic">'+esc(b.textLicense)+'</p>':'')+'</div>'+
  (b.fun?'<aside class="fun"><b>Wusstest du?</b><p>'+esc(b.fun)+'</p></aside>':'')+moreBlock(b)+
@@ -320,7 +347,7 @@ function moreBlock(b){
  });
  if(b.read&&b.read.length){
   var key2=b.id+':weiter';
-  h+='<details data-mk="'+key2+'"'+(st.more[key2]?' open':'')+'><summary>Weiterlesen</summary><div class="mb"><p>Die Texte sind eigene Darstellungen. Zum Nachlesen und Vertiefen:</p><ul class="src">'+b.read.map(function(s){return '<li><a href="'+s[1]+'" target="_blank" rel="noopener">'+esc(s[0])+'</a></li>';}).join('')+'</ul></div></details>';
+  h+='<details data-mk="'+key2+'"'+(st.more[key2]?' open':'')+'><summary>Weiterlesen</summary><div class="mb"><p>Die Texte sind eigene Darstellungen. Zum Nachlesen und Vertiefen:</p><ul class="src">'+b.read.map(function(s){return '<li><a href="'+s[1]+'" target="_blank" rel="noopener">'+esc(s[0])+'</a></li>';}).join('')+'</ul></div></details>'+(KONTAKT?'<a class="rep" href="'+esc(mailTo(b))+'">Fehler melden</a>':'');
  }
  return h+'</div>';
 }
@@ -360,7 +387,7 @@ function vErkunden(){
  exTime()+exTerm()+
  sec('Bauwerke',1,'l-bauwerke')+'<div class="rail">'+B.map(function(b){return pcard(b);}).join('')+'</div>'+
  sec('Stile',1,'l-stile')+'<div class="rail">'+ST.map(function(s){var n=B.filter(function(b){return b.styles.indexOf(s.k)>=0;});return '<button class="pc sq" data-act="go" data-id="s-'+s.k+'">'+pic(n[0],'meet','Max')+'<span class="shade"></span><span class="t">'+s.k+'</span></button>';}).join('')+'</div>'+
- sec('Archiv',1,'l-archiv')+'<div class="rail">'+[0,1,2,3,4,5,6].map(function(k){var d=dayOf(k);return pcard(d.b);}).join('')+'</div>';
+ sec('Archiv',1,'l-archiv')+'<div class="rail">'+[0,1,2,3,4,5,6].filter(function(k){return k<archN();}).map(function(k){var d=dayOf(k);return pcard(d.b);}).join('')+'</div>';
 }
 var TILES=[['Karte','l-karte','burj-khalifa'],['Zeitstrahl','l-zeitstrahl','kolosseum'],['Glossar','l-glossar','kathedrale-chartres'],['Bauwerke','l-bauwerke','parthenon'],['Architekten','l-architekten','sagrada-familia'],['Stile','l-stile','notre-dame-paris'],['Welterbe','c-welterbe','taj-mahal'],['Archiv','l-archiv','eiffelturm'],['Sammlungen','l-sammlungen','petersdom']];
 function searchRes(q){
@@ -394,17 +421,56 @@ function vFavoriten(){
  bn.map(function(k){var l=store.boards[k];return '<button class="ftile" data-act="go" data-id="pw-'+encodeURIComponent(k)+'"><b>'+esc(k)+'</b><span>'+l.length+(l.length===1?' Bauwerk':' Bauwerke')+'</span></button>';}).join('')+
  '<button class="ftile" data-act="new"><span class="plus">'+ic('plus')+'</span>'+ic('board')+'<b>Neue Pinnwand</b></button></div>';
 }
+/* Öffentliche Adresse für Fehlermeldungen. Solange sie leer ist, sind „Fehler melden“ und der Link am Bauwerk ausgeblendet. */
+var KONTAKT='';
+function mailTo(b){
+ var su='Baukunst: '+(b?'Fehler bei '+b.name:'Fehler oder Frage');
+ var bo=(b?'Bauwerk: '+b.name+'\n':'')+'Was stimmt nicht?\n\n\nQuelle oder Hinweis (falls vorhanden):\n\n\nApp-Version '+APP_VERSION;
+ return 'mailto:'+KONTAKT+'?subject='+encodeURIComponent(su)+'&body='+encodeURIComponent(bo);
+}
+function cnt(n,one,many){return n+' '+trs(n===1?one:many);}
+function dataInfo(){return [cnt(keys(store.fav).length,'Favorit','Favoriten'),cnt(Object.keys(store.boards).length,'Pinnwand','Pinnwände'),cnt(keys(store.notes).length,'Notiz','Notizen')].join(' · ');}
 function vEinst(){
- function seg(name,items,cur){return '<div class="seg" role="group">'+items.map(function(i){return '<button class="'+(cur===i[0]?'on':'')+'" data-act="pref" data-k="'+name+'" data-id="'+i[0]+'" aria-pressed="'+(cur===i[0])+'">'+i[1]+'</button>';}).join('')+'</div>';}
+ function seg(name,items,cur){return '<div class="seg" role="group">'+items.map(function(i){return '<button class="'+(cur===i[0]?'on':'')+'" data-act="pref" data-k="'+name+'" data-id="'+i[0]+'" aria-pressed="'+(cur===i[0])+'"'+(i[2]?' aria-label="'+i[2]+'"':'')+'>'+i[1]+'</button>';}).join('')+'</div>';}
+ function sec(t,h){return '<h2 class="nl seth">'+t+'</h2><div class="setg">'+h+'</div>';}
+ function nav(t,sub,act){return '<button class="sr snav" '+act+'><span>'+t+(sub?'<small class="ver">'+sub+'</small>':'')+'</span>'+ic('back')+'</button>';}
+ setTimeout(photoInfo,0);
  return '<h1 class="h1">Einstellungen</h1><div class="set">'+
- '<div class="sr"><span>Textgröße</span>'+seg('text',[['std','Standard'],['large','Groß']],store.text)+'</div>'+
- '<div class="sr"><span>Theme</span>'+seg('theme',[['light','Hell'],['dark','Dunkel'],['system','System']],store.theme)+'</div>'+
-  '<div class="sr lng"><span>Sprache</span>'+seg('lang',[['de','Deutsch'],['en','English'],['es','Español'],['fr','Français']],LANG)+'</div>'+
- '<div class="sr"><span>Offline<small class="ver" id="offinfo">Texte und Karte sind offline verfügbar</small></span><button class="chip" data-act="offline">Fotos laden</button></div>'+
- '<p class="about"><b>Baukunst</b> zeigt bekannte Bauwerke aus aller Welt. Fotos, Jahreszahlen, Architekten und Stile stammen aus Wikidata und Wikimedia Commons, die Beschreibungen sind eigene Texte nach den unter „Weiterlesen“ genannten Quellen. Jedes Foto trägt Urheber und Lizenz. Die 3D-Modelle stammen von Nutzern der Plattform Sketchfab und werden von dort geladen. Urheber und Lizenz stehen am Modell. Favoriten, Pinnwände und Notizen werden nur in diesem Browser gespeichert.</p>'+
- '<p class="about">Karten: Straßenkarte von OpenFreeMap mit Daten der OpenStreetMap-Mitwirkenden (ODbL) und OpenMapTiles, Darstellung mit MapLibre GL JS. Der einfache Globus nutzt Natural-Earth-Daten (gemeinfrei). Die Karte braucht eine Internetverbindung; ohne sie zeigt die App den einfachen Globus. Alle Lizenzen und Quellen findest du unter „Lizenzen und Quellen“.</p>'+
- '<div class="sr"><span>Lizenzen und Quellen<small class="ver">Fotos, 3D-Modelle, Karten, Schriften</small></span><button class="chip" data-act="go" data-id="l-lizenzen">Öffnen</button></div>'+
- '<div class="sr"><span>Version<small class="ver" id="verinfo">'+APP_VERSION+'</small></span><button class="chip" data-act="upd">Nach Updates suchen</button></div></div>';
+ sec('Darstellung',
+  '<div class="sr lng"><span>Textgröße</span>'+seg('text',[['small','<i style="font-size:15px">A</i>','Klein'],['std','<i style="font-size:19px">A</i>','Standard'],['large','<i style="font-size:23px">A</i>','Groß'],['xl','<i style="font-size:28px">A</i>','Sehr groß']],({small:1,large:1,xl:1})[store.text]?store.text:'std')+'<p class="txtp">So groß erscheinen die Texte zu den Bauwerken.</p></div>'+
+  '<div class="sr lng"><span>Hell oder dunkel</span>'+seg('theme',[['light','Hell'],['dark','Dunkel'],['system','System']],store.theme)+'</div>'+
+  '<div class="sr lng"><span>Sprache</span>'+seg('lang',[['de','Deutsch'],['en','English'],['es','Español'],['fr','Français']],LANG)+'</div>')+
+ sec('Offline und Speicher',
+  '<div class="sr"><span>Fotos offline<small class="ver" id="offinfo">Texte und Karte sind offline verfügbar</small></span><button class="chip" data-act="offask">Fotos laden</button></div>'+
+  '<div class="sr" id="delph" hidden><span>Speicher freigeben<small class="ver">Fotos laden später bei Bedarf neu</small></span><button class="chip" data-act="delphotos">Fotos löschen</button></div>')+
+ sec('Meine Daten',
+  '<div class="sr"><span>Auf diesem Gerät<small class="ver">'+dataInfo()+'</small></span><button class="chip" data-act="delask">Löschen</button></div>')+
+ sec('Hilfe',
+  (KONTAKT?'<a class="sr snav" href="'+esc(mailTo(null))+'"><span>Fehler melden<small class="ver">Falsches Foto, falsche Angabe oder eine Frage</small></span>'+ic('back')+'</a>':'')+
+  nav('App auf den Home-Bildschirm','Anleitung für iPhone, iPad und Android','data-act="go" data-id="l-installieren"')+
+  nav('App weiterempfehlen','','data-act="shareapp"'))+
+ sec('Über Baukunst',
+  nav('Was ist neu','','data-act="go" data-id="l-neu"')+
+  nav('Über die App','Inhalte, Karten und Daten','data-act="go" data-id="l-ueber"')+
+  nav('Lizenzen und Quellen','Fotos, 3D-Modelle, Karten, Schriften','data-act="go" data-id="l-lizenzen"')+
+  '<div class="sr"><span>Version<small class="ver" id="verinfo">'+APP_VERSION+'</small></span><button class="chip" data-act="upd">Nach Updates suchen</button></div>')+
+ '</div>';
+}
+function vUeber(){return backBar()+'<h1 class="h1 sm">Über die App</h1><div class="set">'+'<p class="about"><b>Baukunst</b> zeigt bekannte Bauwerke aus aller Welt. Fotos, Jahreszahlen, Architekten und Stile stammen aus Wikidata und Wikimedia Commons, die Beschreibungen sind eigene Texte nach den unter „Weiterlesen“ genannten Quellen. Jedes Foto trägt Urheber und Lizenz. Die 3D-Modelle stammen von Nutzern der Plattform Sketchfab und werden von dort geladen. Urheber und Lizenz stehen am Modell. Favoriten, Pinnwände und Notizen werden nur in diesem Browser gespeichert.</p>'+'<p class="about">Karten: Straßenkarte von OpenFreeMap mit Daten der OpenStreetMap-Mitwirkenden (ODbL) und OpenMapTiles, Darstellung mit MapLibre GL JS. Der einfache Globus nutzt Natural-Earth-Daten (gemeinfrei). Die Karte braucht eine Internetverbindung; ohne sie zeigt die App den einfachen Globus. Alle Lizenzen und Quellen findest du unter „Lizenzen und Quellen“.</p>'+'</div>';}
+/* Kurzfassung für Nutzer. Ausführlich: CHANGELOG.md */
+var NEU=[
+ ['0.12.0',['Einstellungen neu geordnet','Vier Textgrößen mit Vorschau','Gespeicherte Fotos und eigene Daten lassen sich löschen','Eigenes Symbol für den Home-Bildschirm']],
+ ['0.11.0',['Bis zu fünf Fotos je Bauwerk zum Wischen','Texte zu allen Architekten']],
+ ['0.10.0',['Jeden Tag ein Bauwerk, 100 Tage ohne Wiederholung']]
+];
+function vNeu(){return backBar()+'<h1 class="h1 sm">Was ist neu</h1><div class="set">'+NEU.map(function(n){return '<h2 class="nl seth">Version '+n[0]+'</h2><ul class="neu">'+n[1].map(function(t){return '<li>'+t+'</li>';}).join('')+'</ul>';}).join('')+'</div>';}
+function vInstall(){
+ function ol(a){return '<ol class="neu">'+a.map(function(t){return '<li>'+t+'</li>';}).join('')+'</ol>';}
+ var me=keys(store.fav).length+Object.keys(store.boards).length+keys(store.notes).length;
+ return backBar()+'<h1 class="h1 sm">App auf den Home-Bildschirm</h1><div class="set"><p class="about">Baukunst öffnet sich dann wie eine normale App, ohne Browserleiste.</p>'+
+ '<h2 class="nl seth">iPhone und iPad</h2>'+ol(['Öffne Baukunst in Safari.','Tippe auf „Teilen“.','Wähle „Zum Home-Bildschirm“.','Tippe auf „Hinzufügen“.'])+
+ '<h2 class="nl seth">Android</h2>'+ol(['Öffne Baukunst in Chrome.','Tippe oben rechts auf das Menü mit den drei Punkten.','Wähle „Zum Startbildschirm hinzufügen“ oder „App installieren“.'])+
+ '<aside class="fun"><b>Gut zu wissen</b><p>Auf dem iPhone speichert die App auf dem Home-Bildschirm getrennt von Safari. Favoriten, Pinnwände und Notizen aus Safari erscheinen dort nicht.</p></aside></div>';
 }
 
 /* Unterseiten */
@@ -414,12 +480,15 @@ function vList(k){
  if(k==='bauwerke'){return listPage('Bauwerke',B.map(function(b){return rowB(b);}).join(''));}
  if(k==='architekten'){return listPage('Architekten',P.map(rowP).join(''),'<p class="cap" style="margin:-6px 16px 10px">Architekten, Bauherren und Künstler, die in den Quellen genannt werden.</p>');}
  if(k==='stile'){return listPage('Stile',ST.map(function(s){var n=B.filter(function(b){return b.styles.indexOf(s.k)>=0;});return '<button class="row" data-act="go" data-id="s-'+s.k+'"><span class="img tone-'+n[0].tone+'">'+img(n[0].id,'meet','Max')+'</span><span><b>'+s.k+'</b><span class="s">'+n.length+(n.length===1?' Bauwerk':' Bauwerke')+'</span></span></button>';}).join(''));}
- if(k==='archiv'){var h='';for(var i=0;i<B.length;i++){var d=dayOf(i);h+=rowB(d.b,(i===0?'Heute':dfmt.format(d.date)));}return listPage('Archiv',h,'<p class="cap" style="margin:-6px 16px 10px">Die Bauwerke der letzten sieben Tage. Danach beginnt der Wochenrhythmus von vorn.</p>');}
+ if(k==='archiv'){var h='';for(var i=0,an=archN();i<an;i++){var d=dayOf(i);h+=rowB(d.b,(i===0?'Heute':dfmt.format(d.date)));}return listPage('Archiv',h,'<p class="cap" style="margin:-6px 16px 10px">Jeden Tag ein Bauwerk. Hier findest du die vergangenen Tage.</p>');}
  if(k==='sammlungen'){return listPage('Sammlungen',COLL.map(function(c){return '<button class="row" data-act="go" data-id="c-'+c.id+'"><span class="img tone-'+c.tone+'">'+img(c.cover,'meet','Max')+'</span><span><b>'+c.name+'</b><span class="s">'+c.b.length+' Bauwerke</span></span></button>';}).join(''));}
  if(k==='karte'){MS.sel=null;return vMap(null);}
  if(k==='zeitstrahl'){return vTimeline();}
  if(k==='glossar'){return vGloss();}
  if(k==='lizenzen'){return vLic();}
+ if(k==='neu'){return vNeu();}
+ if(k==='ueber'){return vUeber();}
+ if(k==='installieren'){return vInstall();}
  var map={favs:['Alle Favoriten',store.fav,'Noch keine Favoriten. Tippe bei einem Bauwerk auf „Merken“.'],gesehen:['Vor Ort gesehen',store.seen,'Hier erscheinen Bauwerke, die du vor Ort gesehen hast.'],wunsch:['Möchte ich sehen',store.want,'Markiere Bauwerke, die du besuchen möchtest.']};
  if(map[k]){var l=B.filter(function(b){return map[k][1][b.id];});return listPage(map[k][0],bGrid(l,map[k][2]));}
  if(k==='notizen'){var nl=B.filter(function(b){return store.notes[b.id];});return listPage('Notizen',nl.length?nl.map(function(b){return rowB(b,esc(store.notes[b.id]).slice(0,80));}).join(''):empty('Noch keine Notizen. Schreibe unter einem Bauwerk, was dir aufgefallen ist.'));}
@@ -439,7 +508,13 @@ function vStyle(k){
 }
 function vPerson(id){
  var p=pById(id);if(!p)return null;
- return backBar()+'<div style="margin:18px 16px 0">'+avatar(p,'width:132px;height:132px')+'</div><h1 class="h1 sm" style="padding-top:14px;padding-bottom:6px">'+p.name+'</h1><p class="cap" style="margin:0 16px 4px">'+p.role+'</p><p class="cap" style="margin:0 16px 14px;font-size:15px">'+[p.epoch,p.years||'Lebensdaten nicht überliefert oder nicht geprüft'].filter(Boolean).join(' · ')+'</p><p style="margin:0 16px 8px;font-size:18px;line-height:1.55">'+p.bio+'</p>'+(p.imgInfo?'<p class="lic" style="margin:0 16px 8px">Foto: <a href="'+esc(p.imgInfo.page)+'" target="_blank" rel="noopener">'+esc(p.imgInfo.author||'unbekannt')+(p.imgInfo.license?', '+esc(p.imgInfo.license):'')+'</a> über Wikimedia Commons.</p>':(p.img?'':'<p class="cap" style="margin:0 16px 8px;font-size:14px">Symbolische Illustration. Ein Bildnis ist nicht eingebunden.</p>'))+seclabel('Bauwerke')+p.b.map(function(i){return rowB(byId(i));}).join('');
+ var f=p.info,wb=p.b.map(byId).filter(Boolean),cv=null;wb.forEach(function(b){if(!cv&&b.photo)cv=b;});
+ var pc=p.imgInfo?'<p class="lic" style="margin:0 16px 8px">Porträt: <a href="'+esc(p.imgInfo.page)+'" target="_blank" rel="noopener">'+esc(p.imgInfo.author||'unbekannt')+(p.imgInfo.license?', '+esc(p.imgInfo.license):'')+'</a> über Wikimedia Commons.</p>':'<p class="cap" style="margin:0 16px 8px;font-size:14px">Gezeichnetes Symbolbild, kein echtes Porträt.</p>';
+ return (cv?'<div class="hero phero img tone-'+cv.tone+'">'+img(cv.id,'slice','Max')+credit(cv)+'<button class="ico" style="left:14px" data-act="back" aria-label="Zurück">'+ic('back')+'</button></div>':backBar())+
+ '<div class="pav'+(cv?' up':'')+'">'+avatar(p,'width:132px;height:132px')+'</div><h1 class="h1 sm" style="padding-top:14px;padding-bottom:6px">'+esc(p.name)+'</h1><p class="cap" style="margin:0 16px 4px">'+esc(p.role)+'</p><p class="cap" style="margin:0 16px 14px;font-size:15px">'+esc(p.years||'Lebensdaten nicht überliefert oder nicht geprüft')+'</p>'+
+ (f?'<div class="story pstory">'+(LANG!=='de'?'<p class="lic fb">Dieser Text ist noch nicht in deiner Sprache verfügbar.</p>':'')+f.text.map(function(t){return '<p>'+esc(t)+'</p>';}).join('')+'</div>'+(f.fun?'<aside class="fun pfun"><b>Wusstest du?</b><p>'+esc(f.fun)+'</p></aside>':''):'<p style="margin:0 16px 8px;font-size:18px;line-height:1.55">'+esc(p.bio)+'</p>')+
+ seclabel('Bauwerke')+wb.map(function(b){return rowB(b);}).join('')+
+ (f&&f.src.length?'<div style="margin:22px 16px 0"><h3 class="nl">Quellen</h3><ul class="src">'+f.src.map(function(q){return '<li><a href="'+esc(q[1])+'" target="_blank" rel="noopener">'+esc(q[0])+'</a></li>';}).join('')+'</ul></div>':'')+pc;
 }
 function vBoard(name){
  var l=store.boards[name];if(!l)return null;
@@ -453,6 +528,10 @@ function renderSheet0(){
  if(!sh){w.innerHTML='';return;}
  var names=Object.keys(store.boards),body='';
  if(sh.t==='term'){var g=glById(sh.id);w.innerHTML='<div class="scrim" data-act="closesheet"></div><div class="sheet" role="dialog" aria-label="Glossar"><div class="grab" aria-hidden="true"></div><button class="del" style="float:right;margin:0" data-act="closesheet">Schließen</button><h3>'+(g?g.k:'')+'</h3><p style="margin:0 0 14px;line-height:1.5">'+(g?g.d:'')+'</p><button class="btn" data-act="go" data-id="l-glossar">Zum Glossar</button></div>';return;}
+ if(sh.t==='offask'||sh.t==='delask'){
+  var q=sh.t==='offask'?{h:'Fotos offline laden',p:'Am besten im WLAN. Die Porträts der Architekten sind immer dabei. Du kannst alles später wieder löschen.',b:'<button class="btn" data-act="offline" data-id="1">Ein Foto je Bauwerk ('+photoUrls(1).length+')</button><button class="btn btn2" data-act="offline" data-id="all">Alle Fotos ('+photoUrls().length+')</button>'}:
+   {h:'Deine Daten löschen?',p:'Favoriten, Pinnwände, Notizen, „Vor Ort gesehen“ und „Möchte ich sehen“ werden auf diesem Gerät gelöscht. Das lässt sich nicht rückgängig machen. Textgröße, Farben und Sprache bleiben.',b:'<button class="btn" data-act="deldata">Endgültig löschen</button><button class="btn btn2" data-act="closesheet">Abbrechen</button>'};
+  w.innerHTML='<div class="scrim" data-act="closesheet"></div><div class="sheet" role="dialog" aria-label="'+q.h+'"><div class="grab" aria-hidden="true"></div><h3>'+q.h+'</h3><p style="margin:0 0 18px;line-height:1.5">'+q.p+'</p><div class="shb">'+q.b+'</div></div>';return;}
  if(sh.t==='add'){
   body='<h3>Zur Pinnwand</h3>'+(names.length?names.map(function(k){var on=store.boards[k].indexOf(sh.id)>=0;return '<button class="srow'+(on?' on':'')+'" data-act="toggleboard" data-id="'+sh.id+'" data-board="'+esc(k)+'" aria-pressed="'+on+'"><span>'+esc(k)+'</span><span class="ck">'+(on?'✓':'')+'</span></button>';}).join(''):'<p style="margin:0;color:var(--muted)">Du hast noch keine Pinnwand. Lege hier die erste an.</p>');
  }else{body='<h3>Neue Pinnwand</h3>';}
@@ -479,11 +558,22 @@ function render(reset){
  var o=$('#pv');if(o){o.remove();st.pv=false;}v.innerHTML=h;renderTabs();renderSheet();updateEdge();linkTermsAll();trNode(v);v.scrollTop=reset?0:sv;after3D();afterMap();
 }
 function show(r,keep){
- st.v3=false;st.more={};
+ st.v3=false;st.more={};if(dayNum(new Date())!==DAYN){DAYN=dayNum(new Date());st.shuf=null;}
  if(TABS.indexOf(r)>=0){st.tab=r;st.hist=[];}
  else if(keep!==true&&st.route&&st.route!==r){st.hist.push(st.route);}
  st.route=r;st.sheet=null;st.full=false;render(true);
 }
+/* Neuer Tag: auch eine offen gebliebene App zeigt das neue Bauwerk, ohne beim Lesen oder Schreiben zu stören */
+var DAYN=dayNum(new Date());
+function newDay(back){
+ var n=dayNum(new Date());if(n===DAYN)return;
+ var ae=document.activeElement,busy=ae&&/TEXTAREA|INPUT/.test(ae.tagName);
+ if(st.route==='heute'&&(st.sheet||st.full||st.pv||busy||(!back&&$('#view').scrollTop>200)))return;
+ DAYN=n;st.shuf=null;if(st.route==='heute'){st.v3=false;st.more={};render(true);}
+}
+document.addEventListener('visibilitychange',function(){if(!document.hidden)newDay(true);});
+window.addEventListener('pageshow',function(){newDay(true);});
+setInterval(function(){if(!document.hidden)newDay(false);},30000);
 function go(r){show(r);try{location.hash=r;}catch(e){}}
 function back(){st.v3=false;st.more={};var r=st.hist.pop()||st.tab;st.route=r;st.sheet=null;st.full=false;render(true);try{location.hash=r;}catch(e){}}
 document.addEventListener('toggle',function(e){var d=e.target;if(d&&d.tagName==='DETAILS'&&d.dataset.mk){if(d.open)st.more[d.dataset.mk]=true;else delete st.more[d.dataset.mk];}},true);
@@ -508,6 +598,11 @@ function share(id){
  if(navigator.share){navigator.share({title:b.name,text:txt}).catch(function(){});return;}
  try{navigator.clipboard.writeText(txt).then(function(){toast('Text kopiert');},function(){toast('Teilen ist hier nicht möglich');});}catch(e){toast('Teilen ist hier nicht möglich');}
 }
+function shareApp(){
+ var u=location.origin+location.pathname,no=function(){toast('Teilen ist hier nicht möglich');};
+ if(navigator.share){navigator.share({title:'Baukunst',text:trs('Jeden Tag ein Bauwerk entdecken'),url:u}).catch(function(){});return;}
+ try{navigator.clipboard.writeText(u).then(function(){toast('Link kopiert');},no);}catch(e){no();}
+}
 function toggle(map,id,msg){if(store[map][id]){delete store[map][id];}else{store[map][id]=true;if(msg)toast(msg);}save();render(false);}
 
 document.addEventListener('click',function(e){
@@ -527,6 +622,8 @@ document.addEventListener('click',function(e){
  else if(a==='seen'){toggle('seen',id,'Als gesehen markiert');}
  else if(a==='want'){toggle('want',id,'Zur Wunschliste hinzugefügt');}
  else if(a==='share'){share(id);}
+ else if(a==='gal'){var gg=el.parentNode.querySelector('.gal');if(gg)galGo(gg,galIdx(gg)+(+el.dataset.id));}
+ else if(a==='today'){st.shuf=null;render(true);}
  else if(a==='shuffle'){var cur=st.shuf||todayB().id,o=B.filter(function(b){return b.id!==cur;});st.shuf=o[Math.floor(Math.random()*o.length)].id;render(true);}
  else if(a==='note'){var n=$('#note');if(n){n.scrollIntoView({block:'center'});n.focus();}}
  else if(a==='addboard'){st.sheet={t:'add',id:id};renderSheet();}
@@ -535,7 +632,12 @@ document.addEventListener('click',function(e){
  else if(a==='toggleboard'){var k=el.dataset.board,l=store.boards[k]||[],i=l.indexOf(id);if(i>=0){l.splice(i,1);}else{l.push(id);}store.boards[k]=l;save();renderSheet();}
  else if(a==='delboard'){delete store.boards[id];save();toast('Pinnwand gelöscht');back();}
  else if(a==='pref'){store[el.dataset.k]=id;save();if(el.dataset.k==='lang'){location.reload();return;}applyPrefs();render(false);}
- else if(a==='offline'){offlineLoad();}
+ else if(a==='offask'){if(offBusy){toast('Fotos werden gerade geladen');}else{st.sheet={t:'offask'};renderSheet();}}
+ else if(a==='offline'){st.sheet=null;renderSheet();offlineLoad(id==='1'?1:0);}
+ else if(a==='delphotos'){if(offBusy){toast('Fotos werden gerade geladen');}else{caches.delete('baukunst-img').then(function(){toast('Fotos gelöscht');photoInfo();}).catch(function(){});}}
+ else if(a==='delask'){st.sheet={t:'delask'};renderSheet();}
+ else if(a==='deldata'){store.fav={};store.seen={};store.want={};store.boards={};store.notes={};save();st.sheet=null;render(false);toast('Deine Daten sind gelöscht');}
+ else if(a==='shareapp'){shareApp();}
  else if(a==='mapmode'){MS.mode=id;if(GEO.map){geoMode(id);geoSyncSeg();}else if($('#exmap')){Array.prototype.forEach.call(document.querySelectorAll('#exmap .mapseg button'),function(x){var on=x.getAttribute('data-id')===id;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on);});if(MS.redraw)MS.redraw();}else{render(false);}}
  else if(a==='gscycle'){var o=['a','b','c'],n=o[(o.indexOf(store.gs||'a')+1)%3];store.gs=n;save();var ex2=$('#exmap');if(ex2)ex2.setAttribute('data-gs',n);if(MS.redraw)MS.redraw();}
  else if(a==='exopen'||a==='exclose'){exSet(a==='exopen');}
@@ -561,27 +663,34 @@ document.addEventListener('scroll',function(e){
  var i=Math.round(c.scrollLeft/(c.firstElementChild.getBoundingClientRect().width+10));
  var d=document.querySelectorAll('#dots i');for(var k=0;k<d.length;k++){d[k].classList.toggle('on',k===i);}
 },true);
-document.addEventListener('keydown',function(e){if(e.key==='Escape'){if(st.pv){pvClose(false);}else if(st.full){setFull(false);}else if(st.sheet){st.sheet=null;renderSheet();}}});
+document.addEventListener('keydown',function(e){if(st.pv&&(e.key==='ArrowRight'||e.key==='ArrowLeft')){var kg=$('#pv .gal');if(kg){e.preventDefault();galGo(kg,galIdx(kg)+(e.key==='ArrowRight'?1:-1));}return;}
+ if(e.key==='Escape'){if(st.pv){pvClose(false);}else if(st.full){setFull(false);}else if(st.sheet){st.sheet=null;renderSheet();}}});
 window.addEventListener('hashchange',function(){var h=location.hash.slice(1);if(h&&h!==st.route){show(h,true);}});
 /* ---------- Foto-Vollbild: auf der Detailseite nach unten ziehen öffnet das Bild, Tippen oder nach oben wischen schließt es ---------- */
 function pvOpen(){
  var hero=$('.hero[data-b]');if(!hero||hero.classList.contains('v3')||st.pv)return;
  var b=byId(hero.dataset.b);if(!b||!b.photo)return;
  var d=document.createElement('div');d.className='pv';d.id='pv';d.setAttribute('role','dialog');d.setAttribute('aria-label','Foto: '+b.name);
- d.innerHTML='<img src="'+esc(b.photo.url)+'" alt="'+esc(b.name)+'" draggable="false"><span class="pvn">'+esc(b.name)+'</span>'+credit(b).replace('class="credit"','class="credit pvc"')+'<span class="pvh"><i></i>Antippen oder nach oben wischen</span>';
+ var hg=hero.querySelector('.gal'),n=b.photos.length,i0=hg?galIdx(hg):0;d.dataset.b=b.id;
+ d.innerHTML=(n>1?'<div class="gal pvt" tabindex="0" role="group" aria-label="Fotos">'+galImgs(b,'pvi')+'</div><button class="ga ga-l" data-act="gal" data-id="-1" aria-label="Vorheriges Foto" hidden>'+ic('back')+'</button><button class="ga ga-r" data-act="gal" data-id="1" aria-label="Nächstes Foto">'+ic('back')+'</button>'+dots(n):'<img src="'+esc(b.photo.url)+'" alt="'+esc(b.name)+'" draggable="false">')+
+  '<span class="pvn">'+esc(b.name)+'<small class="pvcap">'+esc(b.photos[0].cap||'')+'</small></span>'+credit(b).replace('class="credit"','class="credit pvc"')+'<span class="pvh"><i></i>'+(n>1?'Zum Schließen antippen':'Antippen oder nach oben wischen')+'</span>';
  $('#app').appendChild(d);trNode(d);st.pv=true;updateEdge();
- var y0=0,t0=0,moved=false,dy=0;
- d.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;y0=e.touches[0].clientY;t0=Date.now();moved=false;dy=0;d.style.transition='none';},{passive:true});
- d.addEventListener('touchmove',function(e){if(e.touches.length!==1)return;dy=e.touches[0].clientY-y0;if(Math.abs(dy)>8)moved=true;if(dy<0){d.style.transform='translateY('+dy+'px)';d.style.opacity=String(Math.max(.3,1+dy/500));}},{passive:true});
+ var pg=d.querySelector('.gal');if(pg&&i0){galGo(pg,i0,true);galSync(pg);}
+ var x0=0,y0=0,t0=0,moved=false,dir='',dy=0;
+ d.addEventListener('touchstart',function(e){if(e.touches.length!==1){moved=true;return;}x0=e.touches[0].clientX;y0=e.touches[0].clientY;t0=Date.now();moved=false;dir='';dy=0;d.style.transition='none';},{passive:true});
+ d.addEventListener('touchmove',function(e){if(e.touches.length!==1)return;var dx=e.touches[0].clientX-x0,yy=e.touches[0].clientY-y0;
+  if(!dir&&(Math.abs(dx)>8||Math.abs(yy)>8)){moved=true;dir=Math.abs(dx)>Math.abs(yy)?'x':'y';}
+  if(dir==='y'){dy=yy;if(dy<0){d.style.transform='translateY('+dy+'px)';d.style.opacity=String(Math.max(.3,1+dy/500));}}},{passive:true});
  d.addEventListener('touchend',function(e){
-  if(e.target.closest&&e.target.closest('a')&&!moved)return;
+  if(e.target.closest&&e.target.closest('a,button')&&!moved)return;
   var up=-dy>70||(-dy>30&&-dy/Math.max(1,Date.now()-t0)>0.5);
   if(up){pvClose(true);}else if(!moved){pvClose(false);e.preventDefault();}else{d.style.transition='transform .2s,opacity .2s';d.style.transform='';d.style.opacity='';}
  });
- d.addEventListener('click',function(e){if(e.target.closest('a'))return;if(!('ontouchstart' in window))pvClose(false);});
+ d.addEventListener('click',function(e){if(e.target.closest('a,button'))return;if(!('ontouchstart' in window))pvClose(false);});
 }
 function pvClose(slide){
  var d=$('#pv');st.pv=false;if(!d){updateEdge();return;}
+ var pg=d.querySelector('.gal'),hg=$('.hero .gal');if(pg&&hg){galGo(hg,galIdx(pg),true);galSync(hg);}
  d.style.transition='transform .22s ease,opacity .22s ease';d.style.opacity='0';d.style.transform=slide?'translateY(-60%)':'scale(.96)';
  setTimeout(function(){if(d.parentNode)d.remove();updateEdge();},230);
 }
@@ -598,26 +707,41 @@ function pvClose(slide){
  v.addEventListener('touchcancel',function(){on=false;ok=false;},{passive:true});
 })();
 /* ---------- Offline: Fotos auf Wunsch laden (Texte, Karte und App-Dateien lädt der Service Worker) ---------- */
-function offlineLoad(){
- if(!('caches' in window)){toast('Offline-Speicher ist hier nicht verfügbar');return;}
- var urls=[],info=$('#offinfo'),i=0,done=0;
- B.forEach(function(b){if(b.photo&&b.photo.url)urls.push(b.photo.url);});
+var offBusy=false;
+function photoUrls(max){
+ var urls=[];
+ B.forEach(function(b){(b.photos||[]).slice(0,max||5).forEach(function(f){if(f.url)urls.push(f.url);});});
  P.forEach(function(p){if(p.img)urls.push(p.img);});
- if(info)info.textContent='0 / '+urls.length;
+ return urls.filter(function(u,i){return urls.indexOf(u)===i;});
+}
+function offText(t){var e=$('#offinfo');if(e){e.textContent=t;trNode(e);}}
+function photoInfo(){
+ if(offBusy||!$('#offinfo')||!('caches' in window))return;
+ caches.has('baukunst-img').then(function(h){return h?caches.open('baukunst-img').then(function(c){return c.keys();}):[];}).then(function(k){
+  if(offBusy)return;var d=$('#delph');if(d)d.hidden=!k.length;
+  if(!k.length){offText('Texte und Karte sind offline verfügbar');return;}
+  offText(k.length+' '+(k.length===1?'Foto gespeichert':'Fotos gespeichert'));
+ }).catch(function(){});
+}
+function offlineLoad(max){
+ if(!('caches' in window)){toast('Offline-Speicher ist hier nicht verfügbar');return;}
+ if(offBusy)return;offBusy=true;
+ var urls=photoUrls(max),i=0,done=0,bad=0;
+ offText('0 / '+urls.length);
  caches.open('baukunst-img').then(function(c){
   function one(){
    if(i>=urls.length)return Promise.resolve();
    var u=urls[i++];
    return c.match(u).then(function(m){
     if(m)return;
-    return fetch(u,{mode:'cors',credentials:'omit'}).then(function(r){if(r.ok)return c.put(u,r);}).catch(function(){});
-   }).then(function(){done++;if(info)info.textContent=done+' / '+urls.length;return one();});
+    return fetch(u,{mode:'cors',credentials:'omit'}).then(function(r){if(r.ok)return c.put(u,r);bad++;});
+   }).catch(function(){bad++;}).then(function(){done++;offText(done+' / '+urls.length);return one();});
   }
   return Promise.all([one(),one()]);
  }).then(function(){
-  if(info)info.textContent=urls.length+' Fotos gespeichert';trNode(info);toast('Offline bereit');
+  offBusy=false;photoInfo();toast(bad?'Nicht alle Fotos konnten geladen werden':'Offline bereit');
   try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist();}catch(e){}
- }).catch(function(){toast('Offline-Speicher ist hier nicht verfügbar');});
+ }).catch(function(){offBusy=false;photoInfo();toast('Offline-Speicher ist hier nicht verfügbar');});
 }
 
 /* ---------- Glossar: Fachbegriffe, im Text antippbar ---------- */
@@ -681,13 +805,14 @@ function linkTerms(root,lang){
 }
 function linkTermsAll(){
  var b=null,r=st.route;if(r.indexOf('b-')===0){b=byId(r.slice(2));}else if(r==='heute'){b=st.shuf?byId(st.shuf):todayB();}
- if(!b)return;var lang=b.fb?'de':LANG;
+ if(!b){if(r.indexOf('a-')===0){Array.prototype.forEach.call(document.querySelectorAll('.pstory'),function(e){linkTerms(e,'de');});}return;}var lang=b.fb?'de':LANG;
  Array.prototype.forEach.call(document.querySelectorAll('.story,.mb'),function(e){linkTerms(e,lang);});
 }
+function fileT(f){var t=String(f.page).split('File:').pop();try{t=decodeURIComponent(t);}catch(e){}return t.replace(/_/g,' ').replace(/\.(jpe?g|png|tiff?)$/i,'');}
 function vLic(){
  function a(u,t){return '<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(t)+'</a>';}
  var h='<p class="cap" style="margin:-6px 16px 14px">Hier stehen die Urheber und Lizenzen aller Fotos, Porträts und 3D-Modelle sowie die Quellen der Karten, Schriften und Programmteile.</p><div class="lic-p">';
- h+='<h3 class="nl">Fotos der Bauwerke</h3><ul class="src">'+B.filter(function(b){return b.photo;}).map(function(b){var f=b.photo;return '<li>'+esc(b.name)+': '+esc(f.author||'unbekannt')+', '+(f.licenseUrl?a(f.licenseUrl,f.license||'Lizenz'):esc(f.license||'Lizenz'))+', '+a(f.page,'Wikimedia Commons')+'</li>';}).join('')+'</ul>';
+ h+='<h3 class="nl">Fotos der Bauwerke</h3><p class="cap">Die App zeigt die Fotos verkleinert und zum Teil im Ausschnitt. Sonst sind sie unverändert.</p><ul class="src">'+B.filter(function(b){return b.photo;}).map(function(b){return '<li><b>'+esc(b.name)+'</b>'+b.photos.map(function(f,k){return '<br>'+(b.photos.length>1?(k+1)+'. ':'')+esc(f.author||'unbekannt')+', '+(f.licenseUrl?a(f.licenseUrl,f.license||'Lizenz'):esc(f.license||'Lizenz'))+', '+'„'+a(f.page,fileT(f))+'“, Wikimedia Commons';}).join('')+'</li>';}).join('')+'</ul>';
  var pl=P.filter(function(x){return x.imgInfo;});
  h+='<h3 class="nl">Porträts</h3><ul class="src">'+pl.map(function(x){var f=x.imgInfo;return '<li>'+esc(x.name)+': '+esc(f.author||'unbekannt')+', '+esc(f.license||'Lizenz')+', '+a(f.page,'Wikimedia Commons')+'</li>';}).join('')+'</ul>';
  var ml=B.filter(function(b){return M3[b.id];});
@@ -1327,6 +1452,10 @@ show(h0&&html(h0)!==null?h0:'heute',true);
  function j(u){return fetch(u).then(function(r){if(!r.ok)throw new Error(u);return r.json();}).catch(function(){return [];});}
  var q='?v='+APP_VERSION;
  try{document.documentElement.lang=LG;}catch(e){}
- Promise.all([j(DP+'buildings.json'+q),j(DP+'architects.json'+q),j(DP+'models.json'+q),j(DP+'texts.de.json'+q),LG==='de'?Promise.resolve({}):j(DP+'texts.'+LG+'.json'+q)]).then(function(r){start(r[0],r[1],r[2],(r[3]&&!r[3].length)?r[3]:{},(r[4]&&!r[4].length)?r[4]:{},LG);});
+ Promise.all([j(DP+'buildings.json'+q),j(DP+'architects.json'+q),j(DP+'models.json'+q),j(DP+'texts.de.json'+q),LG==='de'?Promise.resolve({}):j(DP+'texts.'+LG+'.json'+q),j(DP+'photos.json'+q),j(DP+'arch.de.json'+q)]).then(function(r){
+  var PH=r[5]&&!r[5].length?r[5]:{},AI=r[6]&&!r[6].length?r[6]:{};
+  (r[0]||[]).forEach(function(b){b.photos=(b.photo?[b.photo]:[]).concat(PH[b.id]||[]).slice(0,5);});
+  (r[1]||[]).forEach(function(a){a.info=AI[a.id]||null;});
+  start(r[0],r[1],r[2],(r[3]&&!r[3].length)?r[3]:{},(r[4]&&!r[4].length)?r[4]:{},LG);});
  try{if('serviceWorker' in navigator&&location.protocol!=='file:'){navigator.serviceWorker.register('sw.js?v='+APP_VERSION+'&p='+encodeURIComponent(DP)).catch(function(){});}}catch(e){}
 })();
