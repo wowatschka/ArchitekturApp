@@ -1,4 +1,4 @@
-var APP_VERSION='0.9.2';
+var APP_VERSION='0.9.3';
 var DP='';
 function detectLang(){var l='de';try{var s=JSON.parse(localStorage.getItem('baukunst-v2')||'{}');if(s.lang){return s.lang;}var n=((navigator.languages&&navigator.languages[0])||navigator.language||'de').slice(0,2).toLowerCase();if(['de','en','es','fr'].indexOf(n)>=0){l=n;}}catch(e){}return l;}
 function start(GEN,GENA,MOD,TXT,TXL,LANG){
@@ -851,7 +851,7 @@ function geoSpin(){
  function f(t){
   var m=GEO.map;
   if(!m||!GEO.mini){GEO.sp=0;return;}
-  if(last&&!GEO.drag&&GEO.seen!==false&&Date.now()>GEO.idle){var dt=Math.min(60,t-last),c=m.getCenter();m.jumpTo({center:[c.lng+dt*0.0065,c.lat]});}
+  if(last&&!GEO.drag&&!GEO.down&&GEO.seen!==false&&Date.now()>GEO.idle){var dt=Math.min(60,t-last),c=m.getCenter();m.jumpTo({center:[c.lng+dt*0.0065,c.lat]});}
   last=t;GEO.sp=requestAnimationFrame(f);
  }
  GEO.sp=requestAnimationFrame(f);
@@ -931,7 +931,9 @@ function geoOpen(host){
    if(MS.sel&&byId(MS.sel)){geoSelect(MS.sel,true);}
    if(GEO.mini)geoSpin();
   });
-  el.addEventListener('pointerdown',function(e){GEO.pd={x:e.clientX,y:e.clientY};});
+  el.addEventListener('pointerdown',function(e){GEO.pd={x:e.clientX,y:e.clientY};GEO.down=true;});
+  function pu(){GEO.down=false;GEO.idle=Date.now()+2500;}
+  el.addEventListener('pointerup',pu);el.addEventListener('pointercancel',pu);
   el.addEventListener('click',function(e){
    var d=GEO.pd;
    if(GEO.mini&&d&&Math.abs(e.clientX-d.x)<8&&Math.abs(e.clientY-d.y)<8){GEO.pd=null;exSet(true);}

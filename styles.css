@@ -349,3 +349,6 @@ img.ill.photo{object-fit:cover;object-position:center;width:100%;height:100%;dis
 .exmap.mini .gm .maplibregl-ctrl-attrib.maplibregl-compact{background:rgba(120,130,150,.22);min-height:20px;border-radius:12px}
 .exmap.mini .gm .maplibregl-ctrl-attrib-button{width:20px;height:20px}
 .exmap.mini .gm .maplibregl-ctrl-top-left{top:2px;left:12px}
+/* 0.9.3: Container muss die ganze Karte abdecken, sonst erreichen Touch-Gesten MapLibre nicht */
+.gm .maplibregl-canvas-container{position:absolute;inset:0;width:100%;height:100%}
+.exmap.mini .gm .maplibregl-canvas-container,.exmap.mini .gm .maplibregl-canvas{touch-action:none}
