@@ -1,4 +1,4 @@
-var APP_VERSION='0.8.7';
+var APP_VERSION='0.9.1';
 var DP='';
 function detectLang(){var l='de';try{var s=JSON.parse(localStorage.getItem('baukunst-v2')||'{}');if(s.lang){return s.lang;}var n=((navigator.languages&&navigator.languages[0])||navigator.language||'de').slice(0,2).toLowerCase();if(['de','en','es','fr'].indexOf(n)>=0){l=n;}}catch(e){}return l;}
 function start(GEN,GENA,MOD,TXT,TXL,LANG){
@@ -402,6 +402,8 @@ function vEinst(){
   '<div class="sr lng"><span>Sprache</span>'+seg('lang',[['de','Deutsch'],['en','English'],['es','Español'],['fr','Français']],LANG)+'</div>'+
  '<div class="sr"><span>Offline<small class="ver" id="offinfo">Texte und Karte sind offline verfügbar</small></span><button class="chip" data-act="offline">Fotos laden</button></div>'+
  '<p class="about"><b>Baukunst</b> zeigt bekannte Bauwerke aus aller Welt. Fotos, Jahreszahlen, Architekten und Stile stammen aus Wikidata und Wikimedia Commons, die Beschreibungen sind eigene Texte nach den unter „Weiterlesen“ genannten Quellen. Jedes Foto trägt Urheber und Lizenz. Die 3D-Modelle stammen von Nutzern der Plattform Sketchfab und werden von dort geladen. Urheber und Lizenz stehen am Modell. Favoriten, Pinnwände und Notizen werden nur in diesem Browser gespeichert.</p>'+
+ '<p class="about">Karten: Straßenkarte von OpenFreeMap mit Daten der OpenStreetMap-Mitwirkenden (ODbL) und OpenMapTiles, Darstellung mit MapLibre GL JS. Der einfache Globus nutzt Natural-Earth-Daten (gemeinfrei). Die Karte braucht eine Internetverbindung; ohne sie zeigt die App den einfachen Globus. Alle Lizenzen und Quellen findest du unter „Lizenzen und Quellen“.</p>'+
+ '<div class="sr"><span>Lizenzen und Quellen<small class="ver">Fotos, 3D-Modelle, Karten, Schriften</small></span><button class="chip" data-act="go" data-id="l-lizenzen">Öffnen</button></div>'+
  '<div class="sr"><span>Version<small class="ver" id="verinfo">'+APP_VERSION+'</small></span><button class="chip" data-act="upd">Nach Updates suchen</button></div></div>';
 }
 
@@ -417,6 +419,7 @@ function vList(k){
  if(k==='karte'){MS.sel=null;return vMap(null);}
  if(k==='zeitstrahl'){return vTimeline();}
  if(k==='glossar'){return vGloss();}
+ if(k==='lizenzen'){return vLic();}
  var map={favs:['Alle Favoriten',store.fav,'Noch keine Favoriten. Tippe bei einem Bauwerk auf „Merken“.'],gesehen:['Vor Ort gesehen',store.seen,'Hier erscheinen Bauwerke, die du vor Ort gesehen hast.'],wunsch:['Möchte ich sehen',store.want,'Markiere Bauwerke, die du besuchen möchtest.']};
  if(map[k]){var l=B.filter(function(b){return map[k][1][b.id];});return listPage(map[k][0],bGrid(l,map[k][2]));}
  if(k==='notizen'){var nl=B.filter(function(b){return store.notes[b.id];});return listPage('Notizen',nl.length?nl.map(function(b){return rowB(b,esc(store.notes[b.id]).slice(0,80));}).join(''):empty('Noch keine Notizen. Schreibe unter einem Bauwerk, was dir aufgefallen ist.'));}
@@ -532,11 +535,11 @@ document.addEventListener('click',function(e){
  else if(a==='delboard'){delete store.boards[id];save();toast('Pinnwand gelöscht');back();}
  else if(a==='pref'){store[el.dataset.k]=id;save();if(el.dataset.k==='lang'){location.reload();return;}applyPrefs();render(false);}
  else if(a==='offline'){offlineLoad();}
- else if(a==='mapmode'){MS.mode=id;if($('#exmap')){Array.prototype.forEach.call(document.querySelectorAll('#exmap .mapseg button'),function(x){var on=x.getAttribute('data-id')===id;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on);});if(MS.redraw)MS.redraw();}else{render(false);}}
+ else if(a==='mapmode'){MS.mode=id;if(GEO.map){geoMode(id);Array.prototype.forEach.call(document.querySelectorAll('.mapseg button'),function(x){var on=x.getAttribute('data-id')===id;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on);});}else if($('#exmap')){Array.prototype.forEach.call(document.querySelectorAll('#exmap .mapseg button'),function(x){var on=x.getAttribute('data-id')===id;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on);});if(MS.redraw)MS.redraw();}else{render(false);}}
  else if(a==='gscycle'){var o=['a','b','c'],n=o[(o.indexOf(store.gs||'a')+1)%3];store.gs=n;save();var ex2=$('#exmap');if(ex2)ex2.setAttribute('data-gs',n);if(MS.redraw)MS.redraw();}
- else if(a==='exopen'||a==='exclose'){var ex=$('#exmap');if(ex){MS.ex=a==='exopen'?'open':'mini';ex.classList.toggle('mini',MS.ex!=='open');MS.z=1;MS.lat=MS.ex==='open'?22:20;if(MS.resize)MS.resize();}}
- else if(a==='mz'){if(MS.zoomBy){MS.zoomBy(id==='home'?'home':(id==='in'?1.7:1/1.7));}}
- else if(a==='mapera'){if(MS.eras[id]){delete MS.eras[id];}else{MS.eras[id]=true;}render(false);}
+ else if(a==='exopen'||a==='exclose'){var ex=$('#exmap');if(ex){MS.ex=a==='exopen'?'open':'mini';ex.classList.toggle('mini',MS.ex!=='open');MS.z=1;MS.lat=MS.ex==='open'?22:20;if(a==='exclose'){geoDestroy();}if(MS.resize)MS.resize();if(a==='exopen'){geoOpen($('#exmap .mapw'));}}}
+ else if(a==='mz'){if(GEO.map){geoZoom(id);}else if(MS.zoomBy){MS.zoomBy(id==='home'?'home':(id==='in'?1.7:1/1.7));}}
+ else if(a==='mapera'){if(MS.eras[id]){delete MS.eras[id];}else{MS.eras[id]=true;}if(GEO.map){Array.prototype.forEach.call(document.querySelectorAll('.mapleg .lg'),function(x){var on=!!MS.eras[x.getAttribute('data-id')];x.classList.toggle('on',on);x.setAttribute('aria-pressed',on);});geoEras();}else{render(false);}}
  else if(a==='tl'){var te=document.getElementById('tl-'+id);if(te){$('#view').scrollTop=te.offsetTop-70;}}
  else if(a==='term'){st.sheet={t:'term',id:id};renderSheet();}
 });
@@ -680,6 +683,23 @@ function linkTermsAll(){
  if(!b)return;var lang=b.fb?'de':LANG;
  Array.prototype.forEach.call(document.querySelectorAll('.story,.mb'),function(e){linkTerms(e,lang);});
 }
+function vLic(){
+ function a(u,t){return '<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(t)+'</a>';}
+ var h='<p class="cap" style="margin:-6px 16px 14px">Hier stehen die Urheber und Lizenzen aller Fotos, Porträts und 3D-Modelle sowie die Quellen der Karten, Schriften und Programmteile.</p><div class="lic-p">';
+ h+='<h3 class="nl">Fotos der Bauwerke</h3><ul class="src">'+B.filter(function(b){return b.photo;}).map(function(b){var f=b.photo;return '<li>'+esc(b.name)+': '+esc(f.author||'unbekannt')+', '+(f.licenseUrl?a(f.licenseUrl,f.license||'Lizenz'):esc(f.license||'Lizenz'))+', '+a(f.page,'Wikimedia Commons')+'</li>';}).join('')+'</ul>';
+ var pl=P.filter(function(x){return x.imgInfo;});
+ h+='<h3 class="nl">Porträts</h3><ul class="src">'+pl.map(function(x){var f=x.imgInfo;return '<li>'+esc(x.name)+': '+esc(f.author||'unbekannt')+', '+esc(f.license||'Lizenz')+', '+a(f.page,'Wikimedia Commons')+'</li>';}).join('')+'</ul>';
+ var ml=B.filter(function(b){return M3[b.id];});
+ h+='<h3 class="nl">3D-Modelle (Sketchfab)</h3><ul class="src">'+ml.map(function(b){var m=M3[b.id];return '<li>'+esc(b.name)+': '+esc(m.title)+' von '+esc(m.author)+', '+esc(m3lic(m))+', '+a(m.page,'Sketchfab')+'</li>';}).join('')+'</ul>';
+ h+='<h3 class="nl">Karten und Programmteile</h3><ul class="src">'+
+  '<li>Straßenkarte: '+a('https://openfreemap.org','OpenFreeMap')+', Daten von '+a('https://www.openstreetmap.org/copyright','OpenStreetMap-Mitwirkenden')+' (ODbL) und '+a('https://openmaptiles.org','OpenMapTiles')+'</li>'+
+  '<li>Kartendarstellung: '+a('https://maplibre.org','MapLibre GL JS')+', BSD-3-Clause-Lizenz</li>'+
+  '<li>Einfacher Globus: '+a('https://www.naturalearthdata.com','Natural Earth')+', gemeinfrei</li>'+
+  '<li>Bauwerksdaten, Jahreszahlen, Architekten: '+a('https://www.wikidata.org','Wikidata')+', CC0</li>'+
+  '<li>Schriften Instrument Sans und Instrument Serif: SIL Open Font License 1.1</li>'+
+  '<li>Beschreibungen und Glossar: eigene Texte von Baukunst nach den bei jedem Bauwerk genannten Quellen</li></ul></div>';
+ return backBar()+'<h1 class="h1 sm">Lizenzen und Quellen</h1>'+h;
+}
 function vGloss(){
  return listPage('Glossar',GL.map(function(g){return '<details class="gt"><summary>'+g.k+'</summary><p>'+g.d+'</p></details>';}).join(''),'<p class="cap" style="margin:-6px 16px 10px">Fachbegriffe aus den Texten. Im Text sind sie unterstrichen und lassen sich antippen.</p>');
 }
@@ -729,7 +749,132 @@ function vMap(id){
  '<div class="mapw"><canvas id="mapc" role="img" aria-label="Weltkarte mit Bauwerken"></canvas><div class="mapz"><button data-act="mz" data-id="in" aria-label="Vergrößern">+</button><button data-act="mz" data-id="out" aria-label="Verkleinern">−</button><button data-act="mz" data-id="home" aria-label="Ansicht zurücksetzen">⌂</button></div></div>'+
  '<div class="mapleg">'+leg+'</div><div id="mapcard"></div><p class="cap" style="margin:6px 16px 16px">Ziehen zum Drehen, zwei Finger zum Zoomen, Doppeltippen zum Heranzoomen. Die Farbe zeigt die Epoche, Zahlen fassen mehrere Bauwerke zusammen.</p>';
 }
-function afterMap(){if($('#mapc')){worldLoad(mapInit);}}
+/* ---- Echte Karte (MapLibre): Satellit + Straßen bis Hausebene ---- */
+var LP='';
+var GEO={map:null,el:null,host:null,want:null,busy:false,sel:null,style:null,fail:0,gl:null,loaded:false};
+var OFM_URL='https://tiles.openfreemap.org/styles/liberty';
+function geoCapable(){
+ if(MS.geoOff||GEO.fail>=2||navigator.onLine===false)return false;
+ if(GEO.gl===null){try{var c=document.createElement('canvas');GEO.gl=!!(c.getContext('webgl2')||c.getContext('webgl'));}catch(e){GEO.gl=false;}}
+ return GEO.gl;
+}
+function geoStars(){
+ if(GEO.stars)return GEO.stars;
+ var c=document.createElement('canvas'),x,i,s=7;c.width=c.height=600;x=c.getContext('2d');
+ function r(){s=(s*16807)%2147483647;return s/2147483647;}
+ x.fillStyle='#050a18';x.fillRect(0,0,600,600);
+ for(i=0;i<150;i++){x.fillStyle='rgba(255,255,255,'+(0.2+r()*0.7)+')';x.beginPath();x.arc(r()*600,r()*600,r()<0.1?1.5:0.85,0,6.3);x.fill();}
+ GEO.stars='url('+c.toDataURL('image/png')+')';return GEO.stars;
+}
+function geoLib(ok,no){
+ if(window.maplibregl){ok();return;}
+ if(!document.getElementById('mlcss')){var l=document.createElement('link');l.id='mlcss';l.rel='stylesheet';l.href=LP+'maplibre-gl.css?v='+APP_VERSION;document.head.appendChild(l);}
+ var s=document.createElement('script');s.src=LP+'maplibre-gl.js?v='+APP_VERSION;
+ s.onload=function(){if(window.maplibregl){ok();}else{no();}};s.onerror=no;document.head.appendChild(s);
+}
+function geoStyle(ok,no){
+ if(GEO.style){ok(JSON.parse(JSON.stringify(GEO.style)));return;}
+ var done=false,t=setTimeout(function(){if(!done){done=true;no();}},10000);
+ fetch(OFM_URL).then(function(r){if(!r.ok)throw new Error('style');return r.json();}).then(function(s){
+  if(done)return;done=true;clearTimeout(t);GEO.style=s;ok(JSON.parse(JSON.stringify(s)));
+ }).catch(function(){if(!done){done=true;clearTimeout(t);no();}});
+}
+function geoData(){
+ var f=[];
+ B.forEach(function(b){if(b.lat==null||!mapOn(b))return;f.push({type:'Feature',id:f.length+1,geometry:{type:'Point',coordinates:[b.lon,b.lat]},properties:{id:b.id,n:trs(b.name),c:ERC[mapEra(b)]||'#C2452B'}});});
+ return {type:'FeatureCollection',features:f};
+}
+function geoBuild(st){
+ var lang=store.lang||'de',L=st.layers,fl=['Noto Sans Bold'];
+ L.forEach(function(l){
+  var ly=l.layout||{};
+  if(l.type==='symbol'&&Array.isArray(ly['text-field'])&&JSON.stringify(ly['text-field']).indexOf('name')>=0){
+   ly['text-field']=['coalesce',['get','name_'+lang],['get','name:'+lang],ly['text-field']];
+  }
+ });
+ st.sources['bk-b']={type:'geojson',data:geoData(),cluster:true,clusterRadius:42,clusterMaxZoom:9};
+ st.projection={type:'globe'};
+ st.sky={'atmosphere-blend':['interpolate',['linear'],['zoom'],0,1,5,1,7,0]};
+ L.push({id:'bk-cl',type:'circle',source:'bk-b',filter:['has','point_count'],paint:{'circle-radius':['step',['get','point_count'],15,10,19,30,23],'circle-color':'#f4f1ea','circle-stroke-color':'#1c2434','circle-stroke-width':2}});
+ L.push({id:'bk-cn',type:'symbol',source:'bk-b',filter:['has','point_count'],layout:{'text-field':['to-string',['get','point_count_abbreviated']],'text-font':fl,'text-size':13,'text-allow-overlap':true,'text-ignore-placement':true},paint:{'text-color':'#1c2434'}});
+ L.push({id:'bk-sel',type:'circle',source:'bk-b',filter:['==',['get','id'],''],paint:{'circle-radius':22,'circle-color':['get','c'],'circle-opacity':0.4,'circle-blur':0.5}});
+ L.push({id:'bk-pt',type:'circle',source:'bk-b',filter:['!',['has','point_count']],paint:{'circle-radius':['interpolate',['linear'],['zoom'],2,5,10,7,16,9],'circle-color':['get','c'],'circle-stroke-color':'#ffffff','circle-stroke-width':2.2}});
+ L.push({id:'bk-lb',type:'symbol',source:'bk-b',filter:['!',['has','point_count']],minzoom:4.5,layout:{'text-field':['get','n'],'text-font':fl,'text-size':12.5,'text-variable-anchor':['left','right','top','bottom'],'text-radial-offset':0.9,'text-justify':'auto','text-max-width':9},paint:{'text-color':'#1c2434','text-halo-color':'rgba(255,255,255,0.92)','text-halo-width':1.7}});
+}
+function geoCard(id){var b=byId(id),el=$('#mapcard');if(!el)return;if(!b){el.innerHTML='';return;}el.innerHTML=rowB(b,b.addr);trNode(el);}
+function geoSelFilter(id){if(GEO.map&&GEO.map.getLayer('bk-sel'))GEO.map.setFilter('bk-sel',['==',['get','id'],id||'']);}
+function geoSelect(id,fly){
+ var b=byId(id),m=GEO.map;if(!b||b.lat==null||!m)return;
+ GEO.sel=id;MS.sel=id;geoCard(id);geoSelFilter(id);
+ if(fly!==false){m.flyTo({center:[b.lon,b.lat],zoom:Math.max(m.getZoom(),16.2),pitch:m.getPitch()<40?55:m.getPitch(),speed:1.3,curve:1.6,essential:true});}
+}
+function geoClear(){GEO.sel=null;MS.sel=null;geoCard(null);geoSelFilter('');}
+function geoToast(t){
+ var h=GEO.host;if(!h)return;var e=h.querySelector('.gmt');if(!e){e=document.createElement('div');e.className='gmt';h.appendChild(e);}
+ e.textContent=trs(t);e.classList.remove('on');void e.offsetWidth;e.classList.add('on');
+}
+function geoZoom(id){
+ var m=GEO.map;if(!m)return;
+ if(id==='home'){geoClear();m.flyTo({center:[12,38],zoom:1.0,pitch:0,bearing:0,speed:1.2,essential:true});}
+  else{m.easeTo({zoom:m.getZoom()+(id==='in'?1:-1),duration:260});}
+}
+function geoMode(id){
+ var m=GEO.map;if(!m)return;
+ m.setProjection({type:id==='flat'?'mercator':'globe'});
+ if(id==='flat'&&m.getZoom()<1.2)m.easeTo({zoom:1.2,duration:400});
+}
+function geoEras(){var m=GEO.map;if(m&&m.getSource('bk-b'))m.getSource('bk-b').setData(geoData());}
+function geoDestroy(){
+ GEO.want=null;
+ try{if(GEO.map)GEO.map.remove();}catch(e){}
+ if(GEO.el&&GEO.el.parentNode)GEO.el.parentNode.removeChild(GEO.el);
+ if(GEO.host){GEO.host.classList.remove('gmon','gmok');var t=GEO.host.querySelector('.gml');if(t)t.remove();var q=GEO.host.querySelector('.gmt');if(q)q.remove();}
+ GEO.map=null;GEO.el=null;GEO.host=null;GEO.loaded=false;GEO.sel=null;
+ document.documentElement.classList.remove('gm-on');
+}
+function geoFall(){GEO.fail++;geoDestroy();}
+function geoOpen(host){
+ if(!host||GEO.map||GEO.busy||!geoCapable())return;
+ GEO.busy=true;GEO.want=host;host.classList.add('gmon');
+ var ld=document.createElement('div');ld.className='gml';ld.textContent=trs('Karte wird geladen …');host.appendChild(ld);
+ function end(){GEO.busy=false;}
+ function bad(){end();var t=host.querySelector('.gml');if(t)t.remove();host.classList.remove('gmon');if(GEO.want===host){GEO.want=null;GEO.fail++;}}
+ geoLib(function(){geoStyle(function(st){
+  end();
+  if(GEO.want!==host||!document.body.contains(host)){return;}
+  var el=document.createElement('div'),b0=MS.sel?byId(MS.sel):null,m;
+  el.id='gmap';el.className='gm';el.style.backgroundImage=geoStars();host.appendChild(el);
+  geoBuild(st);
+  try{
+   m=new maplibregl.Map({container:el,style:st,center:b0&&b0.lat!=null?[b0.lon,b0.lat]:[MS.lon,MS.lat],zoom:b0&&b0.lat!=null?15:1.0,pitch:0,minZoom:0.8,maxZoom:19.5,maxPitch:75,attributionControl:false,fadeDuration:200,renderWorldCopies:false});
+  }catch(e){GEO.map=null;el.remove();GEO.fail++;var t0=host.querySelector('.gml');if(t0)t0.remove();host.classList.remove('gmon');return;}
+  GEO.map=m;GEO.el=el;GEO.host=host;GEO.loaded=false;
+  m.addControl(new maplibregl.AttributionControl({compact:true}),'top-left');
+  var to=setTimeout(function(){if(!GEO.loaded&&GEO.map===m){geoFall();}},14000);
+  m.on('load',function(){
+   if(GEO.map!==m)return;
+   GEO.loaded=true;clearTimeout(to);
+   setTimeout(function(){var at=host.querySelector('.maplibregl-ctrl-attrib');if(at){at.classList.remove('maplibregl-compact-show');at.removeAttribute('open');}},400);host.classList.add('gmok');document.documentElement.classList.add('gm-on');
+   var t=host.querySelector('.gml');if(t)t.remove();
+   if(MS.sel&&byId(MS.sel)){geoSelect(MS.sel,true);}
+  });
+  m.on('error',function(e){
+   var sid=e&&e.sourceId;
+   if(!GEO.loaded&&e&&e.error&&/style|sprite|glyph|Failed to fetch|NetworkError/i.test(String(e.error.message||e.error))&&GEO.map===m){clearTimeout(to);geoFall();}
+  });
+  m.on('click',function(e){
+   var p=e.point,f=m.queryRenderedFeatures([[p.x-14,p.y-14],[p.x+14,p.y+14]],{layers:['bk-pt','bk-cl','bk-cn','bk-lb']}),g,pr;
+   if(!f.length){geoClear();return;}
+   g=f[0];pr=g.properties;
+   if(pr.cluster){m.getSource('bk-b').getClusterExpansionZoom(pr.cluster_id).then(function(z){m.easeTo({center:g.geometry.coordinates,zoom:Math.min(18,z+0.6),duration:700});});return;}
+   geoSelect(pr.id,true);
+  });
+ },bad);},bad);
+}
+function afterMap(){
+ if(GEO.map&&GEO.el&&!document.body.contains(GEO.el))geoDestroy();
+ if($('#mapc')){worldLoad(mapInit);var ex=$('#exmap');if(!ex||MS.ex==='open'){geoOpen($('.mapw'));}}
+}
 function mapInit(){
  var cv=$('#mapc');if(!cv)return;
  var ctx=cv.getContext('2d'),dpr=Math.min(2,window.devicePixelRatio||1),w=0,h=0,raf=0,hits=[],ptrs={},tap=null,pinch=0,last=null,vel=null,anim=0,lastTap=0,RAD=Math.PI/180,MAXZ=40;
