@@ -1,4 +1,4 @@
-var APP_VERSION='0.9.3';
+var APP_VERSION='0.9.4';
 var DP='';
 function detectLang(){var l='de';try{var s=JSON.parse(localStorage.getItem('baukunst-v2')||'{}');if(s.lang){return s.lang;}var n=((navigator.languages&&navigator.languages[0])||navigator.language||'de').slice(0,2).toLowerCase();if(['de','en','es','fr'].indexOf(n)>=0){l=n;}}catch(e){}return l;}
 function start(GEN,GENA,MOD,TXT,TXL,LANG){
@@ -329,7 +329,7 @@ function vHeute(){return vDetail(st.shuf?byId(st.shuf):todayB(),true);}
 var ERR=[['Antike','bis 500'],['Mittelalter','500–1400'],['Frühe Neuzeit','1400–1800'],['19. Jahrhundert','1800–1900'],['Moderne','1900–1990'],['Gegenwart','ab 1990']];
 function GSN(){return 'e';}
 function exGlobe(){
- var open=MS.ex==='open';if(!open){MS.z=1;MS.lat=20;}
+ var open=MS.ex==='open';if(!open){MS.z=1;MS.lat=20;}MS.sel=null;
  var leg=Object.keys(ERC).map(function(k){var on=MS.eras[k];return '<button class="lg'+(on?' on':'')+'" data-act="mapera" data-id="'+k+'" aria-pressed="'+(!!on)+'"><i style="background:'+ERC[k]+'"></i>'+k+'</button>';}).join('');
  return '<section class="exmap'+(open?'':' mini')+'" id="exmap" data-gs="'+GSN()+'">'+
   '<div class="mapw"><canvas id="mapc" role="img" aria-label="Weltkarte mit Bauwerken"></canvas>'+
@@ -905,7 +905,7 @@ function geoOpen(host){
  geoLib(function(){geoStyle(function(st){
   end();
   if(GEO.want!==host||!document.body.contains(host)){return;}
-  var exm=host.closest?host.closest('.exmap'):null,el=document.createElement('div'),b0=MS.sel?byId(MS.sel):null,m;
+  var exm=host.closest?host.closest('.exmap'):null,el=document.createElement('div'),b0=(MS.sel&&!(exm&&exm.classList.contains('mini')))?byId(MS.sel):null,m;
   GEO.mini=!!(exm&&exm.classList.contains('mini'));GEO.flat=false;GEO.host=host;
   document.documentElement.style.setProperty('--stars',geoStars());
   el.id='gmap';el.className='gm';el.style.opacity='0';host.appendChild(el);
@@ -926,9 +926,9 @@ function geoOpen(host){
    var ov=host.parentNode&&host.parentNode.querySelector('.exover');if(ov)ov.style.display='none';
    geoLayout();
    if(MS.mode==='flat'&&!GEO.mini){geoMode('flat');}
-   else if(!(MS.sel&&byId(MS.sel)))geoHome(false);
+   else if(GEO.mini||!(MS.sel&&byId(MS.sel)))geoHome(false);
    el.style.transition='opacity .5s ease';el.style.opacity='1';
-   if(MS.sel&&byId(MS.sel)){geoSelect(MS.sel,true);}
+   if(!GEO.mini&&MS.sel&&byId(MS.sel)){geoSelect(MS.sel,true);}
    if(GEO.mini)geoSpin();
   });
   el.addEventListener('pointerdown',function(e){GEO.pd={x:e.clientX,y:e.clientY};GEO.down=true;});
